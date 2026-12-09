@@ -1,1 +1,66 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IHVzZVN0YXRlLCB0eXBlIEZvcm1FdmVudCB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgdXNlTGFuZyB9IGZyb20gIkAvY29udGV4dHMvTGFuZ3VhZ2VDb250ZXh0IjsKaW1wb3J0IHsgUGF4bWVkU3RhdGljTG9nbyB9IGZyb20gIkAvY29tcG9uZW50cy9QYXhtZWRTdGF0aWNMb2dvIjsKaW1wb3J0IHsgQ2FydG9lc1NlZ3VyYW5jYVBheG1lZCB9IGZyb20gIkAvY29tcG9uZW50cy9wYWNpZW50ZS9DYXJ0b2VzU2VndXJhbmNhUGF4bWVkIjsKaW1wb3J0IHsgcHJvZmlzc2lvbmFsVGV4dG9zLCBzZWd1cmFuY2FUZXh0b3MsIHRleHRvIH0gZnJvbSAiQC9jb21wb25lbnRzL3BhY2llbnRlL3BhY2llbnRlLnRleHRvcyI7CmltcG9ydCB7IG1hbmFnZXJFbnRyeVVybCB9IGZyb20gIkAvbGliL2VudHJ5LWFjY2VzcyI7CmltcG9ydCB7IGZvcm1hdEVudHJ5SWRlbnRpZmllciB9IGZyb20gIkAvbGliL2VudHJ5LWlucHV0IjsKCmV4cG9ydCBjb25zdCBSb3V0ZSA9IGNyZWF0ZUZpbGVSb3V0ZSgiL2RlbW9uc3RyYWNhby9jb2xhYm9yYWRvciIpKHsKICBoZWFkOiAoKSA9PiAoeyBtZXRhOiBbCiAgICB7IHRpdGxlOiAiUEFYTUVEIMK3IENvcnBvcmF0ZSIgfSwKICAgIHsgbmFtZTogImRlc2NyaXB0aW9uIiwgY29udGVudDogIkVudHJhZGEgcmVzZXJ2YWRhIMOgIGFkbWluaXN0cmHDp8OjbyBnZXJhbCBkbyBQQVhNRUQuIiB9LAogICAgeyBwcm9wZXJ0eTogIm9nOnRpdGxlIiwgY29udGVudDogIlBBWE1FRCDCtyBDb3Jwb3JhdGUiIH0sCiAgICB7IHByb3BlcnR5OiAib2c6ZGVzY3JpcHRpb24iLCBjb250ZW50OiAiRW50cmFkYSByZXNlcnZhZGEgw6AgYWRtaW5pc3RyYcOnw6NvIGdlcmFsIGRvIFBBWE1FRC4iIH0sCiAgICB7IHByb3BlcnR5OiAib2c6dHlwZSIsIGNvbnRlbnQ6ICJ3ZWJzaXRlIiB9LAogICAgeyBuYW1lOiAidHdpdHRlcjpjYXJkIiwgY29udGVudDogInN1bW1hcnlfbGFyZ2VfaW1hZ2UiIH0sCiAgXSB9KSwKICBjb21wb25lbnQ6IENvcnBvcmF0ZUVudHJ5LAp9KTsKCmZ1bmN0aW9uIENvcnBvcmF0ZUVudHJ5KCkgewogIGNvbnN0IHsgbGFuZyB9ID0gdXNlTGFuZygpOwogIGNvbnN0IHQgPSBwcm9maXNzaW9uYWxUZXh0b3M7CiAgY29uc3QgW3VzdWFyaW8sIHNldFVzdWFyaW9dID0gdXNlU3RhdGUoIiIpOwogIGNvbnN0IFtzZW5oYSwgc2V0U2VuaGFdID0gdXNlU3RhdGUoIiIpOwogIGNvbnN0IFtzaG93UHcsIHNldFNob3dQd10gPSB1c2VTdGF0ZShmYWxzZSk7CiAgLy8gQXV0aGVudGljYXRpb24gYmVsb25ncyB0byBNYW5hZ2VyOiBjcmVkZW50aWFscyBhcmUgbmV2ZXIgc2VudCBmcm9tIHRoaXMgc2NyZWVuLgogIGZ1bmN0aW9uIG9uU3VibWl0KGV2ZW50OiBGb3JtRXZlbnQ8SFRNTEZvcm1FbGVtZW50PikgewogICAgZXZlbnQucHJldmVudERlZmF1bHQoKTsKICAgIHdpbmRvdy5sb2NhdGlvbi5hc3NpZ24obWFuYWdlckVudHJ5VXJsKCJjb3Jwb3JhdGUiKSk7CiAgfQogIHJldHVybiA8c2VjdGlvbiBjbGFzc05hbWU9InJlbGF0aXZlIHotMTAgcHgtNCBzbTpweC02IG1kOnB4LTEwIHBiLTIwIHB0LTIiPgogICAgPGRpdiBjbGFzc05hbWU9InBheG1lZC1lbnRyeS1jb2x1bW4iPgogICAgICA8ZGl2IGNsYXNzTmFtZT0icGFyeGlzLWxvZ2luLWNhcmQgcm91bmRlZC14bCBwLTUgc206cC04IG1kOnAtMTAgcmVsYXRpdmUiPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJwYXhtZWQtbG9naW4tYnJhbmQtdmVpbCIgYXJpYS1oaWRkZW4gLz4KICAgICAgICA8UGF4bWVkU3RhdGljTG9nbyBzeW1ib2w9e2ZhbHNlfSBjbGFzc05hbWU9Imp1c3RpZnktY2VudGVyIiAvPgogICAgICAgIDxoMSBjbGFzc05hbWU9Im10LTMgZm9udC1zZXJpZiB0ZXh0LVszNnB4XSBtZDp0ZXh0LVs0MnB4XSB0ZXh0LWNlbnRlciBsZWFkaW5nLXRpZ2h0Ij5Db3Jwb3JhdGU8L2gxPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJwYXJ4aXMtZ29sZC1ydWxlIHctMTYgbXgtYXV0byBteS01IiAvPgogICAgICAgIDxmb3JtIG9uU3VibWl0PXtvblN1Ym1pdH0gY2xhc3NOYW1lPSJzcGFjZS15LTQiIG5vVmFsaWRhdGU+CiAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPSJibG9jayI+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iYmxvY2sgdGV4dC1bMTFweF0gdXBwZXJjYXNlIHRyYWNraW5nLVswLjMyZW1dIHRleHQtW2NvbG9yOnZhcigtLWdvbGQpXSBtYi0yIj57bGFuZyA9PT0gInB0IiA/ICJDUEYgb3UgZS1tYWlsIiA6ICJDUEYgb3IgZW1haWwifTwvc3Bhbj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InBhcnhpcy1sb2dpbi1maWVsZCI+CiAgICAgICAgICAgICAgPGlucHV0IHR5cGU9InRleHQiIGF1dG9Db21wbGV0ZT0idXNlcm5hbWUiIGVudGVyS2V5SGludD0ibmV4dCIgbWF4TGVuZ3RoPXsyNTR9IHZhbHVlPXt1c3VhcmlvfSBvbkNoYW5nZT17KGUpID0+IHNldFVzdWFyaW8oZm9ybWF0RW50cnlJZGVudGlmaWVyKGUudGFyZ2V0LnZhbHVlKSl9IHBsYWNlaG9sZGVyPXtsYW5nID09PSAicHQiID8gIkNQRiBvdSBlLW1haWwiIDogIkNQRiBvciBlbWFpbCJ9IC8+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9ImJsb2NrIj4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4gbWItMiI+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LVsxMXB4XSB1cHBlcmNhc2UgdHJhY2tpbmctWzAuMzJlbV0gdGV4dC1bY29sb3I6dmFyKC0tZ29sZCldIj57dGV4dG8odC5wYXNzd29yZCwgbGFuZyl9PC9zcGFuPgogICAgICAgICAgICAgIDxhIGhyZWY9e21hbmFnZXJFbnRyeVVybCgiY29ycG9yYXRlIil9IGNsYXNzTmFtZT0idGV4dC1bMTFweF0gdXBwZXJjYXNlIHRyYWNraW5nLVswLjI4ZW1dIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBob3Zlcjp0ZXh0LVtjb2xvcjp2YXIoLS1nb2xkKV0gdHJhbnNpdGlvbi1jb2xvcnMiPnt0ZXh0byh0LmZvcmdvdCwgbGFuZyl9PC9hPgogICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJwYXJ4aXMtbG9naW4tZmllbGQgcmVsYXRpdmUiPgogICAgICAgICAgICAgIDxpbnB1dCB0eXBlPXtzaG93UHcgPyAidGV4dCIgOiAicGFzc3dvcmQifSBhdXRvQ29tcGxldGU9ImN1cnJlbnQtcGFzc3dvcmQiIHZhbHVlPXtzZW5oYX0gb25DaGFuZ2U9eyhlKSA9PiBzZXRTZW5oYShlLnRhcmdldC52YWx1ZSl9IHBsYWNlaG9sZGVyPSLigKLigKLigKLigKLigKLigKLigKLigKLigKLigKLigKLigKIiIHN0eWxlPXt7IHBhZGRpbmdSaWdodDogIjQuNXJlbSIgfX0gLz4KICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgb25DbGljaz17KCkgPT4gc2V0U2hvd1B3KCh2KSA9PiAhdil9IGFyaWEtbGFiZWw9e3Nob3dQdyA/IHRleHRvKHQuaGlkZUFyaWEsIGxhbmcpIDogdGV4dG8odC5zaG93QXJpYSwgbGFuZyl9IGNsYXNzTmFtZT0iYWJzb2x1dGUgcmlnaHQtNCB0b3AtMS8yIC10cmFuc2xhdGUteS0xLzIgdGV4dC1bMTFweF0gdXBwZXJjYXNlIHRyYWNraW5nLVswLjJlbV0gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIGhvdmVyOnRleHQtW2NvbG9yOnZhcigtLWdvbGQpXSB0cmFuc2l0aW9uLWNvbG9ycyI+CiAgICAgICAgICAgICAgICB7c2hvd1B3ID8gdGV4dG8odC5oaWRlLCBsYW5nKSA6IHRleHRvKHQuc2hvdywgbGFuZyl9CiAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgIDxidXR0b24gdHlwZT0ic3VibWl0IiBjbGFzc05hbWU9InBhcnhpcy1idG4gcGFyeGlzLWJ0bi1wcmltYXJ5IHctZnVsbCBtdC0yIj48c3Bhbj57bGFuZyA9PT0gInB0IiA/ICJBY2Vzc2FyIENvcnBvcmF0ZSIgOiAiRW50ZXIgQ29ycG9yYXRlIn08L3NwYW4+PC9idXR0b24+CiAgICAgICAgPC9mb3JtPgogICAgICA8L2Rpdj4KICAgICAgPENhcnRvZXNTZWd1cmFuY2FQYXhtZWQgaWRpb21hPXtsYW5nfSB0ZXh0b3M9e3NlZ3VyYW5jYVRleHRvc30gLz4KICAgICAgPHAgY2xhc3NOYW1lPSJtdC02IHRleHQtY2VudGVyIHRleHQtWzExcHhdIHVwcGVyY2FzZSB0cmFja2luZy1bMC4zNmVtXSB0ZXh0LWZvcmVncm91bmQvODAiPnt0ZXh0byh0LmZvb3RlckxlZ2FsLCBsYW5nKX08L3A+CiAgICA8L2Rpdj4KICA8L3NlY3Rpb24+Owp9Cg==
+import { createFileRoute } from "@tanstack/react-router";
+import { useState, type FormEvent } from "react";
+import { useLang } from "@/contexts/LanguageContext";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
+import { CartoesSegurancaPaxmed } from "@/components/paciente/CartoesSegurancaPaxmed";
+import { profissionalTextos, segurancaTextos, texto } from "@/components/paciente/paciente.textos";
+import { managerEntryUrl } from "@/lib/entry-access";
+import { formatEntryIdentifier } from "@/lib/entry-input";
+
+export const Route = createFileRoute("/demonstracao/colaborador")({
+  head: () => ({ meta: [
+    { title: "PAXMED · Corporate" },
+    { name: "description", content: "Entrada reservada à administração geral do PAXMED." },
+    { property: "og:title", content: "PAXMED · Corporate" },
+    { property: "og:description", content: "Entrada reservada à administração geral do PAXMED." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary_large_image" },
+  ] }),
+  component: CorporateEntry,
+});
+
+function CorporateEntry() {
+  const { lang } = useLang();
+  const t = profissionalTextos;
+  const [usuario, setUsuario] = useState("");
+  const [senha, setSenha] = useState("");
+  const [showPw, setShowPw] = useState(false);
+  // Authentication belongs to Manager: credentials are never sent from this screen.
+  function onSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    window.location.assign(managerEntryUrl("corporate"));
+  }
+  return <section className="relative z-10 px-4 sm:px-6 md:px-10 pb-20 pt-2">
+    <div className="paxmed-entry-column">
+      <div className="parxis-login-card rounded-xl p-5 sm:p-8 md:p-10 relative">
+        <div className="paxmed-login-brand-veil" aria-hidden />
+        <PaxmedStaticLogo symbol={false} className="justify-center" />
+        <h1 className="mt-3 font-serif text-[36px] md:text-[42px] text-center leading-tight">Corporate</h1>
+        <div className="parxis-gold-rule w-16 mx-auto my-5" />
+        <form onSubmit={onSubmit} className="space-y-4" noValidate>
+          <label className="block">
+            <span className="block text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] mb-2">{lang === "pt" ? "CPF ou e-mail" : "CPF or email"}</span>
+            <div className="parxis-login-field">
+              <input type="text" autoComplete="username" enterKeyHint="next" maxLength={254} value={usuario} onChange={(e) => setUsuario(formatEntryIdentifier(e.target.value))} placeholder={lang === "pt" ? "CPF ou e-mail" : "CPF or email"} />
+            </div>
+          </label>
+          <label className="block">
+            <span className="flex items-center justify-between mb-2">
+              <span className="text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)]">{texto(t.password, lang)}</span>
+              <a href={managerEntryUrl("corporate")} className="text-[11px] uppercase tracking-[0.28em] text-muted-foreground hover:text-[color:var(--gold)] transition-colors">{texto(t.forgot, lang)}</a>
+            </span>
+            <div className="parxis-login-field relative">
+              <input type={showPw ? "text" : "password"} autoComplete="current-password" value={senha} onChange={(e) => setSenha(e.target.value)} placeholder="••••••••••••" style={{ paddingRight: "4.5rem" }} />
+              <button type="button" onClick={() => setShowPw((v) => !v)} aria-label={showPw ? texto(t.hideAria, lang) : texto(t.showAria, lang)} className="absolute right-4 top-1/2 -translate-y-1/2 text-[11px] uppercase tracking-[0.2em] text-muted-foreground hover:text-[color:var(--gold)] transition-colors">
+                {showPw ? texto(t.hide, lang) : texto(t.show, lang)}
+              </button>
+            </div>
+          </label>
+          <button type="submit" className="parxis-btn parxis-btn-primary w-full mt-2"><span>{lang === "pt" ? "Acessar Corporate" : "Enter Corporate"}</span></button>
+        </form>
+      </div>
+      <CartoesSegurancaPaxmed idioma={lang} textos={segurancaTextos} />
+      <p className="mt-6 text-center text-[11px] uppercase tracking-[0.36em] text-foreground/80">{texto(t.footerLegal, lang)}</p>
+    </div>
+  </section>;
+}

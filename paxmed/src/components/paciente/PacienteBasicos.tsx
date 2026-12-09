@@ -1,1 +1,68 @@
-aW1wb3J0IHR5cGUgeyBSZWFjdE5vZGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IENoZWNrLCBTaGllbGRDaGVjayB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IFBheGNhcmVFbnRyeUJyYW5kIH0gZnJvbSAiLi9QYXhjYXJlRW50cnlCcmFuZCI7CmltcG9ydCB7IHBhY2llbnRlQ29tdW1UZXh0b3MsIHRleHRvLCB0eXBlIEVzdGFkb1Zpc3VhbCwgdHlwZSBJZGlvbWEsIHR5cGUgVGV4dG9CaWxpbmd1ZSB9IGZyb20gIi4vcGFjaWVudGUudGV4dG9zIjsKCmV4cG9ydCBmdW5jdGlvbiBQYWNpZW50ZUNhcnRhbyh7IHRpdHVsbywgaWRpb21hLCBjaGlsZHJlbiwgbGFyZ28gPSBmYWxzZSwgbW9kZWxvQXNzaW5hdHVyYSA9IGZhbHNlLCB0aXR1bG9EZXN0YXF1ZSA9IGZhbHNlLCBzdWJ0aXR1bG8sIGVudHJhZGEgPSBmYWxzZSB9OiB7IGVudHJhZGE/OiBib29sZWFuOyBzdWJ0aXR1bG8/OiBzdHJpbmc7IHRpdHVsbzogc3RyaW5nOyBpZGlvbWE6IElkaW9tYTsgY2hpbGRyZW46IFJlYWN0Tm9kZTsgbGFyZ28/OiBib29sZWFuOyBtb2RlbG9Bc3NpbmF0dXJhPzogYm9vbGVhbjsgdGl0dWxvRGVzdGFxdWU/OiBib29sZWFuIH0pIHsKICByZXR1cm4gKAogICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJwYXgtcGFjLXNlY3Rpb24iPgogICAgICA8ZGl2IGNsYXNzTmFtZT17bGFyZ28gPyAicGF4LXBhYy1jb250YWluZXIgcGF4LXBhYy1jb250YWluZXItLXdpZGUiIDogInBheC1wYWMtY29udGFpbmVyIn0+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9e2BwYXJ4aXMtbG9naW4tY2FyZCBwYXgtcGFjLWNhcmQgcGF4LXBhYy1jYXJkLS1yaXRtbyByb3VuZGVkLXhsJHtlbnRyYWRhID8gIiBwYXgtcGFjLWVudHJ5LWNhcmQiIDogIiJ9YH0+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icGF4bWVkLWxvZ2luLWJyYW5kLXZlaWwiIGFyaWEtaGlkZGVuIC8+CiAgICAgICAgICA8UGF4Y2FyZUVudHJ5QnJhbmQgaWRpb21hPXtpZGlvbWF9IG1vZGVsb0Fzc2luYXR1cmE9e21vZGVsb0Fzc2luYXR1cmF9IGNvbXBhY3RvPXtlbnRyYWRhfSAvPgogICAgICAgICAgPGgxIGNsYXNzTmFtZT17dGl0dWxvRGVzdGFxdWUgPyAicGF4LXBhYy10aXRsZSBwYXgtcGFjLXRpdGxlLS1kZXN0YXF1ZSIgOiAicGF4LXBhYy10aXRsZSJ9Pnt0aXR1bG99PC9oMT4KICAgICAgICAgIHtzdWJ0aXR1bG8gPyA8cCBjbGFzc05hbWU9InBheC1wYWMtdGl0bGUtc3ViIj57c3VidGl0dWxvfTwvcD4gOiBudWxsfQogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InBhcnhpcy1nb2xkLXJ1bGUgcGF4LXBhYy1ydWxlLWV2ZW4gdy0xNiBteC1hdXRvIiAvPgogICAgICAgICAge2NoaWxkcmVufQogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvc2VjdGlvbj4KICApOwp9CgpleHBvcnQgZnVuY3Rpb24gRXN0YWRvUGFjaWVudGUoeyBlc3RhZG8sIGlkaW9tYSwgZXJybywgc3VjZXNzbywgYmxvcXVlYWRvIH06IHsKICBlc3RhZG86IEVzdGFkb1Zpc3VhbDsKICBpZGlvbWE6IElkaW9tYTsKICBlcnJvPzogc3RyaW5nOwogIHN1Y2Vzc28/OiBzdHJpbmc7CiAgYmxvcXVlYWRvPzogc3RyaW5nOwp9KSB7CiAgaWYgKGVzdGFkbyA9PT0gIm5vcm1hbCIgfHwgZXN0YWRvID09PSAiY2FycmVnYW5kbyIpIHJldHVybiBudWxsOwogIGNvbnN0IG1lbnNhZ2VtID0gZXN0YWRvID09PSAiZXJybyIKICAgID8gZXJybwogICAgOiBlc3RhZG8gPT09ICJzdWNlc3NvIgogICAgICA/IHN1Y2Vzc28gPz8gdGV4dG8ocGFjaWVudGVDb211bVRleHRvcy5zdWNjZXNzLCBpZGlvbWEpCiAgICAgIDogYmxvcXVlYWRvID8/IHRleHRvKHBhY2llbnRlQ29tdW1UZXh0b3MuYmxvY2tlZCwgaWRpb21hKTsKICBpZiAoIW1lbnNhZ2VtKSByZXR1cm4gbnVsbDsKICByZXR1cm4gPHAgY2xhc3NOYW1lPXtgcGF4LXBhYy1zdGF0dXMgcGF4LXBhYy1zdGF0dXMtLSR7ZXN0YWRvfWB9IHJvbGU9e2VzdGFkbyA9PT0gImVycm8iIHx8IGVzdGFkbyA9PT0gImJsb3F1ZWFkbyIgPyAiYWxlcnQiIDogInN0YXR1cyJ9PnttZW5zYWdlbX08L3A+Owp9CgpleHBvcnQgZnVuY3Rpb24gQXZpc29EZW1vbnN0cmFjYW8oeyBpZGlvbWEgfTogeyBpZGlvbWE6IElkaW9tYSB9KSB7CiAgdm9pZCBpZGlvbWE7CiAgcmV0dXJuIG51bGw7Cn0KCmV4cG9ydCBmdW5jdGlvbiBSZWdyYXNTZW5oYVZpc3VhaXMoeyBpZGlvbWEsIHJlZ3JhcywgdGl0dWxvLCBpdGVucyB9OiB7CiAgaWRpb21hOiBJZGlvbWE7CiAgcmVncmFzOiBSZWNvcmQ8c3RyaW5nLCBib29sZWFuPjsKICB0aXR1bG86IHN0cmluZzsKICBpdGVuczogUmVjb3JkPHN0cmluZywgVGV4dG9CaWxpbmd1ZT47Cn0pIHsKICByZXR1cm4gKAogICAgPGRpdj4KICAgICAgPHAgY2xhc3NOYW1lPSJwYXgtcGFjLWxhYmVsIj57dGl0dWxvfTwvcD4KICAgICAgPHVsIGNsYXNzTmFtZT0icGF4LXBhYy1wYXNzd29yZC1ydWxlcyI+CiAgICAgICAge09iamVjdC5lbnRyaWVzKGl0ZW5zKS5tYXAoKFtjaGF2ZSwgcm90dWxvXSkgPT4gKAogICAgICAgICAgPGxpIGtleT17Y2hhdmV9IGNsYXNzTmFtZT0icGF4LXBhYy1wYXNzd29yZC1ydWxlIiBkYXRhLXZhbGlkPXtyZWdyYXNbY2hhdmVdID09PSB0cnVlfT4KICAgICAgICAgICAgPENoZWNrIHNpemU9ezE1fSBhcmlhLWhpZGRlbj0idHJ1ZSIgLz4KICAgICAgICAgICAgPHNwYW4+e3RleHRvKHJvdHVsbywgaWRpb21hKX08L3NwYW4+CiAgICAgICAgICA8L2xpPgogICAgICAgICkpfQogICAgICA8L3VsPgogICAgPC9kaXY+CiAgKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIEF2aXNvUHJpdmFjaWRhZGUoeyBjaGlsZHJlbiB9OiB7IGNoaWxkcmVuOiBSZWFjdE5vZGUgfSkgewogIHJldHVybiA8cCBjbGFzc05hbWU9InBheC1wYWMtcHJpdmFjeSI+PFNoaWVsZENoZWNrIHNpemU9ezE4fSBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3NOYW1lPSJzaHJpbmstMCBtdC0wLjUgdGV4dC1bY29sb3I6dmFyKC0tZ29sZCldIiAvPjxzcGFuPntjaGlsZHJlbn08L3NwYW4+PC9wPjsKfQo=
+import type { ReactNode } from "react";
+import { Check, ShieldCheck } from "lucide-react";
+import { PaxcareEntryBrand } from "./PaxcareEntryBrand";
+import { pacienteComumTextos, texto, type EstadoVisual, type Idioma, type TextoBilingue } from "./paciente.textos";
+
+export function PacienteCartao({ titulo, idioma, children, largo = false, modeloAssinatura = false, tituloDestaque = false, subtitulo, entrada = false }: { entrada?: boolean; subtitulo?: string; titulo: string; idioma: Idioma; children: ReactNode; largo?: boolean; modeloAssinatura?: boolean; tituloDestaque?: boolean }) {
+  return (
+    <section className="pax-pac-section">
+      <div className={largo ? "pax-pac-container pax-pac-container--wide" : "pax-pac-container"}>
+        <div className={`parxis-login-card pax-pac-card pax-pac-card--ritmo rounded-xl${entrada ? " pax-pac-entry-card" : ""}`}>
+          <div className="paxmed-login-brand-veil" aria-hidden />
+          <PaxcareEntryBrand idioma={idioma} modeloAssinatura={modeloAssinatura} compacto={entrada} />
+          <h1 className={tituloDestaque ? "pax-pac-title pax-pac-title--destaque" : "pax-pac-title"}>{titulo}</h1>
+          {subtitulo ? <p className="pax-pac-title-sub">{subtitulo}</p> : null}
+          <div className="parxis-gold-rule pax-pac-rule-even w-16 mx-auto" />
+          {children}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function EstadoPaciente({ estado, idioma, erro, sucesso, bloqueado }: {
+  estado: EstadoVisual;
+  idioma: Idioma;
+  erro?: string;
+  sucesso?: string;
+  bloqueado?: string;
+}) {
+  if (estado === "normal" || estado === "carregando") return null;
+  const mensagem = estado === "erro"
+    ? erro
+    : estado === "sucesso"
+      ? sucesso ?? texto(pacienteComumTextos.success, idioma)
+      : bloqueado ?? texto(pacienteComumTextos.blocked, idioma);
+  if (!mensagem) return null;
+  return <p className={`pax-pac-status pax-pac-status--${estado}`} role={estado === "erro" || estado === "bloqueado" ? "alert" : "status"}>{mensagem}</p>;
+}
+
+export function AvisoDemonstracao({ idioma }: { idioma: Idioma }) {
+  void idioma;
+  return null;
+}
+
+export function RegrasSenhaVisuais({ idioma, regras, titulo, itens }: {
+  idioma: Idioma;
+  regras: Record<string, boolean>;
+  titulo: string;
+  itens: Record<string, TextoBilingue>;
+}) {
+  return (
+    <div>
+      <p className="pax-pac-label">{titulo}</p>
+      <ul className="pax-pac-password-rules">
+        {Object.entries(itens).map(([chave, rotulo]) => (
+          <li key={chave} className="pax-pac-password-rule" data-valid={regras[chave] === true}>
+            <Check size={15} aria-hidden="true" />
+            <span>{texto(rotulo, idioma)}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+export function AvisoPrivacidade({ children }: { children: ReactNode }) {
+  return <p className="pax-pac-privacy"><ShieldCheck size={18} aria-hidden="true" className="shrink-0 mt-0.5 text-[color:var(--gold)]" /><span>{children}</span></p>;
+}

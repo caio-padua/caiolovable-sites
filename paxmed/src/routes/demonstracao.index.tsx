@@ -1,1 +1,93 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlLCBMaW5rIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IHVzZUxhbmcsIHRyIH0gZnJvbSAiQC9jb250ZXh0cy9MYW5ndWFnZUNvbnRleHQiOwppbXBvcnQgeyBjb250ZW50IH0gZnJvbSAiQC9jb250ZW50L3BhcnhpcyI7CmltcG9ydCB7IFBheG1lZFN0YXRpY0xvZ28gfSBmcm9tICJAL2NvbXBvbmVudHMvUGF4bWVkU3RhdGljTG9nbyI7CmltcG9ydCB7IEJyaWVmY2FzZUJ1c2luZXNzIH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKaW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7CgpleHBvcnQgY29uc3QgUm91dGUgPSBjcmVhdGVGaWxlUm91dGUoIi9kZW1vbnN0cmFjYW8vIikoewogIGhlYWQ6ICgpID0+ICh7CiAgICBtZXRhOiBbCiAgICAgIHsgdGl0bGU6ICJQQVhNRUQgwrcgRXNjb2xoYSBzdWEgRW50cmFkYSIgfSwKICAgICAgeyBuYW1lOiAiZGVzY3JpcHRpb24iLCBjb250ZW50OiAiRXNjb2xoYSBzdWEgZW50cmFkYSBQQVhNRUQ6IENsw61uaWNhLCBDbGllbnRlIG91IENvcnBvcmF0ZS4iIH0sCiAgICAgIHsgcHJvcGVydHk6ICJvZzp0aXRsZSIsIGNvbnRlbnQ6ICJQQVhNRUQgwrcgRXNjb2xoYSBzdWEgRW50cmFkYSIgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOmRlc2NyaXB0aW9uIiwgY29udGVudDogIkVzY29saGEgc3VhIGVudHJhZGEgUEFYTUVEOiBDbMOtbmljYSwgQ2xpZW50ZSBvdSBDb3Jwb3JhdGUuIiB9LAogICAgICB7IHByb3BlcnR5OiAib2c6dHlwZSIsIGNvbnRlbnQ6ICJ3ZWJzaXRlIiB9LAogICAgICB7IG5hbWU6ICJ0d2l0dGVyOmNhcmQiLCBjb250ZW50OiAic3VtbWFyeV9sYXJnZV9pbWFnZSIgfSwKICAgIF0sCiAgfSksCiAgY29tcG9uZW50OiBEZW1vbnN0cmFjYW9JbmRleFBhZ2UsCn0pOwoKZnVuY3Rpb24gRGVtb25zdHJhY2FvSW5kZXhQYWdlKCkgewogIGNvbnN0IHsgbGFuZyB9ID0gdXNlTGFuZygpOwogIGNvbnN0IGMgPSBjb250ZW50LnZpdHJpbmUuZ2F0ZTsKCiAgcmV0dXJuICgKICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0icmVsYXRpdmUgei0xMCBweC00IHNtOnB4LTYgbWQ6cHgtMTAgbGc6cHgtMTYgcGItMjAgcHQtNCBzbTpwdC04Ij4KICAgICAgPGRpdiBjbGFzc05hbWU9InBhcnhpcy1sb2dpbi1jYXJkIHJvdW5kZWQteGwgcC02IHNtOnAtMTAgbWQ6cC0xMiByZWxhdGl2ZSB3LWZ1bGwgbWF4LXctWzcyMHB4XSBteC1hdXRvIj4KICAgICAgICA8UGF4bWVkU3RhdGljTG9nbyBzeW1ib2w9e2ZhbHNlfSBjbGFzc05hbWU9Imp1c3RpZnktY2VudGVyIG1iLTYiIC8+CiAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LVsxMXB4XSB1cHBlcmNhc2UgdHJhY2tpbmctWzAuNDJlbV0gdGV4dC1bY29sb3I6dmFyKC0tZ29sZCldIHRleHQtY2VudGVyIj4KICAgICAgICAgIHt0cihjLmV5ZWJyb3csIGxhbmcpfQogICAgICAgIDwvcD4KICAgICAgICA8aDEgY2xhc3NOYW1lPSJtdC00IGZvbnQtc2VyaWYgdGV4dC1bMzJweF0gbWQ6dGV4dC1bNDJweF0gdGV4dC1jZW50ZXIgbGVhZGluZy10aWdodCI+CiAgICAgICAgICB7dHIoYy50aXRsZVByZSwgbGFuZyl9CiAgICAgICAgICA8ZW0gY2xhc3NOYW1lPSJwYXJ4aXMtZ29sZC10ZXh0IG5vdC1pdGFsaWMiPnt0cihjLnRpdGxlR29sZCwgbGFuZyl9PC9lbT4KICAgICAgICAgIHt0cihjLnRpdGxlUG9zdCwgbGFuZyl9CiAgICAgICAgPC9oMT4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icGFyeGlzLWdvbGQtcnVsZSB3LTIwIG14LWF1dG8gbXktNiIgLz4KICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtY2VudGVyIHRleHQtYmFzZSBtZDp0ZXh0LWxnIHRleHQtZm9yZWdyb3VuZC85MCBmb250LWxpZ2h0IGxlYWRpbmctcmVsYXhlZCBtYXgtdy14bCBteC1hdXRvIj4KICAgICAgICAgIHt0cihjLmxlYWQsIGxhbmcpfQogICAgICAgIDwvcD4KCiAgICAgICAgPGgyIGNsYXNzTmFtZT0ibXQtMTAgbWItNiB0ZXh0LWNlbnRlciB0ZXh0LVsxMXB4XSB1cHBlcmNhc2UgdHJhY2tpbmctWzAuMzJlbV0gdGV4dC1bY29sb3I6dmFyKC0tZ29sZCldIj4KICAgICAgICAgIHt0cihjLmNob29zZVRpdGxlLCBsYW5nKX0KICAgICAgICA8L2gyPgoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCBncmlkLWNvbHMtMSBtZDpncmlkLWNvbHMtMyBnYXAtNSI+CiAgICAgICAgICA8TGluawogICAgICAgICAgICB0bz0iL2RlbW9uc3RyYWNhby9wYWNpZW50ZSIKICAgICAgICAgICAgY2xhc3NOYW1lPSJwYXJ4aXMtYnRuIHBhcnhpcy1idG4tZ2hvc3QgZ3JvdXAgZmxleC1jb2wgaXRlbXMtc3RhcnQgdGV4dC1sZWZ0IGgtYXV0byBweS04IHB4LTciCiAgICAgICAgICA+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0icGFyeGlzLWJ0bi1pbm5lciBmbGV4LWNvbCBpdGVtcy1zdGFydCBnYXAtMyI+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJmb250LXNlcmlmIHRleHQtWzIycHhdIG5vdC1pdGFsaWMgdHJhY2tpbmctbm9ybWFsIG5vcm1hbC1jYXNlIj4KICAgICAgICAgICAgICAgIHt0cihjLnBhdGllbnRDYXJkLCBsYW5nKX0KICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LVsxMnB4XSBsZWFkaW5nLXJlbGF4ZWQgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIGZvbnQtbGlnaHQgbm9ybWFsLWNhc2UgdHJhY2tpbmctbm9ybWFsIj4KICAgICAgICAgICAgICAgIHt0cihjLnBhdGllbnRMZWFkLCBsYW5nKX0KICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgPHNwYW4gYXJpYS1oaWRkZW4gY2xhc3NOYW1lPSJtdC0xIHRyYW5zaXRpb24tdHJhbnNmb3JtIGdyb3VwLWhvdmVyOnRyYW5zbGF0ZS14LTEiPgogICAgICAgICAgICAgICAg4oaSCiAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICA8L0xpbms+CgogICAgICAgICAgPExpbmsKICAgICAgICAgICAgdG89Ii9kZW1vbnN0cmFjYW8vY2xpbmljYSIKICAgICAgICAgICAgY2xhc3NOYW1lPSJwYXJ4aXMtYnRuIHBhcnhpcy1idG4tcHJpbWFyeSBncm91cCBmbGV4LWNvbCBpdGVtcy1zdGFydCB0ZXh0LWxlZnQgaC1hdXRvIHB5LTggcHgtNyIKICAgICAgICAgID4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJwYXJ4aXMtYnRuLWlubmVyIGZsZXgtY29sIGl0ZW1zLXN0YXJ0IGdhcC0zIj4KICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImZvbnQtc2VyaWYgdGV4dC1bMjJweF0gbm90LWl0YWxpYyB0cmFja2luZy1ub3JtYWwgbm9ybWFsLWNhc2UiPgogICAgICAgICAgICAgICAge3RyKGMuY2xpbmljQ2FyZCwgbGFuZyl9CiAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1bMTJweF0gbGVhZGluZy1yZWxheGVkIHRleHQtZm9yZWdyb3VuZC84NSBmb250LWxpZ2h0IG5vcm1hbC1jYXNlIHRyYWNraW5nLW5vcm1hbCI+CiAgICAgICAgICAgICAgICB7dHIoYy5jbGluaWNMZWFkLCBsYW5nKX0KICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgPHNwYW4gYXJpYS1oaWRkZW4gY2xhc3NOYW1lPSJtdC0xIHRyYW5zaXRpb24tdHJhbnNmb3JtIGdyb3VwLWhvdmVyOnRyYW5zbGF0ZS14LTEiPgogICAgICAgICAgICAgICAg4oaSCiAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICA8L0xpbms+CiAgICAgICAgICA8QnV0dG9uIGFzQ2hpbGQgdmFyaWFudD0iZ2hvc3QiIGNsYXNzTmFtZT0icGFyeGlzLWJ0biBwYXJ4aXMtYnRuLWdob3N0IGdyb3VwIGZsZXgtY29sIGl0ZW1zLXN0YXJ0IHRleHQtbGVmdCBoLWF1dG8gcHktOCBweC03IHdoaXRlc3BhY2Utbm9ybWFsIj4KICAgICAgICAgICAgPExpbmsgdG89Ii9kZW1vbnN0cmFjYW8vY29sYWJvcmFkb3IiPgogICAgICAgICAgICAgIDxCcmllZmNhc2VCdXNpbmVzcyBhcmlhLWhpZGRlbiAvPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iZm9udC1zZXJpZiB0ZXh0LVsyMnB4XSBub3JtYWwtY2FzZSI+Q29ycG9yYXRlPC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1bMTJweF0gbGVhZGluZy1yZWxheGVkIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBmb250LWxpZ2h0IG5vcm1hbC1jYXNlIHRyYWNraW5nLW5vcm1hbCI+e3RyKGMuY29sbGFib3JhdG9yTGVhZCwgbGFuZyl9PC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuIGFyaWEtaGlkZGVuPuKGkjwvc3Bhbj4KICAgICAgICAgICAgPC9MaW5rPgogICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgPC9zZWN0aW9uPgogICk7Cn0K
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { useLang, tr } from "@/contexts/LanguageContext";
+import { content } from "@/content/parxis";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
+import { BriefcaseBusiness } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+export const Route = createFileRoute("/demonstracao/")({
+  head: () => ({
+    meta: [
+      { title: "PAXMED · Escolha sua Entrada" },
+      { name: "description", content: "Escolha sua entrada PAXMED: Clínica, Cliente ou Corporate." },
+      { property: "og:title", content: "PAXMED · Escolha sua Entrada" },
+      { property: "og:description", content: "Escolha sua entrada PAXMED: Clínica, Cliente ou Corporate." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: DemonstracaoIndexPage,
+});
+
+function DemonstracaoIndexPage() {
+  const { lang } = useLang();
+  const c = content.vitrine.gate;
+
+  return (
+    <section className="relative z-10 px-4 sm:px-6 md:px-10 lg:px-16 pb-20 pt-4 sm:pt-8">
+      <div className="parxis-login-card rounded-xl p-6 sm:p-10 md:p-12 relative w-full max-w-[720px] mx-auto">
+        <PaxmedStaticLogo symbol={false} className="justify-center mb-6" />
+        <p className="text-[11px] uppercase tracking-[0.42em] text-[color:var(--gold)] text-center">
+          {tr(c.eyebrow, lang)}
+        </p>
+        <h1 className="mt-4 font-serif text-[32px] md:text-[42px] text-center leading-tight">
+          {tr(c.titlePre, lang)}
+          <em className="parxis-gold-text not-italic">{tr(c.titleGold, lang)}</em>
+          {tr(c.titlePost, lang)}
+        </h1>
+        <div className="parxis-gold-rule w-20 mx-auto my-6" />
+        <p className="text-center text-base md:text-lg text-foreground/90 font-light leading-relaxed max-w-xl mx-auto">
+          {tr(c.lead, lang)}
+        </p>
+
+        <h2 className="mt-10 mb-6 text-center text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)]">
+          {tr(c.chooseTitle, lang)}
+        </h2>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <Link
+            to="/demonstracao/paciente"
+            className="parxis-btn parxis-btn-ghost group flex-col items-start text-left h-auto py-8 px-7"
+          >
+            <span className="parxis-btn-inner flex-col items-start gap-3">
+              <span className="font-serif text-[22px] not-italic tracking-normal normal-case">
+                {tr(c.patientCard, lang)}
+              </span>
+              <span className="text-[12px] leading-relaxed text-muted-foreground font-light normal-case tracking-normal">
+                {tr(c.patientLead, lang)}
+              </span>
+              <span aria-hidden className="mt-1 transition-transform group-hover:translate-x-1">
+                →
+              </span>
+            </span>
+          </Link>
+
+          <Link
+            to="/demonstracao/clinica"
+            className="parxis-btn parxis-btn-primary group flex-col items-start text-left h-auto py-8 px-7"
+          >
+            <span className="parxis-btn-inner flex-col items-start gap-3">
+              <span className="font-serif text-[22px] not-italic tracking-normal normal-case">
+                {tr(c.clinicCard, lang)}
+              </span>
+              <span className="text-[12px] leading-relaxed text-foreground/85 font-light normal-case tracking-normal">
+                {tr(c.clinicLead, lang)}
+              </span>
+              <span aria-hidden className="mt-1 transition-transform group-hover:translate-x-1">
+                →
+              </span>
+            </span>
+          </Link>
+          <Button asChild variant="ghost" className="parxis-btn parxis-btn-ghost group flex-col items-start text-left h-auto py-8 px-7 whitespace-normal">
+            <Link to="/demonstracao/colaborador">
+              <BriefcaseBusiness aria-hidden />
+              <span className="font-serif text-[22px] normal-case">Corporate</span>
+              <span className="text-[12px] leading-relaxed text-muted-foreground font-light normal-case tracking-normal">{tr(c.collaboratorLead, lang)}</span>
+              <span aria-hidden>→</span>
+            </Link>
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+}

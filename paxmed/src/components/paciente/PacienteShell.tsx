@@ -1,1 +1,43 @@
-aW1wb3J0IHR5cGUgeyBSZWFjdE5vZGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCBkZXNrdG9wIGZyb20gIkAvYXNzZXRzL2xvZ2luLXN0YW1wLXJlZmluZWQtZGVza3RvcC5wbmcuYXNzZXQuanNvbiI7CmltcG9ydCBtb2JpbGUgZnJvbSAiQC9hc3NldHMvbG9naW4tc3RhbXAtcmVmaW5lZC1tb2JpbGUucG5nLmFzc2V0Lmpzb24iOwppbXBvcnQgeyBQYXhtZWRTdGF0aWNMb2dvIH0gZnJvbSAiQC9jb21wb25lbnRzL1BheG1lZFN0YXRpY0xvZ28iOwppbXBvcnQgeyBFbnRyeUFjY2Vzc0J1dHRvbnMgfSBmcm9tICJAL2NvbXBvbmVudHMvRW50cnlBY2Nlc3NCdXR0b25zIjsKaW1wb3J0IHsgcGFjaWVudGVDb211bVRleHRvcywgdGV4dG8sIHR5cGUgSWRpb21hIH0gZnJvbSAiLi9wYWNpZW50ZS50ZXh0b3MiOwoKZXhwb3J0IHR5cGUgUGFjaWVudGVTaGVsbFByb3BzID0gewogIGlkaW9tYTogSWRpb21hOwogIGNoaWxkcmVuOiBSZWFjdE5vZGU7CiAgc2VsZXRvcklkaW9tYTogUmVhY3ROb2RlOwogIHJvZGFwZTogUmVhY3ROb2RlOwp9OwoKZXhwb3J0IGZ1bmN0aW9uIFBhY2llbnRlU2hlbGwoeyBpZGlvbWEsIGNoaWxkcmVuLCBzZWxldG9ySWRpb21hLCByb2RhcGUgfTogUGFjaWVudGVTaGVsbFByb3BzKSB7CiAgcmV0dXJuICgKICAgIDxtYWluCiAgICAgIGNsYXNzTmFtZT0icGFyeGlzLWFwcCBwYXJ4aXMtbG9naW4tcGFnZSBwYXgtcGFjLXNoZWxsIG1pbi1oLXNjcmVlbiB0ZXh0LWZvcmVncm91bmQgcmVsYXRpdmUiCiAgICAgIHN0eWxlPXt7CiAgICAgICAgWyItLXBhcnhpcy1maXhlZC11cmwiIGFzIHN0cmluZ106IGB1cmwoJHtkZXNrdG9wLnVybH0pYCwKICAgICAgICBbIi0tcGFyeGlzLWZpeGVkLXVybC1tb2JpbGUiIGFzIHN0cmluZ106IGB1cmwoJHttb2JpbGUudXJsfSlgLAogICAgICAgIFsiLS1wYXJ4aXMtYXRlbGllci11cmwiIGFzIHN0cmluZ106IGB1cmwoJHtkZXNrdG9wLnVybH0pYCwKICAgICAgfX0KICAgID4KICAgICAgPGRpdiBjbGFzc05hbWU9InBhcnhpcy1maXhlZC1iZyIgYXJpYS1oaWRkZW4gLz4KICAgICAgPGRpdiBjbGFzc05hbWU9InBhcnhpcy1maXhlZC12ZWlsIiBhcmlhLWhpZGRlbiAvPgogICAgICA8aGVhZGVyIGNsYXNzTmFtZT0icGF4bWVkLXRvcC12ZWlsIHJlbGF0aXZlIHotMjAgZ3JpZCBncmlkLWNvbHMtW21pbm1heCgwLDFmcilfYXV0b10gaXRlbXMtY2VudGVyIGdhcC00IHB4LTQgc206cHgtNiBtZDpweC0xMCBweS01IHNtOnB5LTYiPgogICAgICAgIDxhIGhyZWY9Ii8iIGNsYXNzTmFtZT0iZmxleCBtaW4tdy0wIGl0ZW1zLWNlbnRlciBnYXAtMiBzbTpnYXAtMyIgYXJpYS1sYWJlbD0iUEFYTUVEIOKAlCBpbsOtY2lvIj4KICAgICAgICAgIDxQYXhtZWRTdGF0aWNMb2dvIC8+CiAgICAgICAgPC9hPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMyI+CiAgICAgICAgICA8YSBocmVmPSIvIiBjbGFzc05hbWU9ImhpZGRlbiBtZDppbmxpbmUtZmxleCB0ZXh0LVsxMXB4XSB1cHBlcmNhc2UgdHJhY2tpbmctWzAuMzJlbV0gdGV4dC1mb3JlZ3JvdW5kLzgwIGhvdmVyOnRleHQtW2NvbG9yOnZhcigtLWdvbGQpXSB0cmFuc2l0aW9uLWNvbG9ycyI+CiAgICAgICAgICAgIOKGkCB7dGV4dG8ocGFjaWVudGVDb211bVRleHRvcy5iYWNrLCBpZGlvbWEpfQogICAgICAgICAgPC9hPgogICAgICAgICAge3NlbGV0b3JJZGlvbWF9CiAgICAgICAgPC9kaXY+CiAgICAgIDwvaGVhZGVyPgogICAgICA8ZGl2IGNsYXNzTmFtZT0icmVsYXRpdmUgei0xMCBweC00IHBiLTUgZmxleCBqdXN0aWZ5LWNlbnRlciI+PEVudHJ5QWNjZXNzQnV0dG9ucyBhY3RpdmU9ImNsaWVudGUiIC8+PC9kaXY+CiAgICAgIHtjaGlsZHJlbn0KICAgICAge3JvZGFwZX0KICAgIDwvbWFpbj4KICApOwp9Cg==
+import type { ReactNode } from "react";
+import desktop from "@/assets/login-stamp-refined-desktop.png.asset.json";
+import mobile from "@/assets/login-stamp-refined-mobile.png.asset.json";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
+import { EntryAccessButtons } from "@/components/EntryAccessButtons";
+import { pacienteComumTextos, texto, type Idioma } from "./paciente.textos";
+
+export type PacienteShellProps = {
+  idioma: Idioma;
+  children: ReactNode;
+  seletorIdioma: ReactNode;
+  rodape: ReactNode;
+};
+
+export function PacienteShell({ idioma, children, seletorIdioma, rodape }: PacienteShellProps) {
+  return (
+    <main
+      className="parxis-app parxis-login-page pax-pac-shell min-h-screen text-foreground relative"
+      style={{
+        ["--parxis-fixed-url" as string]: `url(${desktop.url})`,
+        ["--parxis-fixed-url-mobile" as string]: `url(${mobile.url})`,
+        ["--parxis-atelier-url" as string]: `url(${desktop.url})`,
+      }}
+    >
+      <div className="parxis-fixed-bg" aria-hidden />
+      <div className="parxis-fixed-veil" aria-hidden />
+      <header className="paxmed-top-veil relative z-20 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 md:px-10 py-5 sm:py-6">
+        <a href="/" className="flex min-w-0 items-center gap-2 sm:gap-3" aria-label="PAXMED — início">
+          <PaxmedStaticLogo />
+        </a>
+        <div className="flex items-center gap-3">
+          <a href="/" className="hidden md:inline-flex text-[11px] uppercase tracking-[0.32em] text-foreground/80 hover:text-[color:var(--gold)] transition-colors">
+            ← {texto(pacienteComumTextos.back, idioma)}
+          </a>
+          {seletorIdioma}
+        </div>
+      </header>
+      <div className="relative z-10 px-4 pb-5 flex justify-center"><EntryAccessButtons active="cliente" /></div>
+      {children}
+      {rodape}
+    </main>
+  );
+}

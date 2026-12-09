@@ -1,1 +1,129 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlLCBMaW5rIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IEVudHJ5QmFja2Ryb3AgfSBmcm9tICJAL2NvbXBvbmVudHMvRW50cnlCYWNrZHJvcCI7CmltcG9ydCB7IEVudHJ5UGxhdGZvcm1Gb290ZXIgfSBmcm9tICJAL2NvbXBvbmVudHMvRW50cnlQbGF0Zm9ybUZvb3RlciI7CmltcG9ydCB7IEdvbGRDb3JuZXJzIH0gZnJvbSAiQC9jb21wb25lbnRzL0dvbGRDb3JuZXJzIjsKaW1wb3J0IHsgTGFuZ1N3aXRjaGVyIH0gZnJvbSAiQC9jb21wb25lbnRzL0xhbmdTd2l0Y2hlciI7CmltcG9ydCB7IFBheG1lZFN0YXRpY0xvZ28gfSBmcm9tICJAL2NvbXBvbmVudHMvUGF4bWVkU3RhdGljTG9nbyI7CmltcG9ydCB7IHVzZUxhbmcsIHRyIH0gZnJvbSAiQC9jb250ZXh0cy9MYW5ndWFnZUNvbnRleHQiOwppbXBvcnQgeyBjb250ZW50IH0gZnJvbSAiQC9jb250ZW50L3BhcnhpcyI7CgpleHBvcnQgY29uc3QgUm91dGUgPSBjcmVhdGVGaWxlUm91dGUoIi9wbGFub3MiKSh7CiAgaGVhZDogKCkgPT4gKHsKICAgIG1ldGE6IFsKICAgICAgeyB0aXRsZTogIlBBWE1FRCDCtyBWYWxvcmVzIGUgTGljZW5jaWFtZW50byIgfSwKICAgICAgewogICAgICAgIG5hbWU6ICJkZXNjcmlwdGlvbiIsCiAgICAgICAgY29udGVudDoKICAgICAgICAgICJDb21vIG8gdmFsb3IgZG8gUEFYTUVEIMOpIGRlZmluaWRvOiBsaWNlbsOnYSBmdW5kYWRvciwgbGljZW7Dp2EgUEFYTUVEIGUgbGljZW7Dp2Egc3VibGljZW5jaWFudGUsIGNvbSBjb25kacOnw6NvIGNvbWVyY2lhbCBhcHJlc2VudGFkYSBlbSBjYXLDoXRlciBwcml2YWRvLiIsCiAgICAgIH0sCiAgICAgIHsgcHJvcGVydHk6ICJvZzp0aXRsZSIsIGNvbnRlbnQ6ICJQQVhNRUQgwrcgVmFsb3JlcyBlIExpY2VuY2lhbWVudG8iIH0sCiAgICAgIHsKICAgICAgICBwcm9wZXJ0eTogIm9nOmRlc2NyaXB0aW9uIiwKICAgICAgICBjb250ZW50OgogICAgICAgICAgIkxpY2Vuw6dhIGZ1bmRhZG9yLCBsaWNlbsOnYSBQQVhNRUQgZSBsaWNlbsOnYSBzdWJsaWNlbmNpYW50ZS4gTyB2YWxvciDDqSBkZWZpbmlkbyBjb20gYSBjbMOtbmljYSBlIGFwcmVzZW50YWRvIGVtIGNhcsOhdGVyIHByaXZhZG8uIiwKICAgICAgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOnR5cGUiLCBjb250ZW50OiAid2Vic2l0ZSIgfSwKICAgICAgeyBuYW1lOiAidHdpdHRlcjpjYXJkIiwgY29udGVudDogInN1bW1hcnlfbGFyZ2VfaW1hZ2UiIH0sCiAgICBdLAogIH0pLAogIGNvbXBvbmVudDogUGxhbm9zUGFnZSwKfSk7CgpmdW5jdGlvbiBQbGFub3NQYWdlKCkgewogIGNvbnN0IHsgbGFuZyB9ID0gdXNlTGFuZygpOwogIGNvbnN0IGMgPSBjb250ZW50LnBsYW5vczsKCiAgcmV0dXJuICgKICAgIDxtYWluIGNsYXNzTmFtZT0icGFyeGlzLWFwcCBwYXJ4aXMtbG9naW4tcGFnZSByZWxhdGl2ZSBmbGV4IG1pbi1oLXNjcmVlbiBmbGV4LWNvbCB0ZXh0LWZvcmVncm91bmQiPgogICAgICA8RW50cnlCYWNrZHJvcCAvPgogICAgICA8aGVhZGVyIGNsYXNzTmFtZT0icGF4bWVkLXRvcC12ZWlsIHJlbGF0aXZlIHotMjAgcHQtMTIiPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJteC1hdXRvIGZsZXggdy1mdWxsIG1heC13LVsxMDQwcHhdIGZsZXgtd3JhcCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC00IHB4LTQgc206cHgtNiI+CiAgICAgICAgICA8TGluayB0bz0iLyIgYXJpYS1sYWJlbD0iUEFYTUVEIOKAlCBpbsOtY2lvIj4KICAgICAgICAgICAgPFBheG1lZFN0YXRpY0xvZ28gLz4KICAgICAgICAgIDwvTGluaz4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMyBzbTpnYXAtNSI+CiAgICAgICAgICAgIDxMYW5nU3dpdGNoZXIgLz4KICAgICAgICAgICAgPExpbmsKICAgICAgICAgICAgICB0bz0iLyIKICAgICAgICAgICAgICBjbGFzc05hbWU9InRleHQtWzExcHhdIHVwcGVyY2FzZSB0cmFja2luZy1bMC4zMmVtXSB0ZXh0LVtjb2xvcjp2YXIoLS1nb2xkKV0gaG92ZXI6dW5kZXJsaW5lIgogICAgICAgICAgICA+CiAgICAgICAgICAgICAg4oaQIHt0cihjLmJhY2tIb21lLCBsYW5nKX0KICAgICAgICAgICAgPC9MaW5rPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvaGVhZGVyPgoKICAgICAgPGRpdiBjbGFzc05hbWU9InJlbGF0aXZlIHotMTAgbXgtYXV0byB3LWZ1bGwgbWF4LXctWzEwNDBweF0gZmxleC0xIHB4LTQgc206cHgtNiBwYi0xNiI+CiAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC04IHRleHQtWzExcHhdIHVwcGVyY2FzZSB0cmFja2luZy1bMC40MmVtXSB0ZXh0LVtjb2xvcjp2YXIoLS1nb2xkKV0iPgogICAgICAgICAge3RyKGMuZXllYnJvdywgbGFuZyl9CiAgICAgICAgPC9wPgogICAgICAgIDxoMSBjbGFzc05hbWU9Im10LTMgZm9udC1zZXJpZiB0ZXh0LVszNHB4XSBtZDp0ZXh0LVs0OHB4XSBsZWFkaW5nLXRpZ2h0Ij4KICAgICAgICAgIHt0cihjLnRpdGxlUHJlLCBsYW5nKX0KICAgICAgICAgIDxlbSBjbGFzc05hbWU9InBhcnhpcy1nb2xkLXRleHQgbm90LWl0YWxpYyI+e3RyKGMudGl0bGVHb2xkLCBsYW5nKX08L2VtPgogICAgICAgICAge3RyKGMudGl0bGVQb3N0LCBsYW5nKX0KICAgICAgICA8L2gxPgogICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtNCBtYXgtdy1bNzIwcHhdIHRleHQtZm9yZWdyb3VuZC84MCBsZWFkaW5nLXJlbGF4ZWQiPnt0cihjLmxlYWQsIGxhbmcpfTwvcD4KCiAgICAgICAgPGRpdiBjbGFzc05hbWU9Im10LTEwIGdyaWQgZ2FwLTYgbGc6Z3JpZC1jb2xzLTMiPgogICAgICAgICAge2MudGllcnMubWFwKCh0KSA9PiAoCiAgICAgICAgICAgIDxzZWN0aW9uIGtleT17dHIodC50aXRsZSwgbGFuZyl9IGNsYXNzTmFtZT0icGFyeGlzLWxvZ2luLWNhcmQgcmVsYXRpdmUgZmxleCBoLWZ1bGwgZmxleC1jb2wgcm91bmRlZC14bCBwLTYgc206cC03Ij4KICAgICAgICAgICAgICA8R29sZENvcm5lcnMgaW5zZXQ9ezEyfSBzaXplPXsyMH0gdGhpY2tuZXNzPXsxLjV9IC8+CiAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LVsxMHB4XSB1cHBlcmNhc2UgdHJhY2tpbmctWzAuMzJlbV0gdGV4dC1bY29sb3I6dmFyKC0tZ29sZCldIj4KICAgICAgICAgICAgICAgIHt0cih0LmJhZGdlLCBsYW5nKX0KICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgICAgPGgyIGNsYXNzTmFtZT0ibXQtMyBmb250LXNlcmlmIHRleHQtWzI2cHhdIGxlYWRpbmctdGlnaHQiPnt0cih0LnRpdGxlLCBsYW5nKX08L2gyPgogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtMyB0ZXh0LVsxNHB4XSB0ZXh0LWZvcmVncm91bmQvNzUgbGVhZGluZy1yZWxheGVkIj57dHIodC5sZWFkLCBsYW5nKX08L3A+CiAgICAgICAgICAgICAgPHVsIGNsYXNzTmFtZT0ibXQtNSBzcGFjZS15LTIgdGV4dC1bMTRweF0gdGV4dC1mb3JlZ3JvdW5kLzg1IGxpc3QtZGlzYyBwbC01Ij4KICAgICAgICAgICAgICAgIHt0Lml0ZW1zLm1hcCgoaXQpID0+ICgKICAgICAgICAgICAgICAgICAgPGxpIGtleT17dHIoaXQsIGxhbmcpfT57dHIoaXQsIGxhbmcpfTwvbGk+CiAgICAgICAgICAgICAgICApKX0KICAgICAgICAgICAgICA8L3VsPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC1hdXRvIHB0LTgiPgogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImJvcmRlci10IGJvcmRlci1bY29sb3I6dmFyKC0tZ29sZCldLzIwIHB0LTQiPgogICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LVsxMHB4XSB1cHBlcmNhc2UgdHJhY2tpbmctWzAuMzJlbV0gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICAgICAgICAgICAge3RyKGMucHJpY2VMYWJlbCwgbGFuZyl9CiAgICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTEgZm9udC1zZXJpZiB0ZXh0LVsyMnB4XSB0ZXh0LVtjb2xvcjp2YXIoLS1nb2xkKV0iPgogICAgICAgICAgICAgICAgICB7dHIoYy5wcmljZVZhbHVlLCBsYW5nKX0KICAgICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtMSB0ZXh0LVsxMnB4XSB0ZXh0LWZvcmVncm91bmQvNjAiPnt0cihjLnByaWNlTm90ZSwgbGFuZyl9PC9wPgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDwvc2VjdGlvbj4KICAgICAgICAgICkpfQogICAgICAgIDwvZGl2PgoKICAgICAgICA8c2VjdGlvbiBjbGFzc05hbWU9InBhcnhpcy1sb2dpbi1jYXJkIHJvdW5kZWQteGwgcC02IHNtOnAtNyBtdC02Ij4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1bMTBweF0gdXBwZXJjYXNlIHRyYWNraW5nLVswLjMyZW1dIHRleHQtW2NvbG9yOnZhcigtLWdvbGQpXSI+CiAgICAgICAgICAgIHt0cihjLnNlcGFyYXRlVGl0bGUsIGxhbmcpfQogICAgICAgICAgPC9wPgogICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0zIHRleHQtWzE0cHhdIHRleHQtZm9yZWdyb3VuZC84MCBsZWFkaW5nLXJlbGF4ZWQgbWF4LXctWzc2MHB4XSI+CiAgICAgICAgICAgIHt0cihjLnNlcGFyYXRlQm9keSwgbGFuZyl9CiAgICAgICAgICA8L3A+CiAgICAgICAgPC9zZWN0aW9uPgoKICAgICAgICA8c2VjdGlvbiBjbGFzc05hbWU9InBhcnhpcy1sb2dpbi1jYXJkIHJvdW5kZWQteGwgcC02IHNtOnAtOCBtdC02IHRleHQtY2VudGVyIj4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1bMTBweF0gdXBwZXJjYXNlIHRyYWNraW5nLVswLjMyZW1dIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAgICAgIHt0cihjLmNsb3NpbmdMYWJlbCwgbGFuZyl9CiAgICAgICAgICA8L3A+CiAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTMgZm9udC1zZXJpZiB0ZXh0LVs1NnB4XSBsZWFkaW5nLW5vbmUgdGV4dC1bY29sb3I6dmFyKC0tZ29sZCldIj4KICAgICAgICAgICAge3RyKGMuc2VhdHMsIGxhbmcpfQogICAgICAgICAgPC9wPgogICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0yIHRleHQtWzEwcHhdIHVwcGVyY2FzZSB0cmFja2luZy1bMC4zMmVtXSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPgogICAgICAgICAgICB7dHIoYy5zZWF0c0xhYmVsLCBsYW5nKX0KICAgICAgICAgIDwvcD4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC03IGZsZXggZmxleC13cmFwIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciBnYXAtMyI+CiAgICAgICAgICAgIDxMaW5rIHRvPSIvY29udml0ZSIgY2xhc3NOYW1lPSJwYXJ4aXMtYnRuIHBhcnhpcy1idG4tcHJpbWFyeSI+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJwYXJ4aXMtYnRuLWlubmVyIj57dHIoYy5jdGFQcmltYXJ5LCBsYW5nKX08L3NwYW4+CiAgICAgICAgICAgIDwvTGluaz4KICAgICAgICAgICAgPExpbmsgdG89Ii8iIGhhc2g9ImNvbnRhdG8iIGNsYXNzTmFtZT0icGFyeGlzLWJ0biBwYXJ4aXMtYnRuLWdob3N0Ij4KICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InBhcnhpcy1idG4taW5uZXIiPnt0cihjLmN0YVNlY29uZGFyeSwgbGFuZyl9PC9zcGFuPgogICAgICAgICAgICA8L0xpbms+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L3NlY3Rpb24+CiAgICAgIDwvZGl2PgoKICAgICAgPEVudHJ5UGxhdGZvcm1Gb290ZXIgLz4KICAgIDwvbWFpbj4KICApOwp9Cg==
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { EntryBackdrop } from "@/components/EntryBackdrop";
+import { EntryPlatformFooter } from "@/components/EntryPlatformFooter";
+import { GoldCorners } from "@/components/GoldCorners";
+import { LangSwitcher } from "@/components/LangSwitcher";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
+import { useLang, tr } from "@/contexts/LanguageContext";
+import { content } from "@/content/parxis";
+
+export const Route = createFileRoute("/planos")({
+  head: () => ({
+    meta: [
+      { title: "PAXMED · Valores e Licenciamento" },
+      {
+        name: "description",
+        content:
+          "Como o valor do PAXMED é definido: licença fundador, licença PAXMED e licença sublicenciante, com condição comercial apresentada em caráter privado.",
+      },
+      { property: "og:title", content: "PAXMED · Valores e Licenciamento" },
+      {
+        property: "og:description",
+        content:
+          "Licença fundador, licença PAXMED e licença sublicenciante. O valor é definido com a clínica e apresentado em caráter privado.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: PlanosPage,
+});
+
+function PlanosPage() {
+  const { lang } = useLang();
+  const c = content.planos;
+
+  return (
+    <main className="parxis-app parxis-login-page relative flex min-h-screen flex-col text-foreground">
+      <EntryBackdrop />
+      <header className="paxmed-top-veil relative z-20 pt-12">
+        <div className="mx-auto flex w-full max-w-[1040px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6">
+          <Link to="/" aria-label="PAXMED — início">
+            <PaxmedStaticLogo />
+          </Link>
+          <div className="flex items-center gap-3 sm:gap-5">
+            <LangSwitcher />
+            <Link
+              to="/"
+              className="text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] hover:underline"
+            >
+              ← {tr(c.backHome, lang)}
+            </Link>
+          </div>
+        </div>
+      </header>
+
+      <div className="relative z-10 mx-auto w-full max-w-[1040px] flex-1 px-4 sm:px-6 pb-16">
+        <p className="mt-8 text-[11px] uppercase tracking-[0.42em] text-[color:var(--gold)]">
+          {tr(c.eyebrow, lang)}
+        </p>
+        <h1 className="mt-3 font-serif text-[34px] md:text-[48px] leading-tight">
+          {tr(c.titlePre, lang)}
+          <em className="parxis-gold-text not-italic">{tr(c.titleGold, lang)}</em>
+          {tr(c.titlePost, lang)}
+        </h1>
+        <p className="mt-4 max-w-[720px] text-foreground/80 leading-relaxed">{tr(c.lead, lang)}</p>
+
+        <div className="mt-10 grid gap-6 lg:grid-cols-3">
+          {c.tiers.map((t) => (
+            <section key={tr(t.title, lang)} className="parxis-login-card relative flex h-full flex-col rounded-xl p-6 sm:p-7">
+              <GoldCorners inset={12} size={20} thickness={1.5} />
+              <p className="text-[10px] uppercase tracking-[0.32em] text-[color:var(--gold)]">
+                {tr(t.badge, lang)}
+              </p>
+              <h2 className="mt-3 font-serif text-[26px] leading-tight">{tr(t.title, lang)}</h2>
+              <p className="mt-3 text-[14px] text-foreground/75 leading-relaxed">{tr(t.lead, lang)}</p>
+              <ul className="mt-5 space-y-2 text-[14px] text-foreground/85 list-disc pl-5">
+                {t.items.map((it) => (
+                  <li key={tr(it, lang)}>{tr(it, lang)}</li>
+                ))}
+              </ul>
+              <div className="mt-auto pt-8">
+                <div className="border-t border-[color:var(--gold)]/20 pt-4">
+                <p className="text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
+                  {tr(c.priceLabel, lang)}
+                </p>
+                <p className="mt-1 font-serif text-[22px] text-[color:var(--gold)]">
+                  {tr(c.priceValue, lang)}
+                </p>
+                <p className="mt-1 text-[12px] text-foreground/60">{tr(c.priceNote, lang)}</p>
+                </div>
+              </div>
+            </section>
+          ))}
+        </div>
+
+        <section className="parxis-login-card rounded-xl p-6 sm:p-7 mt-6">
+          <p className="text-[10px] uppercase tracking-[0.32em] text-[color:var(--gold)]">
+            {tr(c.separateTitle, lang)}
+          </p>
+          <p className="mt-3 text-[14px] text-foreground/80 leading-relaxed max-w-[760px]">
+            {tr(c.separateBody, lang)}
+          </p>
+        </section>
+
+        <section className="parxis-login-card rounded-xl p-6 sm:p-8 mt-6 text-center">
+          <p className="text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
+            {tr(c.closingLabel, lang)}
+          </p>
+          <p className="mt-3 font-serif text-[56px] leading-none text-[color:var(--gold)]">
+            {tr(c.seats, lang)}
+          </p>
+          <p className="mt-2 text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
+            {tr(c.seatsLabel, lang)}
+          </p>
+          <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+            <Link to="/convite" className="parxis-btn parxis-btn-primary">
+              <span className="parxis-btn-inner">{tr(c.ctaPrimary, lang)}</span>
+            </Link>
+            <Link to="/" hash="contato" className="parxis-btn parxis-btn-ghost">
+              <span className="parxis-btn-inner">{tr(c.ctaSecondary, lang)}</span>
+            </Link>
+          </div>
+        </section>
+      </div>
+
+      <EntryPlatformFooter />
+    </main>
+  );
+}

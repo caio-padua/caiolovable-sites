@@ -1,1 +1,90 @@
-IiIiTWFuYWdlciBtaWdyYXRpb246IG1vY2tlZCB3cml0ZXMsIGxpdmUgc3RhdHVzIGxvb2t1cCwgbm8gcHJvZHVjdGlvbiByZWNvcmRzIGNyZWF0ZWQuIiIiCmltcG9ydCBhc3luY2lvCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHBsYXl3cmlnaHQuYXN5bmNfYXBpIGltcG9ydCBhc3luY19wbGF5d3JpZ2h0Cgphc3luYyBkZWYgbWFpbigpOgogICAgYXN5bmMgd2l0aCBhc3luY19wbGF5d3JpZ2h0KCkgYXMgcDoKICAgICAgICBicm93c2VyID0gYXdhaXQgcC5jaHJvbWl1bS5sYXVuY2goaGVhZGxlc3M9VHJ1ZSkKICAgICAgICBjb250ZXh0ID0gYXdhaXQgYnJvd3Nlci5uZXdfY29udGV4dChyZWR1Y2VkX21vdGlvbj0ncmVkdWNlJywgdmlld3BvcnQ9eyJ3aWR0aCI6ODk2LCJoZWlnaHQiOjY3OH0pCiAgICAgICAgcGFnZSA9IGF3YWl0IGNvbnRleHQubmV3X3BhZ2UoKQogICAgICAgIGVycm9ycyA9IFtdCiAgICAgICAgcGFnZS5vbigncGFnZWVycm9yJywgbGFtYmRhIGU6IGVycm9ycy5hcHBlbmQoc3RyKGUpKSkKICAgICAgICByZXF1ZXN0cyA9IFtdCiAgICAgICAgbW9kZSA9IHsnZmFpbCc6IFRydWV9CiAgICAgICAgYXN5bmMgZGVmIGV4dGVybmFsKHJvdXRlKToKICAgICAgICAgICAgcmVxID0gcm91dGUucmVxdWVzdAogICAgICAgICAgICByZXF1ZXN0cy5hcHBlbmQoKHJlcS51cmwsIHJlcS5wb3N0X2RhdGFfanNvbikpCiAgICAgICAgICAgIGlmIG1vZGVbJ2ZhaWwnXToKICAgICAgICAgICAgICAgIGF3YWl0IHJvdXRlLmZ1bGZpbGwoc3RhdHVzPTUwMywgY29udGVudF90eXBlPSdhcHBsaWNhdGlvbi9qc29uJywgYm9keT0neyJlcnJvciI6InVuYXZhaWxhYmxlIn0nKQogICAgICAgICAgICBlbGlmIHJlcS51cmwuZW5kc3dpdGgoJy92aXRyaW5lLWNvbnZpdGVzL3N0YXR1cycpOgogICAgICAgICAgICAgICAgYXdhaXQgcm91dGUuZnVsZmlsbChzdGF0dXM9MjAwLCBjb250ZW50X3R5cGU9J2FwcGxpY2F0aW9uL2pzb24nLCBib2R5PSd7ImZvdW5kIjp0cnVlLCJzdGF0dXMiOiJyZWNlYmlkYSIsImNyaWFkb0VtIjoiMjAyNi0xMi0wOFQwMDowMDowMFoiLCJhdHVhbGl6YWRvRW0iOiIyMDI2LTEyLTA4VDAwOjAwOjAwWiJ9JykKICAgICAgICAgICAgZWxpZiByZXEudXJsLmVuZHN3aXRoKCcvdml0cmluZS1jb252aXRlcycpOgogICAgICAgICAgICAgICAgYXdhaXQgcm91dGUuZnVsZmlsbChzdGF0dXM9MjAxLCBjb250ZW50X3R5cGU9J2FwcGxpY2F0aW9uL2pzb24nLCBib2R5PSd7Im9rIjp0cnVlLCJwcm90b2NvbG8iOiJQWE0tQUJDRC0yMzQ1In0nKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgYXdhaXQgcm91dGUuZnVsZmlsbChzdGF0dXM9MjAwLCBjb250ZW50X3R5cGU9J2FwcGxpY2F0aW9uL2pzb24nLCBib2R5PSd7Im9rIjp0cnVlfScpCiAgICAgICAgYXdhaXQgY29udGV4dC5yb3V0ZSgnKiovYXBpL3ZpdHJpbmUtY29udGF0b3MnLCBleHRlcm5hbCkKICAgICAgICBhd2FpdCBjb250ZXh0LnJvdXRlKCcqKi9hcGkvdml0cmluZS1jb252aXRlcycsIGV4dGVybmFsKQogICAgICAgIGF3YWl0IGNvbnRleHQucm91dGUoJyoqL2FwaS92aXRyaW5lLWNvbnZpdGVzL3N0YXR1cycsIGV4dGVybmFsKQogICAgICAgIGxvY2FsX3dyaXRlcyA9IFtdCiAgICAgICAgcGFnZS5vbigncmVxdWVzdCcsIGxhbWJkYSByZXE6IGxvY2FsX3dyaXRlcy5hcHBlbmQocmVxLnVybCkgaWYgJy9yZXN0L3YxLycgaW4gcmVxLnVybCBlbHNlIE5vbmUpCiAgICAgICAgYXdhaXQgcGFnZS5nb3RvKCdodHRwOi8vbG9jYWxob3N0OjgwODAnLCB3YWl0X3VudGlsPSduZXR3b3JraWRsZScpCiAgICAgICAgZm9yIG5hbWUsIHZhbHVlIGluIHsnbm9tZSc6J0F1ZGl0b3JpYSBpbnRlZ3Jhw6fDo28nLCdlbWFpbCc6J2F1ZGl0QGV4YW1wbGUuaW52YWxpZCcsJ2NsaW5pY2EnOidDbMOtbmljYSBhdWRpdG9yaWEnLCduZWNlc3NpZGFkZSc6J1ZlcmlmaWNhciBpbnRlZ3Jhw6fDo28gZG8gTWFuYWdlcid9Lml0ZW1zKCk6CiAgICAgICAgICAgIGF3YWl0IHBhZ2UubG9jYXRvcihmJ1tuYW1lPSJ7bmFtZX0iXScpLmZpbGwodmFsdWUpCiAgICAgICAgYXdhaXQgcGFnZS5sb2NhdG9yKCdbbmFtZT0iZXNwZWNpYWxpZGFkZSJdJykuc2VsZWN0X29wdGlvbihpbmRleD0xKQogICAgICAgIGF3YWl0IHBhZ2UubG9jYXRvcignI2NvbnRhdG8gaW5wdXRbdHlwZT0iY2hlY2tib3giXScpLmNoZWNrKCkKICAgICAgICBzdWJtaXQgPSBwYWdlLmxvY2F0b3IoJyNjb250YXRvIGJ1dHRvblt0eXBlPSJzdWJtaXQiXScpCiAgICAgICAgYXdhaXQgc3VibWl0LnByZXNzKCdFbnRlcicpCiAgICAgICAgYXdhaXQgcGFnZS53YWl0X2Zvcl90aW1lb3V0KDgwMCkKICAgICAgICBhc3NlcnQgYXdhaXQgc3VibWl0LmNvdW50KCkgPT0gMQogICAgICAgIGFzc2VydCBhd2FpdCBwYWdlLmxvY2F0b3IoJ1tuYW1lPSJub21lIl0nKS5pbnB1dF92YWx1ZSgpID09ICdBdWRpdG9yaWEgaW50ZWdyYcOnw6NvJwogICAgICAgIGF3YWl0IHBhZ2UubG9jYXRvcignI2NvbnRhdG8nKS5zY3JlZW5zaG90KHBhdGg9Jy90bXAvYnJvd3Nlci9tYW5hZ2VyLW1pZ3JhdGlvbi9jb250YWN0LWZhaWx1cmUucG5nJykKICAgICAgICBtb2RlWydmYWlsJ10gPSBGYWxzZQogICAgICAgIGF3YWl0IHN1Ym1pdC5wcmVzcygnRW50ZXInKQogICAgICAgIGF3YWl0IHBhZ2Uud2FpdF9mb3JfdGltZW91dCg4MDApCiAgICAgICAgYXNzZXJ0IGF3YWl0IHBhZ2UubG9jYXRvcignI2NvbnRhdG8gZm9ybScpLmNvdW50KCkgPT0gMAogICAgICAgIGFzc2VydCBsZW4ocmVxdWVzdHMpID09IDIgYW5kIGFsbCh1cmwgPT0gJ2h0dHBzOi8vcGF4bWVkLmNvbS5ici9hcGkvdml0cmluZS1jb250YXRvcycgZm9yIHVybCwgXyBpbiByZXF1ZXN0cykKICAgICAgICBhc3NlcnQgcmVxdWVzdHNbMV1bMV1bJ2NvbnNlbnRpbWVudG8nXSBpcyBUcnVlCiAgICAgICAgYXdhaXQgcGFnZS5sb2NhdG9yKCcjY29udGF0bycpLnNjcmVlbnNob3QocGF0aD0nL3RtcC9icm93c2VyL21hbmFnZXItbWlncmF0aW9uL2NvbnRhY3Qtc3VjY2Vzcy5wbmcnKQogICAgICAgIGF3YWl0IHBhZ2UuZ290bygnaHR0cDovL2xvY2FsaG9zdDo4MDgwL2NvbnZpdGUnLCB3YWl0X3VudGlsPSduZXR3b3JraWRsZScpCiAgICAgICAgZm9yIG5hbWUsIHZhbHVlIGluIHsnbm9tZSc6J0F1ZGl0b3JpYSBpbnRlZ3Jhw6fDo28nLCdlbWFpbCc6J2F1ZGl0QGV4YW1wbGUuaW52YWxpZCcsJ2NybSc6JzEyMzQ1JywndWYnOidTUCcsJ2VzcGVjaWFsaWRhZGUnOidJbnRlZ3JhdGl2YScsJ2NpZGFkZSc6J1PDo28gUGF1bG8nfS5pdGVtcygpOgogICAgICAgICAgICBhd2FpdCBwYWdlLmxvY2F0b3IoZidbbmFtZT0ie25hbWV9Il0nKS5maWxsKHZhbHVlKQogICAgICAgIGF3YWl0IHBhZ2UubG9jYXRvcignaW5wdXRbdHlwZT0iY2hlY2tib3giXScpLmNoZWNrKCkKICAgICAgICBhd2FpdCBwYWdlLmdldF9ieV9yb2xlKCdidXR0b24nLCBuYW1lPSdFbnZpYXIgc29saWNpdGHDp8OjbycpLnByZXNzKCdFbnRlcicpCiAgICAgICAgYXdhaXQgcGFnZS5nZXRfYnlfdGVzdF9pZCgncHJvdG9jb2xvJykud2FpdF9mb3IoKQogICAgICAgIGFzc2VydCBhd2FpdCBwYWdlLmdldF9ieV90ZXN0X2lkKCdwcm90b2NvbG8nKS5pbm5lcl90ZXh0KCkgPT0gJ1BYTS1BQkNELTIzNDUnCiAgICAgICAgYXdhaXQgcGFnZS5nZXRfYnlfcm9sZSgnYnV0dG9uJywgbmFtZT0nQ29uc3VsdGFyJywgZXhhY3Q9VHJ1ZSkucHJlc3MoJ0VudGVyJykKICAgICAgICBhd2FpdCBwYWdlLndhaXRfZm9yX3RpbWVvdXQoODAwKQogICAgICAgIGF3YWl0IHBhZ2Uuc2NyZWVuc2hvdChwYXRoPScvdG1wL2Jyb3dzZXIvbWFuYWdlci1taWdyYXRpb24vaW52aXRlLXN1Y2Nlc3MucG5nJykKICAgICAgICBhc3NlcnQgbm90IGxvY2FsX3dyaXRlcwogICAgICAgIHByaW50KCdNb2NrZWQgY29udGFjdDogSFRUUCBmYWlsdXJlIHJldGFpbnMgZm9ybTsgYWNrbm93bGVkZ2VkIHN1Y2Nlc3MgY29uZmlybXMuIEludml0ZTogTWFuYWdlciBwcm90b2NvbCByZXR1cm5lZCBhbmQgc3RhdHVzIGNvbnN1bHRlZC4gTm8gbG9jYWwgZGF0YWJhc2UgcmVxdWVzdHMuJykKICAgICAgICAjIFJlYWwgcmVhZC1vbmx5IGxvb2t1cCB0aHJvdWdoIFVJLCBkZWxpYmVyYXRlbHkgbm9uZXhpc3RlbnQgaWRlbnRpdHkuCiAgICAgICAgYXdhaXQgY29udGV4dC51bnJvdXRlKCcqKi9hcGkvdml0cmluZS1jb252aXRlcy9zdGF0dXMnLCBleHRlcm5hbCkKICAgICAgICBhd2FpdCBwYWdlLmdvdG8oJ2h0dHA6Ly9sb2NhbGhvc3Q6ODA4MC9jb252aXRlJywgd2FpdF91bnRpbD0nbmV0d29ya2lkbGUnKQogICAgICAgIHByaW50KCdRdWVyeSBpbnB1dHM6JywgYXdhaXQgcGFnZS5sb2NhdG9yKCdpbnB1dCcpLmV2YWx1YXRlX2FsbCgnKGVscykgPT4gZWxzLm1hcChlPT4oe25hbWU6ZS5uYW1lLHBsYWNlaG9sZGVyOmUucGxhY2Vob2xkZXJ9KSknKSkKICAgICAgICAjIFF1ZXJ5IGZpZWxkcyBhcmUgdGhlIGxhc3QgdHdvIG5vbi1jaGVja2JveCBpbnB1dHMuCiAgICAgICAgaW5wdXRzID0gcGFnZS5sb2NhdG9yKCdpbnB1dDpub3QoW3R5cGU9ImNoZWNrYm94Il0pJykKICAgICAgICBhd2FpdCBpbnB1dHMubnRoKGF3YWl0IGlucHV0cy5jb3VudCgpLTIpLmZpbGwoJ1BYTS1aWlpaLTk5OTknKQogICAgICAgIGF3YWl0IGlucHV0cy5udGgoYXdhaXQgaW5wdXRzLmNvdW50KCktMSkuZmlsbCgnbWlncmF0aW9uLWNoZWNrQGV4YW1wbGUuaW52YWxpZCcpCiAgICAgICAgYXdhaXQgcGFnZS5nZXRfYnlfcm9sZSgnYnV0dG9uJywgbmFtZT0nQ29uc3VsdGFyJywgZXhhY3Q9VHJ1ZSkucHJlc3MoJ0VudGVyJykKICAgICAgICBhd2FpdCBwYWdlLmdldF9ieV90ZXh0KCdOw6NvIGZvaSBwb3Nzw612ZWwgY29uc3VsdGFyIGFnb3JhLicsIGV4YWN0PUZhbHNlKS53YWl0X2Zvcih0aW1lb3V0PTI1MDAwKQogICAgICAgIGFzc2VydCBhd2FpdCBwYWdlLmdldF9ieV90ZXN0X2lkKCdzdGF0dXMnKS5jb3VudCgpID09IDAKICAgICAgICBwcmludCgnTGl2ZSBsb2NhbGhvc3QgbG9va3VwOiBNYW5hZ2VyIHJlamVjdHMgdGhpcyBvcmlnaW47IFVJIHNob3dzIGZhaWx1cmUsIG5vdCBhIGZhbHNlIG1pc3NpbmctcmVjb3JkIHJlc3VsdC4nKQogICAgICAgIGF3YWl0IHBhZ2Uuc2NyZWVuc2hvdChwYXRoPScvdG1wL2Jyb3dzZXIvbWFuYWdlci1taWdyYXRpb24vbGl2ZS1xdWVyeS5wbmcnKQogICAgICAgIGF3YWl0IHBhZ2UuZ290bygnaHR0cDovL2xvY2FsaG9zdDo4MDgwL2FkbWluJywgd2FpdF91bnRpbD0nbmV0d29ya2lkbGUnKQogICAgICAgIGFzc2VydCBhd2FpdCBwYWdlLmxvY2F0b3IoJ2FbaHJlZj0iaHR0cHM6Ly9wYXhtZWQuY29tLmJyL3ZpdHJpbmUtY29udGF0b3MiXScpLmNvdW50KCkgPT0gMQogICAgICAgIGFzc2VydCBhd2FpdCBwYWdlLmxvY2F0b3IoJ2lucHV0W3R5cGU9InBhc3N3b3JkIl0nKS5jb3VudCgpID09IDAKICAgICAgICBhd2FpdCBwYWdlLmxvY2F0b3IoJ2FbaHJlZj0iaHR0cHM6Ly9wYXhtZWQuY29tLmJyL3ZpdHJpbmUtY29udGF0b3MiXScpLnByZXNzKCdFbnRlcicpCiAgICAgICAgYXdhaXQgcGFnZS53YWl0X2Zvcl9sb2FkX3N0YXRlKCdkb21jb250ZW50bG9hZGVkJykKICAgICAgICBhd2FpdCBwYWdlLndhaXRfZm9yX3RpbWVvdXQoMjUwMCkKICAgICAgICBwcmludCgnTWFuYWdlciBwYW5lbCBhY2Nlc3MgbGFuZHM6JywgcGFnZS51cmwpCiAgICAgICAgYXdhaXQgcGFnZS5zY3JlZW5zaG90KHBhdGg9Jy90bXAvYnJvd3Nlci9tYW5hZ2VyLW1pZ3JhdGlvbi9tYW5hZ2VyLWdhdGUucG5nJykKICAgICAgICBhd2FpdCBwYWdlLmdvdG8oJ2h0dHA6Ly9sb2NhbGhvc3Q6ODA4MC9hZG1pbicsIHdhaXRfdW50aWw9J25ldHdvcmtpZGxlJykKICAgICAgICBhd2FpdCBwYWdlLnNldF92aWV3cG9ydF9zaXplKHsnd2lkdGgnOjM5MCwnaGVpZ2h0Jzo4NDR9KQogICAgICAgIGF3YWl0IHBhZ2Uuc2NyZWVuc2hvdChwYXRoPScvdG1wL2Jyb3dzZXIvbWFuYWdlci1taWdyYXRpb24vYWRtaW4tbW9iaWxlLnBuZycpCiAgICAgICAgYXNzZXJ0IGF3YWl0IHBhZ2UuZXZhbHVhdGUoJ2RvY3VtZW50LmRvY3VtZW50RWxlbWVudC5zY3JvbGxXaWR0aCA8PSBpbm5lcldpZHRoJykKICAgICAgICBwcmludCgnUGFnZSBlcnJvcnMgb2JzZXJ2ZWQ6JywgZXJyb3JzKQogICAgICAgIGF3YWl0IGJyb3dzZXIuY2xvc2UoKQoKYXN5bmNpby5ydW4obWFpbigpKQo=
+"""Manager migration: mocked writes, live status lookup, no production records created."""
+import asyncio
+import json
+from pathlib import Path
+from playwright.async_api import async_playwright
+
+async def main():
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(headless=True)
+        context = await browser.new_context(reduced_motion='reduce', viewport={"width":896,"height":678})
+        page = await context.new_page()
+        errors = []
+        page.on('pageerror', lambda e: errors.append(str(e)))
+        requests = []
+        mode = {'fail': True}
+        async def external(route):
+            req = route.request
+            requests.append((req.url, req.post_data_json))
+            if mode['fail']:
+                await route.fulfill(status=503, content_type='application/json', body='{"error":"unavailable"}')
+            elif req.url.endswith('/vitrine-convites/status'):
+                await route.fulfill(status=200, content_type='application/json', body='{"found":true,"status":"recebida","criadoEm":"2026-12-08T00:00:00Z","atualizadoEm":"2026-12-08T00:00:00Z"}')
+            elif req.url.endswith('/vitrine-convites'):
+                await route.fulfill(status=201, content_type='application/json', body='{"ok":true,"protocolo":"PXM-ABCD-2345"}')
+            else:
+                await route.fulfill(status=200, content_type='application/json', body='{"ok":true}')
+        await context.route('**/api/vitrine-contatos', external)
+        await context.route('**/api/vitrine-convites', external)
+        await context.route('**/api/vitrine-convites/status', external)
+        local_writes = []
+        page.on('request', lambda req: local_writes.append(req.url) if '/rest/v1/' in req.url else None)
+        await page.goto('http://localhost:8080', wait_until='networkidle')
+        for name, value in {'nome':'Auditoria integração','email':'audit@example.invalid','clinica':'Clínica auditoria','necessidade':'Verificar integração do Manager'}.items():
+            await page.locator(f'[name="{name}"]').fill(value)
+        await page.locator('[name="especialidade"]').select_option(index=1)
+        await page.locator('#contato input[type="checkbox"]').check()
+        submit = page.locator('#contato button[type="submit"]')
+        await submit.press('Enter')
+        await page.wait_for_timeout(800)
+        assert await submit.count() == 1
+        assert await page.locator('[name="nome"]').input_value() == 'Auditoria integração'
+        await page.locator('#contato').screenshot(path='/tmp/browser/manager-migration/contact-failure.png')
+        mode['fail'] = False
+        await submit.press('Enter')
+        await page.wait_for_timeout(800)
+        assert await page.locator('#contato form').count() == 0
+        assert len(requests) == 2 and all(url == 'https://paxmed.com.br/api/vitrine-contatos' for url, _ in requests)
+        assert requests[1][1]['consentimento'] is True
+        await page.locator('#contato').screenshot(path='/tmp/browser/manager-migration/contact-success.png')
+        await page.goto('http://localhost:8080/convite', wait_until='networkidle')
+        for name, value in {'nome':'Auditoria integração','email':'audit@example.invalid','crm':'12345','uf':'SP','especialidade':'Integrativa','cidade':'São Paulo'}.items():
+            await page.locator(f'[name="{name}"]').fill(value)
+        await page.locator('input[type="checkbox"]').check()
+        await page.get_by_role('button', name='Enviar solicitação').press('Enter')
+        await page.get_by_test_id('protocolo').wait_for()
+        assert await page.get_by_test_id('protocolo').inner_text() == 'PXM-ABCD-2345'
+        await page.get_by_role('button', name='Consultar', exact=True).press('Enter')
+        await page.wait_for_timeout(800)
+        await page.screenshot(path='/tmp/browser/manager-migration/invite-success.png')
+        assert not local_writes
+        print('Mocked contact: HTTP failure retains form; acknowledged success confirms. Invite: Manager protocol returned and status consulted. No local database requests.')
+        # Real read-only lookup through UI, deliberately nonexistent identity.
+        await context.unroute('**/api/vitrine-convites/status', external)
+        await page.goto('http://localhost:8080/convite', wait_until='networkidle')
+        print('Query inputs:', await page.locator('input').evaluate_all('(els) => els.map(e=>({name:e.name,placeholder:e.placeholder}))'))
+        # Query fields are the last two non-checkbox inputs.
+        inputs = page.locator('input:not([type="checkbox"])')
+        await inputs.nth(await inputs.count()-2).fill('PXM-ZZZZ-9999')
+        await inputs.nth(await inputs.count()-1).fill('migration-check@example.invalid')
+        await page.get_by_role('button', name='Consultar', exact=True).press('Enter')
+        await page.get_by_text('Não foi possível consultar agora.', exact=False).wait_for(timeout=25000)
+        assert await page.get_by_test_id('status').count() == 0
+        print('Live localhost lookup: Manager rejects this origin; UI shows failure, not a false missing-record result.')
+        await page.screenshot(path='/tmp/browser/manager-migration/live-query.png')
+        await page.goto('http://localhost:8080/admin', wait_until='networkidle')
+        assert await page.locator('a[href="https://paxmed.com.br/vitrine-contatos"]').count() == 1
+        assert await page.locator('input[type="password"]').count() == 0
+        await page.locator('a[href="https://paxmed.com.br/vitrine-contatos"]').press('Enter')
+        await page.wait_for_load_state('domcontentloaded')
+        await page.wait_for_timeout(2500)
+        print('Manager panel access lands:', page.url)
+        await page.screenshot(path='/tmp/browser/manager-migration/manager-gate.png')
+        await page.goto('http://localhost:8080/admin', wait_until='networkidle')
+        await page.set_viewport_size({'width':390,'height':844})
+        await page.screenshot(path='/tmp/browser/manager-migration/admin-mobile.png')
+        assert await page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        print('Page errors observed:', errors)
+        await browser.close()
+
+asyncio.run(main())

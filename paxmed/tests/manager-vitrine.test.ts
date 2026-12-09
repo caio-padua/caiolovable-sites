@@ -1,1 +1,59 @@
-aW1wb3J0IHsgZXhwZWN0LCB0ZXN0IH0gZnJvbSAiYnVuOnRlc3QiOwppbXBvcnQgeyBlbnZpYXJDb250YXRvLCBzb2xpY2l0YXJDb252aXRlLCBjb25zdWx0YXJDb252aXRlLCBNQU5BR0VSX0NPTlRBQ1RfUEFORUwsIE1BTkFHRVJfSU5WSVRFX1BBTkVMIH0gZnJvbSAiLi4vc3JjL2xpYi9tYW5hZ2VyLXZpdHJpbmUiOwoKY29uc3QgY29udGFjdCA9IHsgbm9tZTogIlRlc3RlIGludGVncmHDp8OjbyIsIGVtYWlsOiAibWlncmF0aW9uQGV4YW1wbGUuaW52YWxpZCIsIHRlbGVmb25lOiBudWxsLCBjbGluaWNhOiAiQ2zDrW5pY2EgdGVzdGUiLCBlc3BlY2lhbGlkYWRlOiAiSW50ZWdyYXRpdmEiLCB2b2x1bWVfcHJvdG9jb2xvczogbnVsbCwgbmVjZXNzaWRhZGU6ICJTb2xpY2l0YcOnw6NvIGRlIGludGVncmHDp8OjbyIgfTsKY29uc3QgaW52aXRlID0geyBub21lOiAiVGVzdGUgaW50ZWdyYcOnw6NvIiwgZW1haWw6ICJNSUdSQVRJT05AZXhhbXBsZS5pbnZhbGlkIiwgY3JtOiAiMTIzNDUiLCB1ZjogInNwIiwgZXNwZWNpYWxpZGFkZTogIkludGVncmF0aXZhIiwgY2lkYWRlOiAiU8OjbyBQYXVsbyIgfTsKZnVuY3Rpb24gdHJhbnNwb3J0KGJvZHk6IHVua25vd24sIHN0YXR1cyA9IDIwMCkgewogIGNvbnN0IGNhbGxzOiB7IHVybDogc3RyaW5nOyBkYXRhOiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPiB9W10gPSBbXTsKICBjb25zdCBzZW5kOiB0eXBlb2YgZmV0Y2ggPSBPYmplY3QuYXNzaWduKGFzeW5jIChpbnB1dDogUmVxdWVzdEluZm8gfCBVUkwsIGluaXQ/OiBSZXF1ZXN0SW5pdCkgPT4gewogICAgY2FsbHMucHVzaCh7IHVybDogU3RyaW5nKGlucHV0KSwgZGF0YTogSlNPTi5wYXJzZShTdHJpbmcoaW5pdD8uYm9keSkpIGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+IH0pOwogICAgcmV0dXJuIG5ldyBSZXNwb25zZShKU09OLnN0cmluZ2lmeShib2R5KSwgeyBzdGF0dXMsIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9IH0pOwogIH0sIHsgcHJlY29ubmVjdDogKCkgPT4ge30gfSk7CiAgcmV0dXJuIHsgY2FsbHMsIHNlbmQgfTsKfQoKdGVzdCgiY29udGF0b3MgY2hlZ2FtIGV4Y2x1c2l2YW1lbnRlIGFvIE1hbmFnZXIgY29tIGNvbnNlbnRpbWVudG8iLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgeyBjYWxscywgc2VuZCB9ID0gdHJhbnNwb3J0KHsgb2s6IHRydWUgfSk7CiAgYXdhaXQgZW52aWFyQ29udGF0byhjb250YWN0LCB0cnVlLCBzZW5kKTsKICBleHBlY3QoY2FsbHMpLnRvRXF1YWwoW3sgdXJsOiAiaHR0cHM6Ly9wYXhtZWQuY29tLmJyL2FwaS92aXRyaW5lLWNvbnRhdG9zIiwgZGF0YTogeyAuLi5jb250YWN0LCBjb25zZW50aW1lbnRvOiB0cnVlLCBzb3VyY2U6ICJwYXhtZWQtaG9tZXBhZ2UiIH0gfV0pOwp9KTsKdGVzdCgibsOjbyBlbnZpYSBjb250YXRvIHNlbSBjb25zZW50aW1lbnRvIiwgYXN5bmMgKCkgPT4gewogIGNvbnN0IHsgY2FsbHMsIHNlbmQgfSA9IHRyYW5zcG9ydCh7IG9rOiB0cnVlIH0pOwogIGF3YWl0IGV4cGVjdChlbnZpYXJDb250YXRvKGNvbnRhY3QsIGZhbHNlLCBzZW5kKSkucmVqZWN0cy50b1Rocm93KCk7CiAgZXhwZWN0KGNhbGxzKS50b0hhdmVMZW5ndGgoMCk7Cn0pOwpmb3IgKGNvbnN0IFtuYW1lLCBib2R5LCBzdGF0dXNdIG9mIFtbImZhbGhhIEhUVFAiLCB7IG9rOiB0cnVlIH0sIDUwM10sIFsicmVjdXNhIiwgeyBvazogZmFsc2UgfSwgMjAwXSwgWyJyZXNwb3N0YSBzZW0gY29uZmlybWHDp8OjbyIsIHt9LCAyMDBdXSBhcyBjb25zdCkgewogIHRlc3QoYGNvbnRhdG8gbsOjbyBjb25maXJtYSAke25hbWV9YCwgYXN5bmMgKCkgPT4gewogICAgYXdhaXQgZXhwZWN0KGVudmlhckNvbnRhdG8oY29udGFjdCwgdHJ1ZSwgdHJhbnNwb3J0KGJvZHksIHN0YXR1cykuc2VuZCkpLnJlamVjdHMudG9UaHJvdygpOwogIH0pOwp9CnRlc3QoImNvbnZpdGUgdXNhIHByb3RvY29sbyBlbWl0aWRvIGV4Y2x1c2l2YW1lbnRlIHBlbG8gTWFuYWdlciIsIGFzeW5jICgpID0+IHsKICBjb25zdCB7IGNhbGxzLCBzZW5kIH0gPSB0cmFuc3BvcnQoeyBvazogdHJ1ZSwgcHJvdG9jb2xvOiAiUFhNLUFCQ0QtMjM0NSIgfSwgMjAxKTsKICBjb25zdCByZXN1bHQgPSBhd2FpdCBzb2xpY2l0YXJDb252aXRlKGludml0ZSwgdHJ1ZSwgc2VuZCk7CiAgZXhwZWN0KHJlc3VsdC5wcm90b2NvbG8pLnRvQmUoIlBYTS1BQkNELTIzNDUiKTsKICBleHBlY3QoY2FsbHNbMF0/LnVybCkudG9CZSgiaHR0cHM6Ly9wYXhtZWQuY29tLmJyL2FwaS92aXRyaW5lLWNvbnZpdGVzIik7CiAgZXhwZWN0KGNhbGxzWzBdPy5kYXRhWydlbWFpbCddKS50b0JlKCJtaWdyYXRpb25AZXhhbXBsZS5pbnZhbGlkIik7CiAgZXhwZWN0KGNhbGxzWzBdPy5kYXRhWyd1ZiddKS50b0JlKCJTUCIpOwogIGV4cGVjdChjYWxsc1swXT8uZGF0YVsnY29uc2VudGltZW50byddKS50b0JlKHRydWUpOwp9KTsKdGVzdCgiY29udml0ZSBzZW0gY29uc2VudGltZW50byBuw6NvIHNhaSBkYSB0ZWxhIiwgYXN5bmMgKCkgPT4gewogIGNvbnN0IHsgY2FsbHMsIHNlbmQgfSA9IHRyYW5zcG9ydCh7IG9rOiB0cnVlIH0pOwogIGF3YWl0IGV4cGVjdChzb2xpY2l0YXJDb252aXRlKGludml0ZSwgZmFsc2UsIHNlbmQpKS5yZWplY3RzLnRvVGhyb3coKTsKICBleHBlY3QoY2FsbHMpLnRvSGF2ZUxlbmd0aCgwKTsKfSk7CnRlc3QoImNvbnZpdGUgbsOjbyBpbnZlbnRhIHByb3RvY29sbyBxdWFuZG8gbyBNYW5hZ2VyIGZhbGhhIiwgYXN5bmMgKCkgPT4gewogIGF3YWl0IGV4cGVjdChzb2xpY2l0YXJDb252aXRlKGludml0ZSwgdHJ1ZSwgdHJhbnNwb3J0KHsgb2s6IHRydWUgfSkuc2VuZCkpLnJlamVjdHMudG9UaHJvdygpOwp9KTsKdGVzdCgiY29uc3VsdGEgZXhpZ2UgcHJvdG9jb2xvIGUgZW1haWwganVudG9zIG5vIE1hbmFnZXIiLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgeyBjYWxscywgc2VuZCB9ID0gdHJhbnNwb3J0KHsgZm91bmQ6IHRydWUsIHN0YXR1czogInJlY2ViaWRhIiwgY3JpYWRvRW06ICIyMDI2LTEyLTA4VDAwOjAwOjAwWiIsIGF0dWFsaXphZG9FbTogIjIwMjYtMTItMDhUMDA6MDA6MDBaIiB9KTsKICBjb25zdCByZXN1bHQgPSBhd2FpdCBjb25zdWx0YXJDb252aXRlKHsgcHJvdG9jb2xvOiAicHhtLWFiY2QtMjM0NSIsIGVtYWlsOiAiTUlHUkFUSU9OQGV4YW1wbGUuaW52YWxpZCIgfSwgc2VuZCk7CiAgZXhwZWN0KHJlc3VsdC5mb3VuZCkudG9CZSh0cnVlKTsKICBleHBlY3QoY2FsbHMpLnRvRXF1YWwoW3sgdXJsOiAiaHR0cHM6Ly9wYXhtZWQuY29tLmJyL2FwaS92aXRyaW5lLWNvbnZpdGVzL3N0YXR1cyIsIGRhdGE6IHsgcHJvdG9jb2xvOiAiUFhNLUFCQ0QtMjM0NSIsIGVtYWlsOiAibWlncmF0aW9uQGV4YW1wbGUuaW52YWxpZCIgfSB9XSk7Cn0pOwp0ZXN0KCJmYWxoYSBkZSBjb25zdWx0YSBuw6NvIMOpIGNvbmZ1bmRpZGEgY29tIHByb3RvY29sbyBpbmV4aXN0ZW50ZSIsIGFzeW5jICgpID0+IHsKICBhd2FpdCBleHBlY3QoY29uc3VsdGFyQ29udml0ZSh7IHByb3RvY29sbzogIlBYTS1BQkNELTIzNDUiLCBlbWFpbDogIm1pZ3JhdGlvbkBleGFtcGxlLmludmFsaWQiIH0sIHRyYW5zcG9ydCh7fSwgNTAzKS5zZW5kKSkucmVqZWN0cy50b1Rocm93KCk7Cn0pOwp0ZXN0KCJwYWluw6lpcyBzw6NvIGV4dGVybm9zIGUgbsOjbyBjb25jZWRlbSBhY2Vzc28gYWRtaW5pc3RyYXRpdm8iLCAoKSA9PiB7CiAgZXhwZWN0KE1BTkFHRVJfQ09OVEFDVF9QQU5FTCkudG9CZSgiaHR0cHM6Ly9wYXhtZWQuY29tLmJyL3ZpdHJpbmUtY29udGF0b3MiKTsKICBleHBlY3QoTUFOQUdFUl9JTlZJVEVfUEFORUwpLnRvQmUoImh0dHBzOi8vcGF4bWVkLmNvbS5ici9jb252aXRlcy1wYXhtZWQiKTsKfSk7Cg==
+import { expect, test } from "bun:test";
+import { enviarContato, solicitarConvite, consultarConvite, MANAGER_CONTACT_PANEL, MANAGER_INVITE_PANEL } from "../src/lib/manager-vitrine";
+
+const contact = { nome: "Teste integração", email: "migration@example.invalid", telefone: null, clinica: "Clínica teste", especialidade: "Integrativa", volume_protocolos: null, necessidade: "Solicitação de integração" };
+const invite = { nome: "Teste integração", email: "MIGRATION@example.invalid", crm: "12345", uf: "sp", especialidade: "Integrativa", cidade: "São Paulo" };
+function transport(body: unknown, status = 200) {
+  const calls: { url: string; data: Record<string, unknown> }[] = [];
+  const send: typeof fetch = Object.assign(async (input: RequestInfo | URL, init?: RequestInit) => {
+    calls.push({ url: String(input), data: JSON.parse(String(init?.body)) as Record<string, unknown> });
+    return new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } });
+  }, { preconnect: () => {} });
+  return { calls, send };
+}
+
+test("contatos chegam exclusivamente ao Manager com consentimento", async () => {
+  const { calls, send } = transport({ ok: true });
+  await enviarContato(contact, true, send);
+  expect(calls).toEqual([{ url: "https://paxmed.com.br/api/vitrine-contatos", data: { ...contact, consentimento: true, source: "paxmed-homepage" } }]);
+});
+test("não envia contato sem consentimento", async () => {
+  const { calls, send } = transport({ ok: true });
+  await expect(enviarContato(contact, false, send)).rejects.toThrow();
+  expect(calls).toHaveLength(0);
+});
+for (const [name, body, status] of [["falha HTTP", { ok: true }, 503], ["recusa", { ok: false }, 200], ["resposta sem confirmação", {}, 200]] as const) {
+  test(`contato não confirma ${name}`, async () => {
+    await expect(enviarContato(contact, true, transport(body, status).send)).rejects.toThrow();
+  });
+}
+test("convite usa protocolo emitido exclusivamente pelo Manager", async () => {
+  const { calls, send } = transport({ ok: true, protocolo: "PXM-ABCD-2345" }, 201);
+  const result = await solicitarConvite(invite, true, send);
+  expect(result.protocolo).toBe("PXM-ABCD-2345");
+  expect(calls[0]?.url).toBe("https://paxmed.com.br/api/vitrine-convites");
+  expect(calls[0]?.data['email']).toBe("migration@example.invalid");
+  expect(calls[0]?.data['uf']).toBe("SP");
+  expect(calls[0]?.data['consentimento']).toBe(true);
+});
+test("convite sem consentimento não sai da tela", async () => {
+  const { calls, send } = transport({ ok: true });
+  await expect(solicitarConvite(invite, false, send)).rejects.toThrow();
+  expect(calls).toHaveLength(0);
+});
+test("convite não inventa protocolo quando o Manager falha", async () => {
+  await expect(solicitarConvite(invite, true, transport({ ok: true }).send)).rejects.toThrow();
+});
+test("consulta exige protocolo e email juntos no Manager", async () => {
+  const { calls, send } = transport({ found: true, status: "recebida", criadoEm: "2026-12-08T00:00:00Z", atualizadoEm: "2026-12-08T00:00:00Z" });
+  const result = await consultarConvite({ protocolo: "pxm-abcd-2345", email: "MIGRATION@example.invalid" }, send);
+  expect(result.found).toBe(true);
+  expect(calls).toEqual([{ url: "https://paxmed.com.br/api/vitrine-convites/status", data: { protocolo: "PXM-ABCD-2345", email: "migration@example.invalid" } }]);
+});
+test("falha de consulta não é confundida com protocolo inexistente", async () => {
+  await expect(consultarConvite({ protocolo: "PXM-ABCD-2345", email: "migration@example.invalid" }, transport({}, 503).send)).rejects.toThrow();
+});
+test("painéis são externos e não concedem acesso administrativo", () => {
+  expect(MANAGER_CONTACT_PANEL).toBe("https://paxmed.com.br/vitrine-contatos");
+  expect(MANAGER_INVITE_PANEL).toBe("https://paxmed.com.br/convites-paxmed");
+});

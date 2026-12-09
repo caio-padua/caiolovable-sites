@@ -1,1 +1,20 @@
-aW1wb3J0IHsgZXhwZWN0LCB0ZXN0IH0gZnJvbSAiYnVuOnRlc3QiOwppbXBvcnQgeyBtYW5hZ2VyRW50cnlVcmwsIHBhcnNlRW50cnlQcm9maWxlIH0gZnJvbSAiLi4vc3JjL2xpYi9lbnRyeS1hY2Nlc3MiOwoKdGVzdCgiZW50cmFkYXMgc8OjbyBDbMOtbmljYSwgQ2xpZW50ZSBlIENvcnBvcmF0ZSwgY29tIGFsaWFzZXMgYW50aWdvcyBwcmVzZXJ2YWRvcyIsICgpID0+IHsKICBleHBlY3QocGFyc2VFbnRyeVByb2ZpbGUoImNsaW5pY2EiKSkudG9CZSgiY2xpbmljYSIpOwogIGV4cGVjdChwYXJzZUVudHJ5UHJvZmlsZSgiY2xpZW50ZSIpKS50b0JlKCJjbGllbnRlIik7CiAgZXhwZWN0KHBhcnNlRW50cnlQcm9maWxlKCJjb3Jwb3JhdGUiKSkudG9CZSgiY29ycG9yYXRlIik7CiAgZXhwZWN0KHBhcnNlRW50cnlQcm9maWxlKCJtZWRpY28iKSkudG9CZSgiY2xpbmljYSIpOwogIGV4cGVjdChwYXJzZUVudHJ5UHJvZmlsZSgiY29sYWJvcmFkb3IiKSkudG9CZSgiY2xpbmljYSIpOwogIGV4cGVjdChwYXJzZUVudHJ5UHJvZmlsZSgicGFjaWVudGUiKSkudG9CZSgiY2xpZW50ZSIpOwp9KTsKdGVzdCgiY2zDrW5pY2EgZW50cmEgbm8gbG9naW4gZG8gTWFuYWdlciIsICgpID0+IHsKICBleHBlY3QobWFuYWdlckVudHJ5VXJsKCJjbGluaWNhIikpLnRvQmUoImh0dHBzOi8vcGF4bWVkLmNvbS5ici9sb2dpbiIpOwp9KTsKdGVzdCgiY2xpZW50ZSBlbnRyYSBuYSDDoXJlYSBkbyBjbGllbnRlIiwgKCkgPT4gewogIGV4cGVjdChtYW5hZ2VyRW50cnlVcmwoImNsaWVudGUiKSkudG9CZSgiaHR0cHM6Ly9wYXhtZWQuY29tLmJyL2FyZWEiKTsKfSk7CnRlc3QoIkNvcnBvcmF0ZSBleGlnZSBsb2dpbiBkbyBNYW5hZ2VyLCBzZW0gZGVzdGlubyBxdWUgY29uY2VkYSBhZG1pbmlzdHJhw6fDo28iLCAoKSA9PiB7CiAgZXhwZWN0KG1hbmFnZXJFbnRyeVVybCgiY29ycG9yYXRlIikpLnRvQmUoImh0dHBzOi8vcGF4bWVkLmNvbS5ici9sb2dpbiIpOwp9KTs=
+import { expect, test } from "bun:test";
+import { managerEntryUrl, parseEntryProfile } from "../src/lib/entry-access";
+
+test("entradas são Clínica, Cliente e Corporate, com aliases antigos preservados", () => {
+  expect(parseEntryProfile("clinica")).toBe("clinica");
+  expect(parseEntryProfile("cliente")).toBe("cliente");
+  expect(parseEntryProfile("corporate")).toBe("corporate");
+  expect(parseEntryProfile("medico")).toBe("clinica");
+  expect(parseEntryProfile("colaborador")).toBe("clinica");
+  expect(parseEntryProfile("paciente")).toBe("cliente");
+});
+test("clínica entra no login do Manager", () => {
+  expect(managerEntryUrl("clinica")).toBe("https://paxmed.com.br/login");
+});
+test("cliente entra na área do cliente", () => {
+  expect(managerEntryUrl("cliente")).toBe("https://paxmed.com.br/area");
+});
+test("Corporate exige login do Manager, sem destino que conceda administração", () => {
+  expect(managerEntryUrl("corporate")).toBe("https://paxmed.com.br/login");
+});

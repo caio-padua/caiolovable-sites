@@ -1,1 +1,52 @@
-aW1wb3J0IHsgbWFzY2FyYUNwZiB9IGZyb20gIkAvY29tcG9uZW50cy9wYWNpZW50ZS9wYWNpZW50ZS51dGlscyI7CmltcG9ydCB7IGZvcm1hdENucGosIHZhbGlkYXRlQ3BmLCB2YWxpZGF0ZUNucGogfSBmcm9tICJAL2xpYi92aXRyaW5lLWdhdGUiOwoKLyoqIENsaW5pYyBJRHMgYWNjZXB0IGVpdGhlciBwZXJzb25hbCBvciBjb21wYW55IHJlZ2lzdHJhdGlvbjsgZW1haWwgc3RheXMgaW50YWN0LiAqLwpleHBvcnQgZnVuY3Rpb24gZm9ybWF0Q2xpbmljSWRlbnRpZmllcih2YWx1ZTogc3RyaW5nKTogc3RyaW5nIHsKICBpZiAoIS9eW1xkLlwtL10rJC8udGVzdCh2YWx1ZSkpIHJldHVybiB2YWx1ZTsKICByZXR1cm4gdmFsdWUucmVwbGFjZSgvXEQvZywgIiIpLmxlbmd0aCA+IDExID8gZm9ybWF0Q25waih2YWx1ZSkgOiBtYXNjYXJhQ3BmKHZhbHVlKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHZhbGlkYXRlQ2xpbmljSWRlbnRpZmllcih2YWx1ZTogc3RyaW5nKTogYm9vbGVhbiB7CiAgcmV0dXJuIHZhbGlkYXRlQ3BmKHZhbHVlKSB8fCB2YWxpZGF0ZUNucGoodmFsdWUpOwp9CgovKiogUHJlc2VudGF0aW9uIG9ubHk6IGlkZW50aWZpZXJzIGNvbnRhaW5pbmcgbGV0dGVycyByZW1haW4gdW50b3VjaGVkLiAqLwpleHBvcnQgZnVuY3Rpb24gZm9ybWF0RW50cnlJZGVudGlmaWVyKHZhbHVlOiBzdHJpbmcpOiBzdHJpbmcgewogIHJldHVybiAvXltcZC5cLV0rJC8udGVzdCh2YWx1ZSkgPyBtYXNjYXJhQ3BmKHZhbHVlKSA6IHZhbHVlOwp9CgpleHBvcnQgZnVuY3Rpb24gc2hvdWxkQWR2YW5jZUVudHJ5RmllbGQoa2V5OiBzdHJpbmcsIGZpZWxkOiB7CiAgdmFsdWU6IHN0cmluZzsKICB0eXBlOiBzdHJpbmc7CiAgYXV0b0NvbXBsZXRlOiBzdHJpbmc7CiAgbnVtZXJpYzogYm9vbGVhbjsKICBtYXhMZW5ndGg6IG51bWJlcjsKfSk6IGJvb2xlYW4gewogIGlmIChrZXkgPT09ICJFbnRlciIpIHJldHVybiB0cnVlOwogIGlmIChrZXkgIT09ICIgIiB8fCBmaWVsZC50eXBlID09PSAicGFzc3dvcmQiIHx8IC9wYXNzd29yZC8udGVzdChmaWVsZC5hdXRvQ29tcGxldGUpKSByZXR1cm4gZmFsc2U7CiAgY29uc3QgY3BmQ29tcGxldGUgPSAvXltcZC5cLV0rJC8udGVzdChmaWVsZC52YWx1ZSkgJiYgZmllbGQudmFsdWUucmVwbGFjZSgvXEQvZywgIiIpLmxlbmd0aCA9PT0gMTE7CiAgY29uc3QgY25wakNvbXBsZXRlID0gL15cZHsyfVwuXGR7M31cLlxkezN9XC9cZHs0fS1cZHsyfSQvLnRlc3QoZmllbGQudmFsdWUpOwogIGNvbnN0IGJpcnRoQ29tcGxldGUgPSBmaWVsZC5hdXRvQ29tcGxldGUgPT09ICJiZGF5IiAmJiAvXlxkezJ9XC9cZHsyfVwvXGR7NH0kLy50ZXN0KGZpZWxkLnZhbHVlKTsKICBjb25zdCBudW1lcmljQ29tcGxldGUgPSBmaWVsZC5udW1lcmljICYmIC9eXGQrJC8udGVzdChmaWVsZC52YWx1ZSkgJiYgZmllbGQubWF4TGVuZ3RoID4gMCAmJiBmaWVsZC52YWx1ZS5sZW5ndGggPT09IGZpZWxkLm1heExlbmd0aDsKICByZXR1cm4gY3BmQ29tcGxldGUgfHwgY25wakNvbXBsZXRlIHx8IGJpcnRoQ29tcGxldGUgfHwgbnVtZXJpY0NvbXBsZXRlOwp9CgovKiogU2NvcGVkIHRvIGVudHJ5IGZvcm1zLCBwcmVzZXJ2aW5nIG5hdGl2ZSBUYWIsIHRleHQgZWRpdGluZyBhbmQgc3VibWlzc2lvbi4gKi8KZXhwb3J0IGZ1bmN0aW9uIGhhbmRsZUVudHJ5S2V5RG93bihldmVudDogS2V5Ym9hcmRFdmVudCk6IHZvaWQgewogIGlmIChldmVudC5kZWZhdWx0UHJldmVudGVkIHx8IGV2ZW50LmlzQ29tcG9zaW5nIHx8IGV2ZW50LmN0cmxLZXkgfHwgZXZlbnQuYWx0S2V5IHx8IGV2ZW50Lm1ldGFLZXkgfHwgZXZlbnQuc2hpZnRLZXkpIHJldHVybjsKICBjb25zdCBpbnB1dCA9IGV2ZW50LnRhcmdldDsKICBpZiAoIShpbnB1dCBpbnN0YW5jZW9mIEhUTUxJbnB1dEVsZW1lbnQpIHx8ICFpbnB1dC5jbG9zZXN0KCIucGFyeGlzLWxvZ2luLXBhZ2UiKSB8fCAhaW5wdXQuZm9ybSB8fCBpbnB1dC5kaXNhYmxlZCB8fCBpbnB1dC5yZWFkT25seSkgcmV0dXJuOwogIGlmICghWyJ0ZXh0IiwgImVtYWlsIiwgInRlbCIsICJwYXNzd29yZCIsICJudW1iZXIiLCAiZGF0ZSJdLmluY2x1ZGVzKGlucHV0LnR5cGUpKSByZXR1cm47CiAgaWYgKCFzaG91bGRBZHZhbmNlRW50cnlGaWVsZChldmVudC5rZXksIHsgdmFsdWU6IGlucHV0LnZhbHVlLCB0eXBlOiBpbnB1dC50eXBlLCBhdXRvQ29tcGxldGU6IGlucHV0LmF1dG9jb21wbGV0ZSwgbnVtZXJpYzogaW5wdXQuaW5wdXRNb2RlID09PSAibnVtZXJpYyIsIG1heExlbmd0aDogaW5wdXQubWF4TGVuZ3RoIH0pKSByZXR1cm47CiAgY29uc3QgZmllbGRzID0gQXJyYXkuZnJvbShpbnB1dC5mb3JtLnF1ZXJ5U2VsZWN0b3JBbGw8SFRNTElucHV0RWxlbWVudCB8IEhUTUxUZXh0QXJlYUVsZW1lbnQgfCBIVE1MU2VsZWN0RWxlbWVudD4oImlucHV0Om5vdChbdHlwZT1oaWRkZW5dKTpub3QoW3R5cGU9Y2hlY2tib3hdKTpub3QoW3R5cGU9cmFkaW9dKTpub3QoW3R5cGU9c3VibWl0XSk6bm90KFt0eXBlPWJ1dHRvbl0pLCB0ZXh0YXJlYSwgc2VsZWN0IikpCiAgICAuZmlsdGVyKChmaWVsZCkgPT4gIWZpZWxkLmRpc2FibGVkICYmICEoInJlYWRPbmx5IiBpbiBmaWVsZCAmJiBmaWVsZC5yZWFkT25seSkgJiYgZmllbGQuZ2V0Q2xpZW50UmVjdHMoKS5sZW5ndGggPiAwKTsKICBjb25zdCBuZXh0ID0gZmllbGRzW2ZpZWxkcy5pbmRleE9mKGlucHV0KSArIDFdOwogIGlmIChuZXh0KSB7CiAgICBldmVudC5wcmV2ZW50RGVmYXVsdCgpOwogICAgbmV4dC5mb2N1cygpOwogIH0gZWxzZSBpZiAoZXZlbnQua2V5ID09PSAiICIpIHsKICAgIGNvbnN0IHN1Ym1pdCA9IGlucHV0LmZvcm0ucXVlcnlTZWxlY3RvcjxIVE1MQnV0dG9uRWxlbWVudD4oJ2J1dHRvblt0eXBlPSJzdWJtaXQiXTpub3QoOmRpc2FibGVkKScpOwogICAgaWYgKHN1Ym1pdCkgeyBldmVudC5wcmV2ZW50RGVmYXVsdCgpOyBzdWJtaXQuZm9jdXMoKTsgfQogIH0KfQ==
+import { mascaraCpf } from "@/components/paciente/paciente.utils";
+import { formatCnpj, validateCpf, validateCnpj } from "@/lib/vitrine-gate";
+
+/** Clinic IDs accept either personal or company registration; email stays intact. */
+export function formatClinicIdentifier(value: string): string {
+  if (!/^[\d.\-/]+$/.test(value)) return value;
+  return value.replace(/\D/g, "").length > 11 ? formatCnpj(value) : mascaraCpf(value);
+}
+
+export function validateClinicIdentifier(value: string): boolean {
+  return validateCpf(value) || validateCnpj(value);
+}
+
+/** Presentation only: identifiers containing letters remain untouched. */
+export function formatEntryIdentifier(value: string): string {
+  return /^[\d.\-]+$/.test(value) ? mascaraCpf(value) : value;
+}
+
+export function shouldAdvanceEntryField(key: string, field: {
+  value: string;
+  type: string;
+  autoComplete: string;
+  numeric: boolean;
+  maxLength: number;
+}): boolean {
+  if (key === "Enter") return true;
+  if (key !== " " || field.type === "password" || /password/.test(field.autoComplete)) return false;
+  const cpfComplete = /^[\d.\-]+$/.test(field.value) && field.value.replace(/\D/g, "").length === 11;
+  const cnpjComplete = /^\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}$/.test(field.value);
+  const birthComplete = field.autoComplete === "bday" && /^\d{2}\/\d{2}\/\d{4}$/.test(field.value);
+  const numericComplete = field.numeric && /^\d+$/.test(field.value) && field.maxLength > 0 && field.value.length === field.maxLength;
+  return cpfComplete || cnpjComplete || birthComplete || numericComplete;
+}
+
+/** Scoped to entry forms, preserving native Tab, text editing and submission. */
+export function handleEntryKeyDown(event: KeyboardEvent): void {
+  if (event.defaultPrevented || event.isComposing || event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
+  const input = event.target;
+  if (!(input instanceof HTMLInputElement) || !input.closest(".parxis-login-page") || !input.form || input.disabled || input.readOnly) return;
+  if (!["text", "email", "tel", "password", "number", "date"].includes(input.type)) return;
+  if (!shouldAdvanceEntryField(event.key, { value: input.value, type: input.type, autoComplete: input.autocomplete, numeric: input.inputMode === "numeric", maxLength: input.maxLength })) return;
+  const fields = Array.from(input.form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>("input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=button]), textarea, select"))
+    .filter((field) => !field.disabled && !("readOnly" in field && field.readOnly) && field.getClientRects().length > 0);
+  const next = fields[fields.indexOf(input) + 1];
+  if (next) {
+    event.preventDefault();
+    next.focus();
+  } else if (event.key === " ") {
+    const submit = input.form.querySelector<HTMLButtonElement>('button[type="submit"]:not(:disabled)');
+    if (submit) { event.preventDefault(); submit.focus(); }
+  }
+}

@@ -1,1 +1,27 @@
-aW1wb3J0IHdvcmRtYXJrIGZyb20gIkAvYXNzZXRzL3BheGNhcmUtZW50cnktd29yZG1hcmsucG5nLmFzc2V0Lmpzb24iOwppbXBvcnQgdHlwZSB7IElkaW9tYSB9IGZyb20gIi4vcGFjaWVudGUudGV4dG9zIjsKCmV4cG9ydCBmdW5jdGlvbiBQYXhjYXJlRW50cnlCcmFuZCh7IGlkaW9tYSwgbW9kZWxvQXNzaW5hdHVyYSA9IGZhbHNlLCBjb21wYWN0byA9IGZhbHNlIH06IHsgaWRpb21hOiBJZGlvbWE7IG1vZGVsb0Fzc2luYXR1cmE/OiBib29sZWFuOyBjb21wYWN0bz86IGJvb2xlYW4gfSkgewogIGlmIChjb21wYWN0bykgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJwYXgtcGFjLWNhcmUtYnJhbmQgcGF4LXBhYy1jYXJlLWJyYW5kLS1jb21wYWN0IiBkYXRhLXBheGNhcmUtZW50cnktYnJhbmQ+CiAgICAgIDxzcGFuIGNsYXNzTmFtZT0icGF4bWVkLXN0YXRpYy1sb2dvLWNvcHkgcGF4bWVkLXN0YXRpYy1sb2dvLWNvcHktcGFuZWwiPgogICAgICAgIDxpbWcgc3JjPXt3b3JkbWFyay51cmx9IGFsdD0iUEFYQ0FSRSIgd2lkdGg9ezE2ODB9IGhlaWdodD17MjQzfSBjbGFzc05hbWU9InBheC1wYWMtY2FyZS13b3JkbWFyayIgZHJhZ2dhYmxlPXtmYWxzZX0gLz4KICAgICAgICA8c3BhbiBjbGFzc05hbWU9InBheG1lZC1saXZlLWxvZ28tc3VidGl0bGUgcGF4bWVkLXN0YXRpYy1sb2dvLXN1YnRpdGxlIj57aWRpb21hID09PSAicHQiID8gIlN1YSBzYcO6ZGUsIGNvbSB2b2PDqi4iIDogIllvdXIgaGVhbHRoLCB3aXRoIHlvdS4ifTwvc3Bhbj4KICAgICAgPC9zcGFuPgogICAgPC9kaXY+CiAgKTsKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9e2BwYXgtcGFjLWNhcmUtYnJhbmQke21vZGVsb0Fzc2luYXR1cmEgPyAiIHBheC1wYWMtY2FyZS1icmFuZC0tc3Vic2NyaXB0aW9uIiA6ICIifWB9IGRhdGEtcGF4Y2FyZS1lbnRyeS1icmFuZD4KICAgICAgPGltZyBzcmM9e3dvcmRtYXJrLnVybH0gYWx0PSJQQVhDQVJFIiB3aWR0aD17MTY4MH0gaGVpZ2h0PXsyNDN9IGNsYXNzTmFtZT0icGF4LXBhYy1jYXJlLXdvcmRtYXJrIiBkcmFnZ2FibGU9e2ZhbHNlfSAvPgogICAgICA8cCBjbGFzc05hbWU9InBheC1wYWMtY2FyZS10YWdsaW5lIj57aWRpb21hID09PSAicHQiID8gIlN1YSBzYcO6ZGUsIGNvbSB2b2PDqi4iIDogIllvdXIgaGVhbHRoLCB3aXRoIHlvdS4ifTwvcD4KICAgICAge21vZGVsb0Fzc2luYXR1cmEgPyAoCiAgICAgICAgPHAgY2xhc3NOYW1lPSJwYXgtcGFjLWNhcmUtc3VtbWFyeSI+CiAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InBheC1wYWMtY2FyZS1raWNrZXIiPntpZGlvbWEgPT09ICJwdCIgPyAiU2V1IGNvZnJlIGRlIHNhw7pkZS4iIDogIllvdXIgaGVhbHRoIHZhdWx0LiJ9PC9zcGFuPgogICAgICAgICAge2lkaW9tYSA9PT0gInB0IgogICAgICAgICAgICA/ICIgU2V1IHByb250dcOhcmlvIGUgc2V1cyBleGFtZXMsIHJldW5pZG9zIGVtIHVtIHPDsyBsdWdhci4gVm9jw6ogZGVjaWRlIG8gcXVlIGNvbXBhcnRpbGhhciBlIGNvbSBxdWVtLiIKICAgICAgICAgICAgOiAiIFlvdXIgbWVkaWNhbCByZWNvcmRzIGFuZCB5b3VyIHRlc3RzLCB0b2dldGhlciBpbiBvbmUgcGxhY2UuIFlvdSBkZWNpZGUgd2hhdCB0byBzaGFyZSBhbmQgd2l0aCB3aG9tLiJ9CiAgICAgICAgPC9wPgogICAgICApIDogPHAgY2xhc3NOYW1lPSJwYXgtcGFjLWNhcmUtaWRlbnRpdHkiPjxzcGFuIGNsYXNzTmFtZT0icGF4LXBhYy1jYXJlLWlkZW50aXR5LWxlYWQiPntpZGlvbWEgPT09ICJwdCIgPyAiU2V1IGNvZnJlIGRlIHNhw7pkZSIgOiAiWW91ciBoZWFsdGggdmF1bHQifTwvc3Bhbj48c3Bhbj57aWRpb21hID09PSAicHQiID8gIlNldSBwcm9udHXDoXJpbyBlIHNldXMgZXhhbWVzIGVtIHVtIHPDsyBsdWdhci4gVm9jw6ogZGVjaWRlIG8gcXVlIGNvbXBhcnRpbGhhciBlIGNvbSBxdWVtIiA6ICJZb3VyIHJlY29yZHMgYW5kIHlvdXIgdGVzdHMgaW4gb25lIHBsYWNlLiBZb3UgZGVjaWRlIHdoYXQgdG8gc2hhcmUgYW5kIHdpdGggd2hvbSJ9PC9zcGFuPjwvcD59CiAgICA8L2Rpdj4KICApOwp9Cg==
+import wordmark from "@/assets/paxcare-entry-wordmark.png.asset.json";
+import type { Idioma } from "./paciente.textos";
+
+export function PaxcareEntryBrand({ idioma, modeloAssinatura = false, compacto = false }: { idioma: Idioma; modeloAssinatura?: boolean; compacto?: boolean }) {
+  if (compacto) return (
+    <div className="pax-pac-care-brand pax-pac-care-brand--compact" data-paxcare-entry-brand>
+      <span className="paxmed-static-logo-copy paxmed-static-logo-copy-panel">
+        <img src={wordmark.url} alt="PAXCARE" width={1680} height={243} className="pax-pac-care-wordmark" draggable={false} />
+        <span className="paxmed-live-logo-subtitle paxmed-static-logo-subtitle">{idioma === "pt" ? "Sua saúde, com você." : "Your health, with you."}</span>
+      </span>
+    </div>
+  );
+  return (
+    <div className={`pax-pac-care-brand${modeloAssinatura ? " pax-pac-care-brand--subscription" : ""}`} data-paxcare-entry-brand>
+      <img src={wordmark.url} alt="PAXCARE" width={1680} height={243} className="pax-pac-care-wordmark" draggable={false} />
+      <p className="pax-pac-care-tagline">{idioma === "pt" ? "Sua saúde, com você." : "Your health, with you."}</p>
+      {modeloAssinatura ? (
+        <p className="pax-pac-care-summary">
+          <span className="pax-pac-care-kicker">{idioma === "pt" ? "Seu cofre de saúde." : "Your health vault."}</span>
+          {idioma === "pt"
+            ? " Seu prontuário e seus exames, reunidos em um só lugar. Você decide o que compartilhar e com quem."
+            : " Your medical records and your tests, together in one place. You decide what to share and with whom."}
+        </p>
+      ) : <p className="pax-pac-care-identity"><span className="pax-pac-care-identity-lead">{idioma === "pt" ? "Seu cofre de saúde" : "Your health vault"}</span><span>{idioma === "pt" ? "Seu prontuário e seus exames em um só lugar. Você decide o que compartilhar e com quem" : "Your records and your tests in one place. You decide what to share and with whom"}</span></p>}
+    </div>
+  );
+}

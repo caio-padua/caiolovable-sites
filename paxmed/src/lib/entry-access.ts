@@ -1,1 +1,8 @@
-ZXhwb3J0IHR5cGUgRW50cnlQcm9maWxlID0gImNsaW5pY2EiIHwgImNsaWVudGUiIHwgImNvcnBvcmF0ZSI7CmV4cG9ydCBmdW5jdGlvbiBwYXJzZUVudHJ5UHJvZmlsZSh2YWx1ZTogdW5rbm93bik6IEVudHJ5UHJvZmlsZSB7CiAgaWYgKHZhbHVlID09PSAiY2xpZW50ZSIgfHwgdmFsdWUgPT09ICJwYWNpZW50ZSIpIHJldHVybiAiY2xpZW50ZSI7CiAgcmV0dXJuIHZhbHVlID09PSAiY29ycG9yYXRlIiA/ICJjb3Jwb3JhdGUiIDogImNsaW5pY2EiOwp9CmV4cG9ydCBmdW5jdGlvbiBtYW5hZ2VyRW50cnlVcmwocHJvZmlsZTogRW50cnlQcm9maWxlKTogc3RyaW5nIHsKICByZXR1cm4gcHJvZmlsZSA9PT0gImNsaWVudGUiID8gImh0dHBzOi8vcGF4bWVkLmNvbS5ici9hcmVhIiA6ICJodHRwczovL3BheG1lZC5jb20uYnIvbG9naW4iOwp9Cg==
+export type EntryProfile = "clinica" | "cliente" | "corporate";
+export function parseEntryProfile(value: unknown): EntryProfile {
+  if (value === "cliente" || value === "paciente") return "cliente";
+  return value === "corporate" ? "corporate" : "clinica";
+}
+export function managerEntryUrl(profile: EntryProfile): string {
+  return profile === "cliente" ? "https://paxmed.com.br/area" : "https://paxmed.com.br/login";
+}

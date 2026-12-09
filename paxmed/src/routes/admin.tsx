@@ -1,1 +1,56 @@
-aW1wb3J0IHsgRW50cnlCYWNrZHJvcCB9IGZyb20gIkAvY29tcG9uZW50cy9FbnRyeUJhY2tkcm9wIjsKaW1wb3J0IHsgRW50cnlQbGF0Zm9ybUZvb3RlciB9IGZyb20gIkAvY29tcG9uZW50cy9FbnRyeVBsYXRmb3JtRm9vdGVyIjsKaW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlLCBMaW5rIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IExhbmdTd2l0Y2hlciB9IGZyb20gIkAvY29tcG9uZW50cy9MYW5nU3dpdGNoZXIiOwppbXBvcnQgeyBQYXhtZWRTdGF0aWNMb2dvIH0gZnJvbSAiQC9jb21wb25lbnRzL1BheG1lZFN0YXRpY0xvZ28iOwppbXBvcnQgeyBCdXR0b24gfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYnV0dG9uIjsKaW1wb3J0IHsgdXNlTGFuZyB9IGZyb20gIkAvY29udGV4dHMvTGFuZ3VhZ2VDb250ZXh0IjsKaW1wb3J0IHsgTUFOQUdFUl9DT05UQUNUX1BBTkVMLCBNQU5BR0VSX0lOVklURV9QQU5FTCB9IGZyb20gIkAvbGliL21hbmFnZXItdml0cmluZSI7CgpleHBvcnQgY29uc3QgUm91dGUgPSBjcmVhdGVGaWxlUm91dGUoIi9hZG1pbiIpKHsKICBoZWFkOiAoKSA9PiAoewogICAgbWV0YTogWwogICAgICB7IHRpdGxlOiAiUEFYTUVEIMK3IEdlc3TDo28gbm8gTWFuYWdlciIgfSwKICAgICAgeyBuYW1lOiAiZGVzY3JpcHRpb24iLCBjb250ZW50OiAiQWNlc3NvIHByaXZhZG8gw6AgZ2VzdMOjbyBkZSBjb250YXRvcyBlIGNvbnZpdGVzIFBBWE1FRCBubyBNYW5hZ2VyLiIgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOnRpdGxlIiwgY29udGVudDogIlBBWE1FRCDCtyBHZXN0w6NvIG5vIE1hbmFnZXIiIH0sCiAgICAgIHsgcHJvcGVydHk6ICJvZzpkZXNjcmlwdGlvbiIsIGNvbnRlbnQ6ICJHZXN0w6NvIGRlIGNvbnRhdG9zIGUgY29udml0ZXMgY29tIGFjZXNzbyBhdXRvcml6YWRvIHBlbG8gTWFuYWdlci4iIH0sCiAgICAgIHsgcHJvcGVydHk6ICJvZzp0eXBlIiwgY29udGVudDogIndlYnNpdGUiIH0sCiAgICAgIHsgbmFtZTogInR3aXR0ZXI6Y2FyZCIsIGNvbnRlbnQ6ICJzdW1tYXJ5X2xhcmdlX2ltYWdlIiB9LAogICAgICB7IG5hbWU6ICJyb2JvdHMiLCBjb250ZW50OiAibm9pbmRleCwgbm9mb2xsb3ciIH0sCiAgICBdLAogIH0pLAogIGNvbXBvbmVudDogQWRtaW5QYWdlLAp9KTsKCmZ1bmN0aW9uIEFkbWluUGFnZSgpIHsKICBjb25zdCB7IGxhbmcgfSA9IHVzZUxhbmcoKTsKICBjb25zdCBwdCA9IGxhbmcgPT09ICJwdCI7CiAgcmV0dXJuICgKICAgIDxtYWluIGNsYXNzTmFtZT0icGFyeGlzLWFwcCBwYXJ4aXMtbG9naW4tcGFnZSByZWxhdGl2ZSBtaW4taC1zY3JlZW4gZmxleCBmbGV4LWNvbCB0ZXh0LWZvcmVncm91bmQiPgogICAgICA8RW50cnlCYWNrZHJvcCAvPgogICAgICA8aGVhZGVyIGNsYXNzTmFtZT0icGF4bWVkLXRvcC12ZWlsIHJlbGF0aXZlIHotMjAgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC00IHB4LTQgc206cHgtNiBtZDpweC0xMCBweS01IHNtOnB5LTYiPgogICAgICAgIDxMaW5rIHRvPSIvIiBhcmlhLWxhYmVsPSJQQVhNRUQiPjxQYXhtZWRTdGF0aWNMb2dvIC8+PC9MaW5rPgogICAgICAgIDxMYW5nU3dpdGNoZXIgLz4KICAgICAgPC9oZWFkZXI+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJyZWxhdGl2ZSB6LTEwIGZsZXggZmxleC0xIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciBweC00IHB5LTEwIj4KICAgICAgICA8c2VjdGlvbiBjbGFzc05hbWU9InBheG1lZC1lbnRyeS1jb2x1bW4gcGFyeGlzLWxvZ2luLWNhcmQgcm91bmRlZC1sZyBwLTYgc206cC0xMCI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icGF4bWVkLWxvZ2luLWJyYW5kLXZlaWwiIGFyaWEtaGlkZGVuIC8+CiAgICAgICAgICA8UGF4bWVkU3RhdGljTG9nbyBjbGFzc05hbWU9Imp1c3RpZnktY2VudGVyIG1iLTYiIC8+CiAgICAgICAgICA8aDEgY2xhc3NOYW1lPSJmb250LXNlcmlmIHRleHQtM3hsIHRleHQtY2VudGVyIG1iLTgiPntwdCA/ICJHZXN0w6NvIENvcnBvcmF0ZSIgOiAiQ29ycG9yYXRlIG1hbmFnZW1lbnQifTwvaDE+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LWNvbCBnYXAtNCI+CiAgICAgICAgICAgIDxCdXR0b24gYXNDaGlsZCBjbGFzc05hbWU9InBhcnhpcy1idG4gcGFyeGlzLWJ0bi1wcmltYXJ5IHctZnVsbCI+CiAgICAgICAgICAgICAgPGEgaHJlZj17TUFOQUdFUl9DT05UQUNUX1BBTkVMfT57cHQgPyAiQ29udGF0b3MgcmVjZWJpZG9zIiA6ICJSZWNlaXZlZCBjb250YWN0cyJ9PC9hPgogICAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgICAgPEJ1dHRvbiBhc0NoaWxkIHZhcmlhbnQ9Im91dGxpbmUiIGNsYXNzTmFtZT0icGFyeGlzLWJ0biB3LWZ1bGwiPgogICAgICAgICAgICAgIDxhIGhyZWY9e01BTkFHRVJfSU5WSVRFX1BBTkVMfT57cHQgPyAiUGVkaWRvcyBkZSBjb252aXRlIiA6ICJJbnZpdGF0aW9uIHJlcXVlc3RzIn08L2E+CiAgICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAgICA8QnV0dG9uIGFzQ2hpbGQgdmFyaWFudD0iZ2hvc3QiPgogICAgICAgICAgICAgIDxMaW5rIHRvPSIvIj57cHQgPyAiVm9sdGFyIGFvIHNpdGUiIDogIkJhY2sgdG8gd2Vic2l0ZSJ9PC9MaW5rPgogICAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvc2VjdGlvbj4KICAgICAgPC9kaXY+CiAgICAgIDxFbnRyeVBsYXRmb3JtRm9vdGVyIC8+CiAgICA8L21haW4+CiAgKTsKfQo=
+import { EntryBackdrop } from "@/components/EntryBackdrop";
+import { EntryPlatformFooter } from "@/components/EntryPlatformFooter";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { LangSwitcher } from "@/components/LangSwitcher";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
+import { Button } from "@/components/ui/button";
+import { useLang } from "@/contexts/LanguageContext";
+import { MANAGER_CONTACT_PANEL, MANAGER_INVITE_PANEL } from "@/lib/manager-vitrine";
+
+export const Route = createFileRoute("/admin")({
+  head: () => ({
+    meta: [
+      { title: "PAXMED · Gestão no Manager" },
+      { name: "description", content: "Acesso privado à gestão de contatos e convites PAXMED no Manager." },
+      { property: "og:title", content: "PAXMED · Gestão no Manager" },
+      { property: "og:description", content: "Gestão de contatos e convites com acesso autorizado pelo Manager." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "robots", content: "noindex, nofollow" },
+    ],
+  }),
+  component: AdminPage,
+});
+
+function AdminPage() {
+  const { lang } = useLang();
+  const pt = lang === "pt";
+  return (
+    <main className="parxis-app parxis-login-page relative min-h-screen flex flex-col text-foreground">
+      <EntryBackdrop />
+      <header className="paxmed-top-veil relative z-20 flex items-center justify-between gap-4 px-4 sm:px-6 md:px-10 py-5 sm:py-6">
+        <Link to="/" aria-label="PAXMED"><PaxmedStaticLogo /></Link>
+        <LangSwitcher />
+      </header>
+      <div className="relative z-10 flex flex-1 items-center justify-center px-4 py-10">
+        <section className="paxmed-entry-column parxis-login-card rounded-lg p-6 sm:p-10">
+          <div className="paxmed-login-brand-veil" aria-hidden />
+          <PaxmedStaticLogo className="justify-center mb-6" />
+          <h1 className="font-serif text-3xl text-center mb-8">{pt ? "Gestão Corporate" : "Corporate management"}</h1>
+          <div className="flex flex-col gap-4">
+            <Button asChild className="parxis-btn parxis-btn-primary w-full">
+              <a href={MANAGER_CONTACT_PANEL}>{pt ? "Contatos recebidos" : "Received contacts"}</a>
+            </Button>
+            <Button asChild variant="outline" className="parxis-btn w-full">
+              <a href={MANAGER_INVITE_PANEL}>{pt ? "Pedidos de convite" : "Invitation requests"}</a>
+            </Button>
+            <Button asChild variant="ghost">
+              <Link to="/">{pt ? "Voltar ao site" : "Back to website"}</Link>
+            </Button>
+          </div>
+        </section>
+      </div>
+      <EntryPlatformFooter />
+    </main>
+  );
+}

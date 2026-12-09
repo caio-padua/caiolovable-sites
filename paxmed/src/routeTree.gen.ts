@@ -1,1 +1,551 @@
-LyogZXNsaW50LWRpc2FibGUgKi8KCi8vIEB0cy1ub2NoZWNrCgovLyBub2luc3BlY3Rpb24gSlNVbnVzZWRHbG9iYWxTeW1ib2xzCgovLyBUaGlzIGZpbGUgd2FzIGF1dG9tYXRpY2FsbHkgZ2VuZXJhdGVkIGJ5IFRhblN0YWNrIFJvdXRlci4KLy8gWW91IHNob3VsZCBOT1QgbWFrZSBhbnkgY2hhbmdlcyBpbiB0aGlzIGZpbGUgYXMgaXQgd2lsbCBiZSBvdmVyd3JpdHRlbi4KLy8gQWRkaXRpb25hbGx5LCB5b3Ugc2hvdWxkIGFsc28gZXhjbHVkZSB0aGlzIGZpbGUgZnJvbSB5b3VyIGxpbnRlciBhbmQvb3IgZm9ybWF0dGVyIHRvIHByZXZlbnQgaXQgZnJvbSBiZWluZyBjaGVja2VkIG9yIG1vZGlmaWVkLgoKaW1wb3J0IHsgUm91dGUgYXMgcm9vdFJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvX19yb290JwppbXBvcnQgeyBSb3V0ZSBhcyBJbmRleFJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvaW5kZXgnCmltcG9ydCB7IFJvdXRlIGFzIEFkbWluUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9hZG1pbicKaW1wb3J0IHsgUm91dGUgYXMgQ29udml0ZVJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvY29udml0ZScKaW1wb3J0IHsgUm91dGUgYXMgRGVtb25zdHJhY2FvUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9kZW1vbnN0cmFjYW8nCmltcG9ydCB7IFJvdXRlIGFzIExvZ2luUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9sb2dpbicKaW1wb3J0IHsgUm91dGUgYXMgUGFjaWVudGVSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL3BhY2llbnRlJwppbXBvcnQgeyBSb3V0ZSBhcyBQYWNpZW50ZURlbW9Sb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL3BhY2llbnRlLWRlbW8nCmltcG9ydCB7IFJvdXRlIGFzIFBsYW5vc1JvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvcGxhbm9zJwppbXBvcnQgeyBSb3V0ZSBhcyBSZWxlYXNlc1JvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvcmVsZWFzZXMnCmltcG9ydCB7IFJvdXRlIGFzIFN0YXR1c1JvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvc3RhdHVzJwppbXBvcnQgeyBSb3V0ZSBhcyBEZW1vbnN0cmFjYW9JbmRleFJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvZGVtb25zdHJhY2FvLmluZGV4JwppbXBvcnQgeyBSb3V0ZSBhcyBEZW1vbnN0cmFjYW9DbGluaWNhUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9kZW1vbnN0cmFjYW8uY2xpbmljYScKaW1wb3J0IHsgUm91dGUgYXMgRGVtb25zdHJhY2FvQ29sYWJvcmFkb3JSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL2RlbW9uc3RyYWNhby5jb2xhYm9yYWRvcicKaW1wb3J0IHsgUm91dGUgYXMgRGVtb25zdHJhY2FvUGFjaWVudGVSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL2RlbW9uc3RyYWNhby5wYWNpZW50ZScKaW1wb3J0IHsgUm91dGUgYXMgTG9naW5EaWFnUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9sb2dpbl8uZGlhZycKaW1wb3J0IHsgUm91dGUgYXMgUGFjaWVudGVJbmRleFJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvcGFjaWVudGUuaW5kZXgnCmltcG9ydCB7IFJvdXRlIGFzIFBhY2llbnRlQW5hbW5lc2VSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL3BhY2llbnRlLmFuYW1uZXNlJwppbXBvcnQgeyBSb3V0ZSBhcyBQYWNpZW50ZUNhZGFzdHJvUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9wYWNpZW50ZS5jYWRhc3RybycKaW1wb3J0IHsgUm91dGUgYXMgUGFjaWVudGVDb25maXJtYXJSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL3BhY2llbnRlLmNvbmZpcm1hcicKaW1wb3J0IHsgUm91dGUgYXMgUGFjaWVudGVNZXVBY2Vzc29Sb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL3BhY2llbnRlLm1ldS1hY2Vzc28nCmltcG9ydCB7IFJvdXRlIGFzIFBhY2llbnRlTm92YVNlbmhhUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9wYWNpZW50ZS5ub3ZhLXNlbmhhJwppbXBvcnQgeyBSb3V0ZSBhcyBQYWNpZW50ZVJlY3VwZXJhclJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvcGFjaWVudGUucmVjdXBlcmFyJwppbXBvcnQgeyBSb3V0ZSBhcyBBcGlQdWJsaWNIZWFsdGhSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL2FwaS9wdWJsaWMvaGVhbHRoJwoKY29uc3QgSW5kZXhSb3V0ZSA9IEluZGV4Um91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy8nLAogIHBhdGg6ICcvJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKY29uc3QgQWRtaW5Sb3V0ZSA9IEFkbWluUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy9hZG1pbicsCiAgcGF0aDogJy9hZG1pbicsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IHJvb3RSb3V0ZUltcG9ydCwKfSBhcyBhbnkpCmNvbnN0IENvbnZpdGVSb3V0ZSA9IENvbnZpdGVSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL2NvbnZpdGUnLAogIHBhdGg6ICcvY29udml0ZScsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IHJvb3RSb3V0ZUltcG9ydCwKfSBhcyBhbnkpCmNvbnN0IERlbW9uc3RyYWNhb1JvdXRlID0gRGVtb25zdHJhY2FvUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy9kZW1vbnN0cmFjYW8nLAogIHBhdGg6ICcvZGVtb25zdHJhY2FvJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKY29uc3QgTG9naW5Sb3V0ZSA9IExvZ2luUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy9sb2dpbicsCiAgcGF0aDogJy9sb2dpbicsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IHJvb3RSb3V0ZUltcG9ydCwKfSBhcyBhbnkpCmNvbnN0IFBhY2llbnRlUm91dGUgPSBQYWNpZW50ZVJvdXRlSW1wb3J0LnVwZGF0ZSh7CiAgaWQ6ICcvcGFjaWVudGUnLAogIHBhdGg6ICcvcGFjaWVudGUnLAogIGdldFBhcmVudFJvdXRlOiAoKSA9PiByb290Um91dGVJbXBvcnQsCn0gYXMgYW55KQpjb25zdCBQYWNpZW50ZURlbW9Sb3V0ZSA9IFBhY2llbnRlRGVtb1JvdXRlSW1wb3J0LnVwZGF0ZSh7CiAgaWQ6ICcvcGFjaWVudGUtZGVtbycsCiAgcGF0aDogJy9wYWNpZW50ZS1kZW1vJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKY29uc3QgUGxhbm9zUm91dGUgPSBQbGFub3NSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL3BsYW5vcycsCiAgcGF0aDogJy9wbGFub3MnLAogIGdldFBhcmVudFJvdXRlOiAoKSA9PiByb290Um91dGVJbXBvcnQsCn0gYXMgYW55KQpjb25zdCBSZWxlYXNlc1JvdXRlID0gUmVsZWFzZXNSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL3JlbGVhc2VzJywKICBwYXRoOiAnL3JlbGVhc2VzJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKY29uc3QgU3RhdHVzUm91dGUgPSBTdGF0dXNSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL3N0YXR1cycsCiAgcGF0aDogJy9zdGF0dXMnLAogIGdldFBhcmVudFJvdXRlOiAoKSA9PiByb290Um91dGVJbXBvcnQsCn0gYXMgYW55KQpjb25zdCBEZW1vbnN0cmFjYW9JbmRleFJvdXRlID0gRGVtb25zdHJhY2FvSW5kZXhSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnLycsCiAgcGF0aDogJy8nLAogIGdldFBhcmVudFJvdXRlOiAoKSA9PiBEZW1vbnN0cmFjYW9Sb3V0ZSwKfSBhcyBhbnkpCmNvbnN0IERlbW9uc3RyYWNhb0NsaW5pY2FSb3V0ZSA9IERlbW9uc3RyYWNhb0NsaW5pY2FSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL2NsaW5pY2EnLAogIHBhdGg6ICcvY2xpbmljYScsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IERlbW9uc3RyYWNhb1JvdXRlLAp9IGFzIGFueSkKY29uc3QgRGVtb25zdHJhY2FvQ29sYWJvcmFkb3JSb3V0ZSA9IERlbW9uc3RyYWNhb0NvbGFib3JhZG9yUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy9jb2xhYm9yYWRvcicsCiAgcGF0aDogJy9jb2xhYm9yYWRvcicsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IERlbW9uc3RyYWNhb1JvdXRlLAp9IGFzIGFueSkKY29uc3QgRGVtb25zdHJhY2FvUGFjaWVudGVSb3V0ZSA9IERlbW9uc3RyYWNhb1BhY2llbnRlUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy9wYWNpZW50ZScsCiAgcGF0aDogJy9wYWNpZW50ZScsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IERlbW9uc3RyYWNhb1JvdXRlLAp9IGFzIGFueSkKY29uc3QgTG9naW5EaWFnUm91dGUgPSBMb2dpbkRpYWdSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL2xvZ2luXy9kaWFnJywKICBwYXRoOiAnL2xvZ2luL2RpYWcnLAogIGdldFBhcmVudFJvdXRlOiAoKSA9PiByb290Um91dGVJbXBvcnQsCn0gYXMgYW55KQpjb25zdCBQYWNpZW50ZUluZGV4Um91dGUgPSBQYWNpZW50ZUluZGV4Um91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy8nLAogIHBhdGg6ICcvJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gUGFjaWVudGVSb3V0ZSwKfSBhcyBhbnkpCmNvbnN0IFBhY2llbnRlQW5hbW5lc2VSb3V0ZSA9IFBhY2llbnRlQW5hbW5lc2VSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL2FuYW1uZXNlJywKICBwYXRoOiAnL2FuYW1uZXNlJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gUGFjaWVudGVSb3V0ZSwKfSBhcyBhbnkpCmNvbnN0IFBhY2llbnRlQ2FkYXN0cm9Sb3V0ZSA9IFBhY2llbnRlQ2FkYXN0cm9Sb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL2NhZGFzdHJvJywKICBwYXRoOiAnL2NhZGFzdHJvJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gUGFjaWVudGVSb3V0ZSwKfSBhcyBhbnkpCmNvbnN0IFBhY2llbnRlQ29uZmlybWFyUm91dGUgPSBQYWNpZW50ZUNvbmZpcm1hclJvdXRlSW1wb3J0LnVwZGF0ZSh7CiAgaWQ6ICcvY29uZmlybWFyJywKICBwYXRoOiAnL2NvbmZpcm1hcicsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IFBhY2llbnRlUm91dGUsCn0gYXMgYW55KQpjb25zdCBQYWNpZW50ZU1ldUFjZXNzb1JvdXRlID0gUGFjaWVudGVNZXVBY2Vzc29Sb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL21ldS1hY2Vzc28nLAogIHBhdGg6ICcvbWV1LWFjZXNzbycsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IFBhY2llbnRlUm91dGUsCn0gYXMgYW55KQpjb25zdCBQYWNpZW50ZU5vdmFTZW5oYVJvdXRlID0gUGFjaWVudGVOb3ZhU2VuaGFSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL25vdmEtc2VuaGEnLAogIHBhdGg6ICcvbm92YS1zZW5oYScsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IFBhY2llbnRlUm91dGUsCn0gYXMgYW55KQpjb25zdCBQYWNpZW50ZVJlY3VwZXJhclJvdXRlID0gUGFjaWVudGVSZWN1cGVyYXJSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL3JlY3VwZXJhcicsCiAgcGF0aDogJy9yZWN1cGVyYXInLAogIGdldFBhcmVudFJvdXRlOiAoKSA9PiBQYWNpZW50ZVJvdXRlLAp9IGFzIGFueSkKY29uc3QgQXBpUHVibGljSGVhbHRoUm91dGUgPSBBcGlQdWJsaWNIZWFsdGhSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL2FwaS9wdWJsaWMvaGVhbHRoJywKICBwYXRoOiAnL2FwaS9wdWJsaWMvaGVhbHRoJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKCmV4cG9ydCBpbnRlcmZhY2UgRmlsZVJvdXRlc0J5RnVsbFBhdGggewogICcvJzogdHlwZW9mIEluZGV4Um91dGUKICAnL2FkbWluJzogdHlwZW9mIEFkbWluUm91dGUKICAnL2NvbnZpdGUnOiB0eXBlb2YgQ29udml0ZVJvdXRlCiAgJy9kZW1vbnN0cmFjYW8nOiB0eXBlb2YgRGVtb25zdHJhY2FvUm91dGVXaXRoQ2hpbGRyZW4KICAnL2xvZ2luJzogdHlwZW9mIExvZ2luUm91dGUKICAnL3BhY2llbnRlJzogdHlwZW9mIFBhY2llbnRlUm91dGVXaXRoQ2hpbGRyZW4KICAnL3BhY2llbnRlLWRlbW8nOiB0eXBlb2YgUGFjaWVudGVEZW1vUm91dGUKICAnL3BsYW5vcyc6IHR5cGVvZiBQbGFub3NSb3V0ZQogICcvcmVsZWFzZXMnOiB0eXBlb2YgUmVsZWFzZXNSb3V0ZQogICcvc3RhdHVzJzogdHlwZW9mIFN0YXR1c1JvdXRlCiAgJy9kZW1vbnN0cmFjYW8vY2xpbmljYSc6IHR5cGVvZiBEZW1vbnN0cmFjYW9DbGluaWNhUm91dGUKICAnL2RlbW9uc3RyYWNhby9jb2xhYm9yYWRvcic6IHR5cGVvZiBEZW1vbnN0cmFjYW9Db2xhYm9yYWRvclJvdXRlCiAgJy9kZW1vbnN0cmFjYW8vcGFjaWVudGUnOiB0eXBlb2YgRGVtb25zdHJhY2FvUGFjaWVudGVSb3V0ZQogICcvbG9naW4vZGlhZyc6IHR5cGVvZiBMb2dpbkRpYWdSb3V0ZQogICcvcGFjaWVudGUvYW5hbW5lc2UnOiB0eXBlb2YgUGFjaWVudGVBbmFtbmVzZVJvdXRlCiAgJy9wYWNpZW50ZS9jYWRhc3Rybyc6IHR5cGVvZiBQYWNpZW50ZUNhZGFzdHJvUm91dGUKICAnL3BhY2llbnRlL2NvbmZpcm1hcic6IHR5cGVvZiBQYWNpZW50ZUNvbmZpcm1hclJvdXRlCiAgJy9wYWNpZW50ZS9tZXUtYWNlc3NvJzogdHlwZW9mIFBhY2llbnRlTWV1QWNlc3NvUm91dGUKICAnL3BhY2llbnRlL25vdmEtc2VuaGEnOiB0eXBlb2YgUGFjaWVudGVOb3ZhU2VuaGFSb3V0ZQogICcvcGFjaWVudGUvcmVjdXBlcmFyJzogdHlwZW9mIFBhY2llbnRlUmVjdXBlcmFyUm91dGUKICAnL2RlbW9uc3RyYWNhby8nOiB0eXBlb2YgRGVtb25zdHJhY2FvSW5kZXhSb3V0ZQogICcvcGFjaWVudGUvJzogdHlwZW9mIFBhY2llbnRlSW5kZXhSb3V0ZQogICcvYXBpL3B1YmxpYy9oZWFsdGgnOiB0eXBlb2YgQXBpUHVibGljSGVhbHRoUm91dGUKfQpleHBvcnQgaW50ZXJmYWNlIEZpbGVSb3V0ZXNCeVRvIHsKICAnLyc6IHR5cGVvZiBJbmRleFJvdXRlCiAgJy9hZG1pbic6IHR5cGVvZiBBZG1pblJvdXRlCiAgJy9jb252aXRlJzogdHlwZW9mIENvbnZpdGVSb3V0ZQogICcvbG9naW4nOiB0eXBlb2YgTG9naW5Sb3V0ZQogICcvcGFjaWVudGUtZGVtbyc6IHR5cGVvZiBQYWNpZW50ZURlbW9Sb3V0ZQogICcvcGxhbm9zJzogdHlwZW9mIFBsYW5vc1JvdXRlCiAgJy9yZWxlYXNlcyc6IHR5cGVvZiBSZWxlYXNlc1JvdXRlCiAgJy9zdGF0dXMnOiB0eXBlb2YgU3RhdHVzUm91dGUKICAnL2RlbW9uc3RyYWNhby9jbGluaWNhJzogdHlwZW9mIERlbW9uc3RyYWNhb0NsaW5pY2FSb3V0ZQogICcvZGVtb25zdHJhY2FvL2NvbGFib3JhZG9yJzogdHlwZW9mIERlbW9uc3RyYWNhb0NvbGFib3JhZG9yUm91dGUKICAnL2RlbW9uc3RyYWNhby9wYWNpZW50ZSc6IHR5cGVvZiBEZW1vbnN0cmFjYW9QYWNpZW50ZVJvdXRlCiAgJy9sb2dpbi9kaWFnJzogdHlwZW9mIExvZ2luRGlhZ1JvdXRlCiAgJy9wYWNpZW50ZS9hbmFtbmVzZSc6IHR5cGVvZiBQYWNpZW50ZUFuYW1uZXNlUm91dGUKICAnL3BhY2llbnRlL2NhZGFzdHJvJzogdHlwZW9mIFBhY2llbnRlQ2FkYXN0cm9Sb3V0ZQogICcvcGFjaWVudGUvY29uZmlybWFyJzogdHlwZW9mIFBhY2llbnRlQ29uZmlybWFyUm91dGUKICAnL3BhY2llbnRlL21ldS1hY2Vzc28nOiB0eXBlb2YgUGFjaWVudGVNZXVBY2Vzc29Sb3V0ZQogICcvcGFjaWVudGUvbm92YS1zZW5oYSc6IHR5cGVvZiBQYWNpZW50ZU5vdmFTZW5oYVJvdXRlCiAgJy9wYWNpZW50ZS9yZWN1cGVyYXInOiB0eXBlb2YgUGFjaWVudGVSZWN1cGVyYXJSb3V0ZQogICcvZGVtb25zdHJhY2FvJzogdHlwZW9mIERlbW9uc3RyYWNhb0luZGV4Um91dGUKICAnL3BhY2llbnRlJzogdHlwZW9mIFBhY2llbnRlSW5kZXhSb3V0ZQogICcvYXBpL3B1YmxpYy9oZWFsdGgnOiB0eXBlb2YgQXBpUHVibGljSGVhbHRoUm91dGUKfQpleHBvcnQgaW50ZXJmYWNlIEZpbGVSb3V0ZXNCeUlkIHsKICBfX3Jvb3RfXzogdHlwZW9mIHJvb3RSb3V0ZUltcG9ydAogICcvJzogdHlwZW9mIEluZGV4Um91dGUKICAnL2FkbWluJzogdHlwZW9mIEFkbWluUm91dGUKICAnL2NvbnZpdGUnOiB0eXBlb2YgQ29udml0ZVJvdXRlCiAgJy9kZW1vbnN0cmFjYW8nOiB0eXBlb2YgRGVtb25zdHJhY2FvUm91dGVXaXRoQ2hpbGRyZW4KICAnL2xvZ2luJzogdHlwZW9mIExvZ2luUm91dGUKICAnL3BhY2llbnRlJzogdHlwZW9mIFBhY2llbnRlUm91dGVXaXRoQ2hpbGRyZW4KICAnL3BhY2llbnRlLWRlbW8nOiB0eXBlb2YgUGFjaWVudGVEZW1vUm91dGUKICAnL3BsYW5vcyc6IHR5cGVvZiBQbGFub3NSb3V0ZQogICcvcmVsZWFzZXMnOiB0eXBlb2YgUmVsZWFzZXNSb3V0ZQogICcvc3RhdHVzJzogdHlwZW9mIFN0YXR1c1JvdXRlCiAgJy9kZW1vbnN0cmFjYW8vY2xpbmljYSc6IHR5cGVvZiBEZW1vbnN0cmFjYW9DbGluaWNhUm91dGUKICAnL2RlbW9uc3RyYWNhby9jb2xhYm9yYWRvcic6IHR5cGVvZiBEZW1vbnN0cmFjYW9Db2xhYm9yYWRvclJvdXRlCiAgJy9kZW1vbnN0cmFjYW8vcGFjaWVudGUnOiB0eXBlb2YgRGVtb25zdHJhY2FvUGFjaWVudGVSb3V0ZQogICcvbG9naW5fL2RpYWcnOiB0eXBlb2YgTG9naW5EaWFnUm91dGUKICAnL3BhY2llbnRlL2FuYW1uZXNlJzogdHlwZW9mIFBhY2llbnRlQW5hbW5lc2VSb3V0ZQogICcvcGFjaWVudGUvY2FkYXN0cm8nOiB0eXBlb2YgUGFjaWVudGVDYWRhc3Ryb1JvdXRlCiAgJy9wYWNpZW50ZS9jb25maXJtYXInOiB0eXBlb2YgUGFjaWVudGVDb25maXJtYXJSb3V0ZQogICcvcGFjaWVudGUvbWV1LWFjZXNzbyc6IHR5cGVvZiBQYWNpZW50ZU1ldUFjZXNzb1JvdXRlCiAgJy9wYWNpZW50ZS9ub3ZhLXNlbmhhJzogdHlwZW9mIFBhY2llbnRlTm92YVNlbmhhUm91dGUKICAnL3BhY2llbnRlL3JlY3VwZXJhcic6IHR5cGVvZiBQYWNpZW50ZVJlY3VwZXJhclJvdXRlCiAgJy9kZW1vbnN0cmFjYW8vJzogdHlwZW9mIERlbW9uc3RyYWNhb0luZGV4Um91dGUKICAnL3BhY2llbnRlLyc6IHR5cGVvZiBQYWNpZW50ZUluZGV4Um91dGUKICAnL2FwaS9wdWJsaWMvaGVhbHRoJzogdHlwZW9mIEFwaVB1YmxpY0hlYWx0aFJvdXRlCn0KZXhwb3J0IGludGVyZmFjZSBGaWxlUm91dGVUeXBlcyB7CiAgZmlsZVJvdXRlc0J5RnVsbFBhdGg6IEZpbGVSb3V0ZXNCeUZ1bGxQYXRoCiAgZnVsbFBhdGhzOgogICAgfCAnLycKICAgIHwgJy9hZG1pbicKICAgIHwgJy9jb252aXRlJwogICAgfCAnL2RlbW9uc3RyYWNhbycKICAgIHwgJy9sb2dpbicKICAgIHwgJy9wYWNpZW50ZScKICAgIHwgJy9wYWNpZW50ZS1kZW1vJwogICAgfCAnL3BsYW5vcycKICAgIHwgJy9yZWxlYXNlcycKICAgIHwgJy9zdGF0dXMnCiAgICB8ICcvZGVtb25zdHJhY2FvL2NsaW5pY2EnCiAgICB8ICcvZGVtb25zdHJhY2FvL2NvbGFib3JhZG9yJwogICAgfCAnL2RlbW9uc3RyYWNhby9wYWNpZW50ZScKICAgIHwgJy9sb2dpbi9kaWFnJwogICAgfCAnL3BhY2llbnRlL2FuYW1uZXNlJwogICAgfCAnL3BhY2llbnRlL2NhZGFzdHJvJwogICAgfCAnL3BhY2llbnRlL2NvbmZpcm1hcicKICAgIHwgJy9wYWNpZW50ZS9tZXUtYWNlc3NvJwogICAgfCAnL3BhY2llbnRlL25vdmEtc2VuaGEnCiAgICB8ICcvcGFjaWVudGUvcmVjdXBlcmFyJwogICAgfCAnL2RlbW9uc3RyYWNhby8nCiAgICB8ICcvcGFjaWVudGUvJwogICAgfCAnL2FwaS9wdWJsaWMvaGVhbHRoJwogIGZpbGVSb3V0ZXNCeVRvOiBGaWxlUm91dGVzQnlUbwogIHRvOgogICAgfCAnLycKICAgIHwgJy9hZG1pbicKICAgIHwgJy9jb252aXRlJwogICAgfCAnL2xvZ2luJwogICAgfCAnL3BhY2llbnRlLWRlbW8nCiAgICB8ICcvcGxhbm9zJwogICAgfCAnL3JlbGVhc2VzJwogICAgfCAnL3N0YXR1cycKICAgIHwgJy9kZW1vbnN0cmFjYW8vY2xpbmljYScKICAgIHwgJy9kZW1vbnN0cmFjYW8vY29sYWJvcmFkb3InCiAgICB8ICcvZGVtb25zdHJhY2FvL3BhY2llbnRlJwogICAgfCAnL2xvZ2luL2RpYWcnCiAgICB8ICcvcGFjaWVudGUvYW5hbW5lc2UnCiAgICB8ICcvcGFjaWVudGUvY2FkYXN0cm8nCiAgICB8ICcvcGFjaWVudGUvY29uZmlybWFyJwogICAgfCAnL3BhY2llbnRlL21ldS1hY2Vzc28nCiAgICB8ICcvcGFjaWVudGUvbm92YS1zZW5oYScKICAgIHwgJy9wYWNpZW50ZS9yZWN1cGVyYXInCiAgICB8ICcvZGVtb25zdHJhY2FvJwogICAgfCAnL3BhY2llbnRlJwogICAgfCAnL2FwaS9wdWJsaWMvaGVhbHRoJwogIGlkOgogICAgfCAnX19yb290X18nCiAgICB8ICcvJwogICAgfCAnL2FkbWluJwogICAgfCAnL2NvbnZpdGUnCiAgICB8ICcvZGVtb25zdHJhY2FvJwogICAgfCAnL2xvZ2luJwogICAgfCAnL3BhY2llbnRlJwogICAgfCAnL3BhY2llbnRlLWRlbW8nCiAgICB8ICcvcGxhbm9zJwogICAgfCAnL3JlbGVhc2VzJwogICAgfCAnL3N0YXR1cycKICAgIHwgJy9kZW1vbnN0cmFjYW8vY2xpbmljYScKICAgIHwgJy9kZW1vbnN0cmFjYW8vY29sYWJvcmFkb3InCiAgICB8ICcvZGVtb25zdHJhY2FvL3BhY2llbnRlJwogICAgfCAnL2xvZ2luXy9kaWFnJwogICAgfCAnL3BhY2llbnRlL2FuYW1uZXNlJwogICAgfCAnL3BhY2llbnRlL2NhZGFzdHJvJwogICAgfCAnL3BhY2llbnRlL2NvbmZpcm1hcicKICAgIHwgJy9wYWNpZW50ZS9tZXUtYWNlc3NvJwogICAgfCAnL3BhY2llbnRlL25vdmEtc2VuaGEnCiAgICB8ICcvcGFjaWVudGUvcmVjdXBlcmFyJwogICAgfCAnL2RlbW9uc3RyYWNhby8nCiAgICB8ICcvcGFjaWVudGUvJwogICAgfCAnL2FwaS9wdWJsaWMvaGVhbHRoJwogIGZpbGVSb3V0ZXNCeUlkOiBGaWxlUm91dGVzQnlJZAp9CmV4cG9ydCBpbnRlcmZhY2UgUm9vdFJvdXRlQ2hpbGRyZW4gewogIEluZGV4Um91dGU6IHR5cGVvZiBJbmRleFJvdXRlCiAgQWRtaW5Sb3V0ZTogdHlwZW9mIEFkbWluUm91dGUKICBDb252aXRlUm91dGU6IHR5cGVvZiBDb252aXRlUm91dGUKICBEZW1vbnN0cmFjYW9Sb3V0ZTogdHlwZW9mIERlbW9uc3RyYWNhb1JvdXRlV2l0aENoaWxkcmVuCiAgTG9naW5Sb3V0ZTogdHlwZW9mIExvZ2luUm91dGUKICBQYWNpZW50ZVJvdXRlOiB0eXBlb2YgUGFjaWVudGVSb3V0ZVdpdGhDaGlsZHJlbgogIFBhY2llbnRlRGVtb1JvdXRlOiB0eXBlb2YgUGFjaWVudGVEZW1vUm91dGUKICBQbGFub3NSb3V0ZTogdHlwZW9mIFBsYW5vc1JvdXRlCiAgUmVsZWFzZXNSb3V0ZTogdHlwZW9mIFJlbGVhc2VzUm91dGUKICBTdGF0dXNSb3V0ZTogdHlwZW9mIFN0YXR1c1JvdXRlCiAgTG9naW5EaWFnUm91dGU6IHR5cGVvZiBMb2dpbkRpYWdSb3V0ZQogIEFwaVB1YmxpY0hlYWx0aFJvdXRlOiB0eXBlb2YgQXBpUHVibGljSGVhbHRoUm91dGUKfQoKZGVjbGFyZSBtb2R1bGUgJ0B0YW5zdGFjay9yZWFjdC1yb3V0ZXInIHsKICBpbnRlcmZhY2UgRmlsZVJvdXRlc0J5UGF0aCB7CiAgICAnLyc6IHsKICAgICAgaWQ6ICcvJwogICAgICBwYXRoOiAnLycKICAgICAgZnVsbFBhdGg6ICcvJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIEluZGV4Um91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICAgICcvYWRtaW4nOiB7CiAgICAgIGlkOiAnL2FkbWluJwogICAgICBwYXRoOiAnL2FkbWluJwogICAgICBmdWxsUGF0aDogJy9hZG1pbicKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBBZG1pblJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2Ygcm9vdFJvdXRlSW1wb3J0CiAgICB9CiAgICAnL2NvbnZpdGUnOiB7CiAgICAgIGlkOiAnL2NvbnZpdGUnCiAgICAgIHBhdGg6ICcvY29udml0ZScKICAgICAgZnVsbFBhdGg6ICcvY29udml0ZScKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBDb252aXRlUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICAgICcvZGVtb25zdHJhY2FvJzogewogICAgICBpZDogJy9kZW1vbnN0cmFjYW8nCiAgICAgIHBhdGg6ICcvZGVtb25zdHJhY2FvJwogICAgICBmdWxsUGF0aDogJy9kZW1vbnN0cmFjYW8nCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgRGVtb25zdHJhY2FvUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICAgICcvbG9naW4nOiB7CiAgICAgIGlkOiAnL2xvZ2luJwogICAgICBwYXRoOiAnL2xvZ2luJwogICAgICBmdWxsUGF0aDogJy9sb2dpbicKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBMb2dpblJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2Ygcm9vdFJvdXRlSW1wb3J0CiAgICB9CiAgICAnL3BhY2llbnRlJzogewogICAgICBpZDogJy9wYWNpZW50ZScKICAgICAgcGF0aDogJy9wYWNpZW50ZScKICAgICAgZnVsbFBhdGg6ICcvcGFjaWVudGUnCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgUGFjaWVudGVSb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIHJvb3RSb3V0ZUltcG9ydAogICAgfQogICAgJy9wYWNpZW50ZS1kZW1vJzogewogICAgICBpZDogJy9wYWNpZW50ZS1kZW1vJwogICAgICBwYXRoOiAnL3BhY2llbnRlLWRlbW8nCiAgICAgIGZ1bGxQYXRoOiAnL3BhY2llbnRlLWRlbW8nCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgUGFjaWVudGVEZW1vUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICAgICcvcGxhbm9zJzogewogICAgICBpZDogJy9wbGFub3MnCiAgICAgIHBhdGg6ICcvcGxhbm9zJwogICAgICBmdWxsUGF0aDogJy9wbGFub3MnCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgUGxhbm9zUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICAgICcvcmVsZWFzZXMnOiB7CiAgICAgIGlkOiAnL3JlbGVhc2VzJwogICAgICBwYXRoOiAnL3JlbGVhc2VzJwogICAgICBmdWxsUGF0aDogJy9yZWxlYXNlcycKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBSZWxlYXNlc1JvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2Ygcm9vdFJvdXRlSW1wb3J0CiAgICB9CiAgICAnL3N0YXR1cyc6IHsKICAgICAgaWQ6ICcvc3RhdHVzJwogICAgICBwYXRoOiAnL3N0YXR1cycKICAgICAgZnVsbFBhdGg6ICcvc3RhdHVzJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIFN0YXR1c1JvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2Ygcm9vdFJvdXRlSW1wb3J0CiAgICB9CiAgICAnL2RlbW9uc3RyYWNhby8nOiB7CiAgICAgIGlkOiAnL2RlbW9uc3RyYWNhby8nCiAgICAgIHBhdGg6ICcvJwogICAgICBmdWxsUGF0aDogJy9kZW1vbnN0cmFjYW8vJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIERlbW9uc3RyYWNhb0luZGV4Um91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiBEZW1vbnN0cmFjYW9Sb3V0ZQogICAgfQogICAgJy9kZW1vbnN0cmFjYW8vY2xpbmljYSc6IHsKICAgICAgaWQ6ICcvZGVtb25zdHJhY2FvL2NsaW5pY2EnCiAgICAgIHBhdGg6ICcvY2xpbmljYScKICAgICAgZnVsbFBhdGg6ICcvZGVtb25zdHJhY2FvL2NsaW5pY2EnCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgRGVtb25zdHJhY2FvQ2xpbmljYVJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2YgRGVtb25zdHJhY2FvUm91dGUKICAgIH0KICAgICcvZGVtb25zdHJhY2FvL2NvbGFib3JhZG9yJzogewogICAgICBpZDogJy9kZW1vbnN0cmFjYW8vY29sYWJvcmFkb3InCiAgICAgIHBhdGg6ICcvY29sYWJvcmFkb3InCiAgICAgIGZ1bGxQYXRoOiAnL2RlbW9uc3RyYWNhby9jb2xhYm9yYWRvcicKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBEZW1vbnN0cmFjYW9Db2xhYm9yYWRvclJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2YgRGVtb25zdHJhY2FvUm91dGUKICAgIH0KICAgICcvZGVtb25zdHJhY2FvL3BhY2llbnRlJzogewogICAgICBpZDogJy9kZW1vbnN0cmFjYW8vcGFjaWVudGUnCiAgICAgIHBhdGg6ICcvcGFjaWVudGUnCiAgICAgIGZ1bGxQYXRoOiAnL2RlbW9uc3RyYWNhby9wYWNpZW50ZScKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBEZW1vbnN0cmFjYW9QYWNpZW50ZVJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2YgRGVtb25zdHJhY2FvUm91dGUKICAgIH0KICAgICcvbG9naW5fL2RpYWcnOiB7CiAgICAgIGlkOiAnL2xvZ2luXy9kaWFnJwogICAgICBwYXRoOiAnL2xvZ2luL2RpYWcnCiAgICAgIGZ1bGxQYXRoOiAnL2xvZ2luL2RpYWcnCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgTG9naW5EaWFnUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICAgICcvcGFjaWVudGUvJzogewogICAgICBpZDogJy9wYWNpZW50ZS8nCiAgICAgIHBhdGg6ICcvJwogICAgICBmdWxsUGF0aDogJy9wYWNpZW50ZS8nCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgUGFjaWVudGVJbmRleFJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2YgUGFjaWVudGVSb3V0ZQogICAgfQogICAgJy9wYWNpZW50ZS9hbmFtbmVzZSc6IHsKICAgICAgaWQ6ICcvcGFjaWVudGUvYW5hbW5lc2UnCiAgICAgIHBhdGg6ICcvYW5hbW5lc2UnCiAgICAgIGZ1bGxQYXRoOiAnL3BhY2llbnRlL2FuYW1uZXNlJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIFBhY2llbnRlQW5hbW5lc2VSb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIFBhY2llbnRlUm91dGUKICAgIH0KICAgICcvcGFjaWVudGUvY2FkYXN0cm8nOiB7CiAgICAgIGlkOiAnL3BhY2llbnRlL2NhZGFzdHJvJwogICAgICBwYXRoOiAnL2NhZGFzdHJvJwogICAgICBmdWxsUGF0aDogJy9wYWNpZW50ZS9jYWRhc3RybycKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBQYWNpZW50ZUNhZGFzdHJvUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiBQYWNpZW50ZVJvdXRlCiAgICB9CiAgICAnL3BhY2llbnRlL2NvbmZpcm1hcic6IHsKICAgICAgaWQ6ICcvcGFjaWVudGUvY29uZmlybWFyJwogICAgICBwYXRoOiAnL2NvbmZpcm1hcicKICAgICAgZnVsbFBhdGg6ICcvcGFjaWVudGUvY29uZmlybWFyJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIFBhY2llbnRlQ29uZmlybWFyUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiBQYWNpZW50ZVJvdXRlCiAgICB9CiAgICAnL3BhY2llbnRlL21ldS1hY2Vzc28nOiB7CiAgICAgIGlkOiAnL3BhY2llbnRlL21ldS1hY2Vzc28nCiAgICAgIHBhdGg6ICcvbWV1LWFjZXNzbycKICAgICAgZnVsbFBhdGg6ICcvcGFjaWVudGUvbWV1LWFjZXNzbycKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBQYWNpZW50ZU1ldUFjZXNzb1JvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2YgUGFjaWVudGVSb3V0ZQogICAgfQogICAgJy9wYWNpZW50ZS9ub3ZhLXNlbmhhJzogewogICAgICBpZDogJy9wYWNpZW50ZS9ub3ZhLXNlbmhhJwogICAgICBwYXRoOiAnL25vdmEtc2VuaGEnCiAgICAgIGZ1bGxQYXRoOiAnL3BhY2llbnRlL25vdmEtc2VuaGEnCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgUGFjaWVudGVOb3ZhU2VuaGFSb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIFBhY2llbnRlUm91dGUKICAgIH0KICAgICcvcGFjaWVudGUvcmVjdXBlcmFyJzogewogICAgICBpZDogJy9wYWNpZW50ZS9yZWN1cGVyYXInCiAgICAgIHBhdGg6ICcvcmVjdXBlcmFyJwogICAgICBmdWxsUGF0aDogJy9wYWNpZW50ZS9yZWN1cGVyYXInCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgUGFjaWVudGVSZWN1cGVyYXJSb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIFBhY2llbnRlUm91dGUKICAgIH0KICAgICcvYXBpL3B1YmxpYy9oZWFsdGgnOiB7CiAgICAgIGlkOiAnL2FwaS9wdWJsaWMvaGVhbHRoJwogICAgICBwYXRoOiAnL2FwaS9wdWJsaWMvaGVhbHRoJwogICAgICBmdWxsUGF0aDogJy9hcGkvcHVibGljL2hlYWx0aCcKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBBcGlQdWJsaWNIZWFsdGhSb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIHJvb3RSb3V0ZUltcG9ydAogICAgfQogIH0KfQoKaW50ZXJmYWNlIERlbW9uc3RyYWNhb1JvdXRlQ2hpbGRyZW4gewogIERlbW9uc3RyYWNhb0NsaW5pY2FSb3V0ZTogdHlwZW9mIERlbW9uc3RyYWNhb0NsaW5pY2FSb3V0ZQogIERlbW9uc3RyYWNhb0NvbGFib3JhZG9yUm91dGU6IHR5cGVvZiBEZW1vbnN0cmFjYW9Db2xhYm9yYWRvclJvdXRlCiAgRGVtb25zdHJhY2FvUGFjaWVudGVSb3V0ZTogdHlwZW9mIERlbW9uc3RyYWNhb1BhY2llbnRlUm91dGUKICBEZW1vbnN0cmFjYW9JbmRleFJvdXRlOiB0eXBlb2YgRGVtb25zdHJhY2FvSW5kZXhSb3V0ZQp9Cgpjb25zdCBEZW1vbnN0cmFjYW9Sb3V0ZUNoaWxkcmVuOiBEZW1vbnN0cmFjYW9Sb3V0ZUNoaWxkcmVuID0gewogIERlbW9uc3RyYWNhb0NsaW5pY2FSb3V0ZTogRGVtb25zdHJhY2FvQ2xpbmljYVJvdXRlLAogIERlbW9uc3RyYWNhb0NvbGFib3JhZG9yUm91dGU6IERlbW9uc3RyYWNhb0NvbGFib3JhZG9yUm91dGUsCiAgRGVtb25zdHJhY2FvUGFjaWVudGVSb3V0ZTogRGVtb25zdHJhY2FvUGFjaWVudGVSb3V0ZSwKICBEZW1vbnN0cmFjYW9JbmRleFJvdXRlOiBEZW1vbnN0cmFjYW9JbmRleFJvdXRlLAp9Cgpjb25zdCBEZW1vbnN0cmFjYW9Sb3V0ZVdpdGhDaGlsZHJlbiA9IERlbW9uc3RyYWNhb1JvdXRlLl9hZGRGaWxlQ2hpbGRyZW4oCiAgRGVtb25zdHJhY2FvUm91dGVDaGlsZHJlbiwKKQoKaW50ZXJmYWNlIFBhY2llbnRlUm91dGVDaGlsZHJlbiB7CiAgUGFjaWVudGVBbmFtbmVzZVJvdXRlOiB0eXBlb2YgUGFjaWVudGVBbmFtbmVzZVJvdXRlCiAgUGFjaWVudGVDYWRhc3Ryb1JvdXRlOiB0eXBlb2YgUGFjaWVudGVDYWRhc3Ryb1JvdXRlCiAgUGFjaWVudGVDb25maXJtYXJSb3V0ZTogdHlwZW9mIFBhY2llbnRlQ29uZmlybWFyUm91dGUKICBQYWNpZW50ZU1ldUFjZXNzb1JvdXRlOiB0eXBlb2YgUGFjaWVudGVNZXVBY2Vzc29Sb3V0ZQogIFBhY2llbnRlTm92YVNlbmhhUm91dGU6IHR5cGVvZiBQYWNpZW50ZU5vdmFTZW5oYVJvdXRlCiAgUGFjaWVudGVSZWN1cGVyYXJSb3V0ZTogdHlwZW9mIFBhY2llbnRlUmVjdXBlcmFyUm91dGUKICBQYWNpZW50ZUluZGV4Um91dGU6IHR5cGVvZiBQYWNpZW50ZUluZGV4Um91dGUKfQoKY29uc3QgUGFjaWVudGVSb3V0ZUNoaWxkcmVuOiBQYWNpZW50ZVJvdXRlQ2hpbGRyZW4gPSB7CiAgUGFjaWVudGVBbmFtbmVzZVJvdXRlOiBQYWNpZW50ZUFuYW1uZXNlUm91dGUsCiAgUGFjaWVudGVDYWRhc3Ryb1JvdXRlOiBQYWNpZW50ZUNhZGFzdHJvUm91dGUsCiAgUGFjaWVudGVDb25maXJtYXJSb3V0ZTogUGFjaWVudGVDb25maXJtYXJSb3V0ZSwKICBQYWNpZW50ZU1ldUFjZXNzb1JvdXRlOiBQYWNpZW50ZU1ldUFjZXNzb1JvdXRlLAogIFBhY2llbnRlTm92YVNlbmhhUm91dGU6IFBhY2llbnRlTm92YVNlbmhhUm91dGUsCiAgUGFjaWVudGVSZWN1cGVyYXJSb3V0ZTogUGFjaWVudGVSZWN1cGVyYXJSb3V0ZSwKICBQYWNpZW50ZUluZGV4Um91dGU6IFBhY2llbnRlSW5kZXhSb3V0ZSwKfQoKY29uc3QgUGFjaWVudGVSb3V0ZVdpdGhDaGlsZHJlbiA9IFBhY2llbnRlUm91dGUuX2FkZEZpbGVDaGlsZHJlbigKICBQYWNpZW50ZVJvdXRlQ2hpbGRyZW4sCikKCmNvbnN0IHJvb3RSb3V0ZUNoaWxkcmVuOiBSb290Um91dGVDaGlsZHJlbiA9IHsKICBJbmRleFJvdXRlOiBJbmRleFJvdXRlLAogIEFkbWluUm91dGU6IEFkbWluUm91dGUsCiAgQ29udml0ZVJvdXRlOiBDb252aXRlUm91dGUsCiAgRGVtb25zdHJhY2FvUm91dGU6IERlbW9uc3RyYWNhb1JvdXRlV2l0aENoaWxkcmVuLAogIExvZ2luUm91dGU6IExvZ2luUm91dGUsCiAgUGFjaWVudGVSb3V0ZTogUGFjaWVudGVSb3V0ZVdpdGhDaGlsZHJlbiwKICBQYWNpZW50ZURlbW9Sb3V0ZTogUGFjaWVudGVEZW1vUm91dGUsCiAgUGxhbm9zUm91dGU6IFBsYW5vc1JvdXRlLAogIFJlbGVhc2VzUm91dGU6IFJlbGVhc2VzUm91dGUsCiAgU3RhdHVzUm91dGU6IFN0YXR1c1JvdXRlLAogIExvZ2luRGlhZ1JvdXRlOiBMb2dpbkRpYWdSb3V0ZSwKICBBcGlQdWJsaWNIZWFsdGhSb3V0ZTogQXBpUHVibGljSGVhbHRoUm91dGUsCn0KZXhwb3J0IGNvbnN0IHJvdXRlVHJlZSA9IHJvb3RSb3V0ZUltcG9ydAogIC5fYWRkRmlsZUNoaWxkcmVuKHJvb3RSb3V0ZUNoaWxkcmVuKQogIC5fYWRkRmlsZVR5cGVzPEZpbGVSb3V0ZVR5cGVzPigpCgppbXBvcnQgdHlwZSB7IGdldFJvdXRlciB9IGZyb20gJy4vcm91dGVyLnRzeCcKaW1wb3J0IHR5cGUgeyBzdGFydEluc3RhbmNlIH0gZnJvbSAnLi9zdGFydC50cycKZGVjbGFyZSBtb2R1bGUgJ0B0YW5zdGFjay9yZWFjdC1zdGFydCcgewogIGludGVyZmFjZSBSZWdpc3RlciB7CiAgICBzc3I6IHRydWUKICAgIHJvdXRlcjogQXdhaXRlZDxSZXR1cm5UeXBlPHR5cGVvZiBnZXRSb3V0ZXI+PgogICAgY29uZmlnOiBBd2FpdGVkPFJldHVyblR5cGU8dHlwZW9mIHN0YXJ0SW5zdGFuY2UuZ2V0T3B0aW9ucz4+CiAgfQp9Cg==
+/* eslint-disable */
+
+// @ts-nocheck
+
+// noinspection JSUnusedGlobalSymbols
+
+// This file was automatically generated by TanStack Router.
+// You should NOT make any changes in this file as it will be overwritten.
+// Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
+
+import { Route as rootRouteImport } from './routes/__root'
+import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as ConviteRouteImport } from './routes/convite'
+import { Route as DemonstracaoRouteImport } from './routes/demonstracao'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as PacienteRouteImport } from './routes/paciente'
+import { Route as PacienteDemoRouteImport } from './routes/paciente-demo'
+import { Route as PlanosRouteImport } from './routes/planos'
+import { Route as ReleasesRouteImport } from './routes/releases'
+import { Route as StatusRouteImport } from './routes/status'
+import { Route as DemonstracaoIndexRouteImport } from './routes/demonstracao.index'
+import { Route as DemonstracaoClinicaRouteImport } from './routes/demonstracao.clinica'
+import { Route as DemonstracaoColaboradorRouteImport } from './routes/demonstracao.colaborador'
+import { Route as DemonstracaoPacienteRouteImport } from './routes/demonstracao.paciente'
+import { Route as LoginDiagRouteImport } from './routes/login_.diag'
+import { Route as PacienteIndexRouteImport } from './routes/paciente.index'
+import { Route as PacienteAnamneseRouteImport } from './routes/paciente.anamnese'
+import { Route as PacienteCadastroRouteImport } from './routes/paciente.cadastro'
+import { Route as PacienteConfirmarRouteImport } from './routes/paciente.confirmar'
+import { Route as PacienteMeuAcessoRouteImport } from './routes/paciente.meu-acesso'
+import { Route as PacienteNovaSenhaRouteImport } from './routes/paciente.nova-senha'
+import { Route as PacienteRecuperarRouteImport } from './routes/paciente.recuperar'
+import { Route as ApiPublicHealthRouteImport } from './routes/api/public/health'
+
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConviteRoute = ConviteRouteImport.update({
+  id: '/convite',
+  path: '/convite',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemonstracaoRoute = DemonstracaoRouteImport.update({
+  id: '/demonstracao',
+  path: '/demonstracao',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PacienteRoute = PacienteRouteImport.update({
+  id: '/paciente',
+  path: '/paciente',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PacienteDemoRoute = PacienteDemoRouteImport.update({
+  id: '/paciente-demo',
+  path: '/paciente-demo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanosRoute = PlanosRouteImport.update({
+  id: '/planos',
+  path: '/planos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReleasesRoute = ReleasesRouteImport.update({
+  id: '/releases',
+  path: '/releases',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StatusRoute = StatusRouteImport.update({
+  id: '/status',
+  path: '/status',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemonstracaoIndexRoute = DemonstracaoIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => DemonstracaoRoute,
+} as any)
+const DemonstracaoClinicaRoute = DemonstracaoClinicaRouteImport.update({
+  id: '/clinica',
+  path: '/clinica',
+  getParentRoute: () => DemonstracaoRoute,
+} as any)
+const DemonstracaoColaboradorRoute = DemonstracaoColaboradorRouteImport.update({
+  id: '/colaborador',
+  path: '/colaborador',
+  getParentRoute: () => DemonstracaoRoute,
+} as any)
+const DemonstracaoPacienteRoute = DemonstracaoPacienteRouteImport.update({
+  id: '/paciente',
+  path: '/paciente',
+  getParentRoute: () => DemonstracaoRoute,
+} as any)
+const LoginDiagRoute = LoginDiagRouteImport.update({
+  id: '/login_/diag',
+  path: '/login/diag',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PacienteIndexRoute = PacienteIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteAnamneseRoute = PacienteAnamneseRouteImport.update({
+  id: '/anamnese',
+  path: '/anamnese',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteCadastroRoute = PacienteCadastroRouteImport.update({
+  id: '/cadastro',
+  path: '/cadastro',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteConfirmarRoute = PacienteConfirmarRouteImport.update({
+  id: '/confirmar',
+  path: '/confirmar',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteMeuAcessoRoute = PacienteMeuAcessoRouteImport.update({
+  id: '/meu-acesso',
+  path: '/meu-acesso',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteNovaSenhaRoute = PacienteNovaSenhaRouteImport.update({
+  id: '/nova-senha',
+  path: '/nova-senha',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteRecuperarRoute = PacienteRecuperarRouteImport.update({
+  id: '/recuperar',
+  path: '/recuperar',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const ApiPublicHealthRoute = ApiPublicHealthRouteImport.update({
+  id: '/api/public/health',
+  path: '/api/public/health',
+  getParentRoute: () => rootRouteImport,
+} as any)
+
+export interface FileRoutesByFullPath {
+  '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/convite': typeof ConviteRoute
+  '/demonstracao': typeof DemonstracaoRouteWithChildren
+  '/login': typeof LoginRoute
+  '/paciente': typeof PacienteRouteWithChildren
+  '/paciente-demo': typeof PacienteDemoRoute
+  '/planos': typeof PlanosRoute
+  '/releases': typeof ReleasesRoute
+  '/status': typeof StatusRoute
+  '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
+  '/demonstracao/colaborador': typeof DemonstracaoColaboradorRoute
+  '/demonstracao/paciente': typeof DemonstracaoPacienteRoute
+  '/login/diag': typeof LoginDiagRoute
+  '/paciente/anamnese': typeof PacienteAnamneseRoute
+  '/paciente/cadastro': typeof PacienteCadastroRoute
+  '/paciente/confirmar': typeof PacienteConfirmarRoute
+  '/paciente/meu-acesso': typeof PacienteMeuAcessoRoute
+  '/paciente/nova-senha': typeof PacienteNovaSenhaRoute
+  '/paciente/recuperar': typeof PacienteRecuperarRoute
+  '/demonstracao/': typeof DemonstracaoIndexRoute
+  '/paciente/': typeof PacienteIndexRoute
+  '/api/public/health': typeof ApiPublicHealthRoute
+}
+export interface FileRoutesByTo {
+  '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/convite': typeof ConviteRoute
+  '/login': typeof LoginRoute
+  '/paciente-demo': typeof PacienteDemoRoute
+  '/planos': typeof PlanosRoute
+  '/releases': typeof ReleasesRoute
+  '/status': typeof StatusRoute
+  '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
+  '/demonstracao/colaborador': typeof DemonstracaoColaboradorRoute
+  '/demonstracao/paciente': typeof DemonstracaoPacienteRoute
+  '/login/diag': typeof LoginDiagRoute
+  '/paciente/anamnese': typeof PacienteAnamneseRoute
+  '/paciente/cadastro': typeof PacienteCadastroRoute
+  '/paciente/confirmar': typeof PacienteConfirmarRoute
+  '/paciente/meu-acesso': typeof PacienteMeuAcessoRoute
+  '/paciente/nova-senha': typeof PacienteNovaSenhaRoute
+  '/paciente/recuperar': typeof PacienteRecuperarRoute
+  '/demonstracao': typeof DemonstracaoIndexRoute
+  '/paciente': typeof PacienteIndexRoute
+  '/api/public/health': typeof ApiPublicHealthRoute
+}
+export interface FileRoutesById {
+  __root__: typeof rootRouteImport
+  '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/convite': typeof ConviteRoute
+  '/demonstracao': typeof DemonstracaoRouteWithChildren
+  '/login': typeof LoginRoute
+  '/paciente': typeof PacienteRouteWithChildren
+  '/paciente-demo': typeof PacienteDemoRoute
+  '/planos': typeof PlanosRoute
+  '/releases': typeof ReleasesRoute
+  '/status': typeof StatusRoute
+  '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
+  '/demonstracao/colaborador': typeof DemonstracaoColaboradorRoute
+  '/demonstracao/paciente': typeof DemonstracaoPacienteRoute
+  '/login_/diag': typeof LoginDiagRoute
+  '/paciente/anamnese': typeof PacienteAnamneseRoute
+  '/paciente/cadastro': typeof PacienteCadastroRoute
+  '/paciente/confirmar': typeof PacienteConfirmarRoute
+  '/paciente/meu-acesso': typeof PacienteMeuAcessoRoute
+  '/paciente/nova-senha': typeof PacienteNovaSenhaRoute
+  '/paciente/recuperar': typeof PacienteRecuperarRoute
+  '/demonstracao/': typeof DemonstracaoIndexRoute
+  '/paciente/': typeof PacienteIndexRoute
+  '/api/public/health': typeof ApiPublicHealthRoute
+}
+export interface FileRouteTypes {
+  fileRoutesByFullPath: FileRoutesByFullPath
+  fullPaths:
+    | '/'
+    | '/admin'
+    | '/convite'
+    | '/demonstracao'
+    | '/login'
+    | '/paciente'
+    | '/paciente-demo'
+    | '/planos'
+    | '/releases'
+    | '/status'
+    | '/demonstracao/clinica'
+    | '/demonstracao/colaborador'
+    | '/demonstracao/paciente'
+    | '/login/diag'
+    | '/paciente/anamnese'
+    | '/paciente/cadastro'
+    | '/paciente/confirmar'
+    | '/paciente/meu-acesso'
+    | '/paciente/nova-senha'
+    | '/paciente/recuperar'
+    | '/demonstracao/'
+    | '/paciente/'
+    | '/api/public/health'
+  fileRoutesByTo: FileRoutesByTo
+  to:
+    | '/'
+    | '/admin'
+    | '/convite'
+    | '/login'
+    | '/paciente-demo'
+    | '/planos'
+    | '/releases'
+    | '/status'
+    | '/demonstracao/clinica'
+    | '/demonstracao/colaborador'
+    | '/demonstracao/paciente'
+    | '/login/diag'
+    | '/paciente/anamnese'
+    | '/paciente/cadastro'
+    | '/paciente/confirmar'
+    | '/paciente/meu-acesso'
+    | '/paciente/nova-senha'
+    | '/paciente/recuperar'
+    | '/demonstracao'
+    | '/paciente'
+    | '/api/public/health'
+  id:
+    | '__root__'
+    | '/'
+    | '/admin'
+    | '/convite'
+    | '/demonstracao'
+    | '/login'
+    | '/paciente'
+    | '/paciente-demo'
+    | '/planos'
+    | '/releases'
+    | '/status'
+    | '/demonstracao/clinica'
+    | '/demonstracao/colaborador'
+    | '/demonstracao/paciente'
+    | '/login_/diag'
+    | '/paciente/anamnese'
+    | '/paciente/cadastro'
+    | '/paciente/confirmar'
+    | '/paciente/meu-acesso'
+    | '/paciente/nova-senha'
+    | '/paciente/recuperar'
+    | '/demonstracao/'
+    | '/paciente/'
+    | '/api/public/health'
+  fileRoutesById: FileRoutesById
+}
+export interface RootRouteChildren {
+  IndexRoute: typeof IndexRoute
+  AdminRoute: typeof AdminRoute
+  ConviteRoute: typeof ConviteRoute
+  DemonstracaoRoute: typeof DemonstracaoRouteWithChildren
+  LoginRoute: typeof LoginRoute
+  PacienteRoute: typeof PacienteRouteWithChildren
+  PacienteDemoRoute: typeof PacienteDemoRoute
+  PlanosRoute: typeof PlanosRoute
+  ReleasesRoute: typeof ReleasesRoute
+  StatusRoute: typeof StatusRoute
+  LoginDiagRoute: typeof LoginDiagRoute
+  ApiPublicHealthRoute: typeof ApiPublicHealthRoute
+}
+
+declare module '@tanstack/react-router' {
+  interface FileRoutesByPath {
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/convite': {
+      id: '/convite'
+      path: '/convite'
+      fullPath: '/convite'
+      preLoaderRoute: typeof ConviteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demonstracao': {
+      id: '/demonstracao'
+      path: '/demonstracao'
+      fullPath: '/demonstracao'
+      preLoaderRoute: typeof DemonstracaoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/paciente': {
+      id: '/paciente'
+      path: '/paciente'
+      fullPath: '/paciente'
+      preLoaderRoute: typeof PacienteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/paciente-demo': {
+      id: '/paciente-demo'
+      path: '/paciente-demo'
+      fullPath: '/paciente-demo'
+      preLoaderRoute: typeof PacienteDemoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/planos': {
+      id: '/planos'
+      path: '/planos'
+      fullPath: '/planos'
+      preLoaderRoute: typeof PlanosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/releases': {
+      id: '/releases'
+      path: '/releases'
+      fullPath: '/releases'
+      preLoaderRoute: typeof ReleasesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/status': {
+      id: '/status'
+      path: '/status'
+      fullPath: '/status'
+      preLoaderRoute: typeof StatusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demonstracao/': {
+      id: '/demonstracao/'
+      path: '/'
+      fullPath: '/demonstracao/'
+      preLoaderRoute: typeof DemonstracaoIndexRouteImport
+      parentRoute: typeof DemonstracaoRoute
+    }
+    '/demonstracao/clinica': {
+      id: '/demonstracao/clinica'
+      path: '/clinica'
+      fullPath: '/demonstracao/clinica'
+      preLoaderRoute: typeof DemonstracaoClinicaRouteImport
+      parentRoute: typeof DemonstracaoRoute
+    }
+    '/demonstracao/colaborador': {
+      id: '/demonstracao/colaborador'
+      path: '/colaborador'
+      fullPath: '/demonstracao/colaborador'
+      preLoaderRoute: typeof DemonstracaoColaboradorRouteImport
+      parentRoute: typeof DemonstracaoRoute
+    }
+    '/demonstracao/paciente': {
+      id: '/demonstracao/paciente'
+      path: '/paciente'
+      fullPath: '/demonstracao/paciente'
+      preLoaderRoute: typeof DemonstracaoPacienteRouteImport
+      parentRoute: typeof DemonstracaoRoute
+    }
+    '/login_/diag': {
+      id: '/login_/diag'
+      path: '/login/diag'
+      fullPath: '/login/diag'
+      preLoaderRoute: typeof LoginDiagRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/paciente/': {
+      id: '/paciente/'
+      path: '/'
+      fullPath: '/paciente/'
+      preLoaderRoute: typeof PacienteIndexRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/anamnese': {
+      id: '/paciente/anamnese'
+      path: '/anamnese'
+      fullPath: '/paciente/anamnese'
+      preLoaderRoute: typeof PacienteAnamneseRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/cadastro': {
+      id: '/paciente/cadastro'
+      path: '/cadastro'
+      fullPath: '/paciente/cadastro'
+      preLoaderRoute: typeof PacienteCadastroRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/confirmar': {
+      id: '/paciente/confirmar'
+      path: '/confirmar'
+      fullPath: '/paciente/confirmar'
+      preLoaderRoute: typeof PacienteConfirmarRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/meu-acesso': {
+      id: '/paciente/meu-acesso'
+      path: '/meu-acesso'
+      fullPath: '/paciente/meu-acesso'
+      preLoaderRoute: typeof PacienteMeuAcessoRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/nova-senha': {
+      id: '/paciente/nova-senha'
+      path: '/nova-senha'
+      fullPath: '/paciente/nova-senha'
+      preLoaderRoute: typeof PacienteNovaSenhaRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/recuperar': {
+      id: '/paciente/recuperar'
+      path: '/recuperar'
+      fullPath: '/paciente/recuperar'
+      preLoaderRoute: typeof PacienteRecuperarRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/api/public/health': {
+      id: '/api/public/health'
+      path: '/api/public/health'
+      fullPath: '/api/public/health'
+      preLoaderRoute: typeof ApiPublicHealthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+  }
+}
+
+interface DemonstracaoRouteChildren {
+  DemonstracaoClinicaRoute: typeof DemonstracaoClinicaRoute
+  DemonstracaoColaboradorRoute: typeof DemonstracaoColaboradorRoute
+  DemonstracaoPacienteRoute: typeof DemonstracaoPacienteRoute
+  DemonstracaoIndexRoute: typeof DemonstracaoIndexRoute
+}
+
+const DemonstracaoRouteChildren: DemonstracaoRouteChildren = {
+  DemonstracaoClinicaRoute: DemonstracaoClinicaRoute,
+  DemonstracaoColaboradorRoute: DemonstracaoColaboradorRoute,
+  DemonstracaoPacienteRoute: DemonstracaoPacienteRoute,
+  DemonstracaoIndexRoute: DemonstracaoIndexRoute,
+}
+
+const DemonstracaoRouteWithChildren = DemonstracaoRoute._addFileChildren(
+  DemonstracaoRouteChildren,
+)
+
+interface PacienteRouteChildren {
+  PacienteAnamneseRoute: typeof PacienteAnamneseRoute
+  PacienteCadastroRoute: typeof PacienteCadastroRoute
+  PacienteConfirmarRoute: typeof PacienteConfirmarRoute
+  PacienteMeuAcessoRoute: typeof PacienteMeuAcessoRoute
+  PacienteNovaSenhaRoute: typeof PacienteNovaSenhaRoute
+  PacienteRecuperarRoute: typeof PacienteRecuperarRoute
+  PacienteIndexRoute: typeof PacienteIndexRoute
+}
+
+const PacienteRouteChildren: PacienteRouteChildren = {
+  PacienteAnamneseRoute: PacienteAnamneseRoute,
+  PacienteCadastroRoute: PacienteCadastroRoute,
+  PacienteConfirmarRoute: PacienteConfirmarRoute,
+  PacienteMeuAcessoRoute: PacienteMeuAcessoRoute,
+  PacienteNovaSenhaRoute: PacienteNovaSenhaRoute,
+  PacienteRecuperarRoute: PacienteRecuperarRoute,
+  PacienteIndexRoute: PacienteIndexRoute,
+}
+
+const PacienteRouteWithChildren = PacienteRoute._addFileChildren(
+  PacienteRouteChildren,
+)
+
+const rootRouteChildren: RootRouteChildren = {
+  IndexRoute: IndexRoute,
+  AdminRoute: AdminRoute,
+  ConviteRoute: ConviteRoute,
+  DemonstracaoRoute: DemonstracaoRouteWithChildren,
+  LoginRoute: LoginRoute,
+  PacienteRoute: PacienteRouteWithChildren,
+  PacienteDemoRoute: PacienteDemoRoute,
+  PlanosRoute: PlanosRoute,
+  ReleasesRoute: ReleasesRoute,
+  StatusRoute: StatusRoute,
+  LoginDiagRoute: LoginDiagRoute,
+  ApiPublicHealthRoute: ApiPublicHealthRoute,
+}
+export const routeTree = rootRouteImport
+  ._addFileChildren(rootRouteChildren)
+  ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

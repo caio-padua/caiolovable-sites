@@ -1,1 +1,61 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgdGVzdCB9IGZyb20gImJ1bjp0ZXN0IjsKaW1wb3J0IHsgZm9ybWF0RW50cnlJZGVudGlmaWVyLCBmb3JtYXRDbGluaWNJZGVudGlmaWVyLCB2YWxpZGF0ZUNsaW5pY0lkZW50aWZpZXIsIHNob3VsZEFkdmFuY2VFbnRyeUZpZWxkIH0gZnJvbSAiLi4vc3JjL2xpYi9lbnRyeS1pbnB1dCI7Cgpjb25zdCBmaWVsZCA9IHsgdmFsdWU6ICIxMjMuNDU2Ljc4OS0wMSIsIHR5cGU6ICJ0ZXh0IiwgYXV0b0NvbXBsZXRlOiAidXNlcm5hbWUiLCBudW1lcmljOiBmYWxzZSwgbWF4TGVuZ3RoOiAtMSB9OwoKZGVzY3JpYmUoInByZWVuY2hpbWVudG8gZGFzIGVudHJhZGFzIiwgKCkgPT4gewogIHRlc3QoImNsw61uaWNhIGFjZWl0YSBDUEYgZG8gcmVzcG9uc8OhdmVsIHNlbSBDTlBKIiwgKCkgPT4gewogICAgZXhwZWN0KHZhbGlkYXRlQ2xpbmljSWRlbnRpZmllcigiMzkwLjUzMy40NDctMDUiKSkudG9CZSh0cnVlKTsKICAgIGV4cGVjdChmb3JtYXRDbGluaWNJZGVudGlmaWVyKCIzOTA1MzM0NDcwNSIpKS50b0JlKCIzOTAuNTMzLjQ0Ny0wNSIpOwogIH0pOwogIHRlc3QoImNsw61uaWNhIGFjZWl0YSBDTlBKIHNlbSBDUEYiLCAoKSA9PiB7CiAgICBleHBlY3QodmFsaWRhdGVDbGluaWNJZGVudGlmaWVyKCIxMS4yMjIuMzMzLzAwMDEtODEiKSkudG9CZSh0cnVlKTsKICAgIGV4cGVjdChmb3JtYXRDbGluaWNJZGVudGlmaWVyKCIxMTIyMjMzMzAwMDE4MSIpKS50b0JlKCIxMS4yMjIuMzMzLzAwMDEtODEiKTsKICAgIGV4cGVjdChmb3JtYXRDbGluaWNJZGVudGlmaWVyKCIxMTIyMjMzMzAwMDEiKSkudG9CZSgiMTEuMjIyLjMzMy8wMDAxIik7CiAgfSk7CiAgdGVzdCgiZG9jdW1lbnRvcyBpbnbDoWxpZG9zIG7Do28gc8OjbyBhY2VpdG9zIiwgKCkgPT4gewogICAgZXhwZWN0KHZhbGlkYXRlQ2xpbmljSWRlbnRpZmllcigiMDAwMDAwMDAwMDAiKSkudG9CZShmYWxzZSk7CiAgICBleHBlY3QodmFsaWRhdGVDbGluaWNJZGVudGlmaWVyKCIxMTIyMjMzMzAwMDE4MiIpKS50b0JlKGZhbHNlKTsKICAgIGV4cGVjdCh2YWxpZGF0ZUNsaW5pY0lkZW50aWZpZXIoIiIpKS50b0JlKGZhbHNlKTsKICB9KTsKICB0ZXN0KCJlLW1haWwgY2zDrW5pY28gw6kgcHJlc2VydmFkbyIsICgpID0+IHsKICAgIGV4cGVjdChmb3JtYXRDbGluaWNJZGVudGlmaWVyKCJjYWlvQGNsaW5pY2EuY29tLmJyIikpLnRvQmUoImNhaW9AY2xpbmljYS5jb20uYnIiKTsKICB9KTsKICB0ZXN0KCJFbnRlciBlIGVzcGHDp28gYXZhbsOnYW0gYXDDs3MgQ05QSiBjb21wbGV0bywgVGFiIGNvbnRpbnVhIG5hdGl2byIsICgpID0+IHsKICAgIGNvbnN0IGNucGogPSB7IC4uLmZpZWxkLCB2YWx1ZTogIjExLjIyMi4zMzMvMDAwMS04MSIgfTsKICAgIGV4cGVjdChzaG91bGRBZHZhbmNlRW50cnlGaWVsZCgiRW50ZXIiLCBjbnBqKSkudG9CZSh0cnVlKTsKICAgIGV4cGVjdChzaG91bGRBZHZhbmNlRW50cnlGaWVsZCgiICIsIGNucGopKS50b0JlKHRydWUpOwogICAgZXhwZWN0KHNob3VsZEFkdmFuY2VFbnRyeUZpZWxkKCJUYWIiLCBjbnBqKSkudG9CZShmYWxzZSk7CiAgICBleHBlY3Qoc2hvdWxkQWR2YW5jZUVudHJ5RmllbGQoIiAiLCB7IC4uLmNucGosIHZhbHVlOiAiMTEuMjIyLjMzMy8wMDAxIiB9KSkudG9CZShmYWxzZSk7CiAgfSk7CiAgdGVzdCgiQ1BGIHJlY2ViZSBwb250b3MgZSBow61mZW4gcHJvZ3Jlc3NpdmFtZW50ZSIsICgpID0+IHsKICAgIGV4cGVjdChmb3JtYXRFbnRyeUlkZW50aWZpZXIoIjEyMzQiKSkudG9CZSgiMTIzLjQiKTsKICAgIGV4cGVjdChmb3JtYXRFbnRyeUlkZW50aWZpZXIoIjEyMzQ1Njc4OTAxIikpLnRvQmUoIjEyMy40NTYuNzg5LTAxIik7CiAgICBleHBlY3QoZm9ybWF0RW50cnlJZGVudGlmaWVyKCIxMjMuNDU2Ljc4OS0wMSIpKS50b0JlKCIxMjMuNDU2Ljc4OS0wMSIpOwogIH0pOwogIHRlc3QoImUtbWFpbCBlIG5vbWUgZGUgdXN1w6FyaW8gbsOjbyByZWNlYmVtIG3DoXNjYXJhIiwgKCkgPT4gewogICAgZXhwZWN0KGZvcm1hdEVudHJ5SWRlbnRpZmllcigiY2Fpb0BjbGluaWNhLmNvbS5iciIpKS50b0JlKCJjYWlvQGNsaW5pY2EuY29tLmJyIik7CiAgICBleHBlY3QoZm9ybWF0RW50cnlJZGVudGlmaWVyKCJjYWlvLnBhZHVhIikpLnRvQmUoImNhaW8ucGFkdWEiKTsKICB9KTsKICB0ZXN0KCJFbnRlciBhdmFuw6dhIGUgVGFiIGNvbnRpbnVhIG5hdGl2byIsICgpID0+IHsKICAgIGV4cGVjdChzaG91bGRBZHZhbmNlRW50cnlGaWVsZCgiRW50ZXIiLCBmaWVsZCkpLnRvQmUodHJ1ZSk7CiAgICBleHBlY3Qoc2hvdWxkQWR2YW5jZUVudHJ5RmllbGQoIlRhYiIsIGZpZWxkKSkudG9CZShmYWxzZSk7CiAgfSk7CiAgdGVzdCgiZXNwYcOnbyBhdmFuw6dhIG5vIENQRiBjb21wbGV0bywgbsOjbyBubyBpbmNvbXBsZXRvIiwgKCkgPT4gewogICAgZXhwZWN0KHNob3VsZEFkdmFuY2VFbnRyeUZpZWxkKCIgIiwgZmllbGQpKS50b0JlKHRydWUpOwogICAgZXhwZWN0KHNob3VsZEFkdmFuY2VFbnRyeUZpZWxkKCIgIiwgeyAuLi5maWVsZCwgdmFsdWU6ICIxMjMuNDU2IiB9KSkudG9CZShmYWxzZSk7CiAgfSk7CiAgdGVzdCgiZXNwYcOnb3Mgc8OjbyBwcmVzZXJ2YWRvcyBlbSBzZW5oYSBvY3VsdGEgZSByZXZlbGFkYSIsICgpID0+IHsKICAgIGV4cGVjdChzaG91bGRBZHZhbmNlRW50cnlGaWVsZCgiICIsIHsgLi4uZmllbGQsIHR5cGU6ICJwYXNzd29yZCIgfSkpLnRvQmUoZmFsc2UpOwogICAgZXhwZWN0KHNob3VsZEFkdmFuY2VFbnRyeUZpZWxkKCIgIiwgeyAuLi5maWVsZCwgYXV0b0NvbXBsZXRlOiAiY3VycmVudC1wYXNzd29yZCIgfSkpLnRvQmUoZmFsc2UpOwogICAgZXhwZWN0KHNob3VsZEFkdmFuY2VFbnRyeUZpZWxkKCIgIiwgeyAuLi5maWVsZCwgYXV0b0NvbXBsZXRlOiAibmV3LXBhc3N3b3JkIiB9KSkudG9CZShmYWxzZSk7CiAgfSk7CiAgdGVzdCgiZXNwYcOnb3MgZW0gbm9tZXMgZSBlLW1haWxzIG7Do28gbXVkYW0gbyBmb2NvIiwgKCkgPT4gewogICAgZXhwZWN0KHNob3VsZEFkdmFuY2VFbnRyeUZpZWxkKCIgIiwgeyAuLi5maWVsZCwgdmFsdWU6ICJDYWlvIFDDoWR1YSIgfSkpLnRvQmUoZmFsc2UpOwogICAgZXhwZWN0KHNob3VsZEFkdmFuY2VFbnRyeUZpZWxkKCIgIiwgeyAuLi5maWVsZCwgdHlwZTogImVtYWlsIiwgdmFsdWU6ICJjYWlvQGNsaW5pY2EuY29tLmJyIiB9KSkudG9CZShmYWxzZSk7CiAgfSk7CiAgdGVzdCgiZXNwYcOnbyBhdmFuw6dhIG5hIGRhdGEgY29tcGxldGEsIG7Do28gbmEgaW5jb21wbGV0YSIsICgpID0+IHsKICAgIGV4cGVjdChzaG91bGRBZHZhbmNlRW50cnlGaWVsZCgiICIsIHsgLi4uZmllbGQsIGF1dG9Db21wbGV0ZTogImJkYXkiLCB2YWx1ZTogIjAyLzEyLzIwMjYiIH0pKS50b0JlKHRydWUpOwogICAgZXhwZWN0KHNob3VsZEFkdmFuY2VFbnRyeUZpZWxkKCIgIiwgeyAuLi5maWVsZCwgYXV0b0NvbXBsZXRlOiAiYmRheSIsIHZhbHVlOiAiMDIvMTIvMjAyIiB9KSkudG9CZShmYWxzZSk7CiAgfSk7Cn0pOw==
+import { describe, expect, test } from "bun:test";
+import { formatEntryIdentifier, formatClinicIdentifier, validateClinicIdentifier, shouldAdvanceEntryField } from "../src/lib/entry-input";
+
+const field = { value: "123.456.789-01", type: "text", autoComplete: "username", numeric: false, maxLength: -1 };
+
+describe("preenchimento das entradas", () => {
+  test("clínica aceita CPF do responsável sem CNPJ", () => {
+    expect(validateClinicIdentifier("390.533.447-05")).toBe(true);
+    expect(formatClinicIdentifier("39053344705")).toBe("390.533.447-05");
+  });
+  test("clínica aceita CNPJ sem CPF", () => {
+    expect(validateClinicIdentifier("11.222.333/0001-81")).toBe(true);
+    expect(formatClinicIdentifier("11222333000181")).toBe("11.222.333/0001-81");
+    expect(formatClinicIdentifier("112223330001")).toBe("11.222.333/0001");
+  });
+  test("documentos inválidos não são aceitos", () => {
+    expect(validateClinicIdentifier("00000000000")).toBe(false);
+    expect(validateClinicIdentifier("11222333000182")).toBe(false);
+    expect(validateClinicIdentifier("")).toBe(false);
+  });
+  test("e-mail clínico é preservado", () => {
+    expect(formatClinicIdentifier("caio@clinica.com.br")).toBe("caio@clinica.com.br");
+  });
+  test("Enter e espaço avançam após CNPJ completo, Tab continua nativo", () => {
+    const cnpj = { ...field, value: "11.222.333/0001-81" };
+    expect(shouldAdvanceEntryField("Enter", cnpj)).toBe(true);
+    expect(shouldAdvanceEntryField(" ", cnpj)).toBe(true);
+    expect(shouldAdvanceEntryField("Tab", cnpj)).toBe(false);
+    expect(shouldAdvanceEntryField(" ", { ...cnpj, value: "11.222.333/0001" })).toBe(false);
+  });
+  test("CPF recebe pontos e hífen progressivamente", () => {
+    expect(formatEntryIdentifier("1234")).toBe("123.4");
+    expect(formatEntryIdentifier("12345678901")).toBe("123.456.789-01");
+    expect(formatEntryIdentifier("123.456.789-01")).toBe("123.456.789-01");
+  });
+  test("e-mail e nome de usuário não recebem máscara", () => {
+    expect(formatEntryIdentifier("caio@clinica.com.br")).toBe("caio@clinica.com.br");
+    expect(formatEntryIdentifier("caio.padua")).toBe("caio.padua");
+  });
+  test("Enter avança e Tab continua nativo", () => {
+    expect(shouldAdvanceEntryField("Enter", field)).toBe(true);
+    expect(shouldAdvanceEntryField("Tab", field)).toBe(false);
+  });
+  test("espaço avança no CPF completo, não no incompleto", () => {
+    expect(shouldAdvanceEntryField(" ", field)).toBe(true);
+    expect(shouldAdvanceEntryField(" ", { ...field, value: "123.456" })).toBe(false);
+  });
+  test("espaços são preservados em senha oculta e revelada", () => {
+    expect(shouldAdvanceEntryField(" ", { ...field, type: "password" })).toBe(false);
+    expect(shouldAdvanceEntryField(" ", { ...field, autoComplete: "current-password" })).toBe(false);
+    expect(shouldAdvanceEntryField(" ", { ...field, autoComplete: "new-password" })).toBe(false);
+  });
+  test("espaços em nomes e e-mails não mudam o foco", () => {
+    expect(shouldAdvanceEntryField(" ", { ...field, value: "Caio Pádua" })).toBe(false);
+    expect(shouldAdvanceEntryField(" ", { ...field, type: "email", value: "caio@clinica.com.br" })).toBe(false);
+  });
+  test("espaço avança na data completa, não na incompleta", () => {
+    expect(shouldAdvanceEntryField(" ", { ...field, autoComplete: "bday", value: "02/12/2026" })).toBe(true);
+    expect(shouldAdvanceEntryField(" ", { ...field, autoComplete: "bday", value: "02/12/202" })).toBe(false);
+  });
+});

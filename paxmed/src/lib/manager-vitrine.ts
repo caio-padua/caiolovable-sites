@@ -1,1 +1,69 @@
-aW1wb3J0IHsgeiB9IGZyb20gInpvZCI7CgovLyBQdWJsaWMgTWFuYWdlciBlbmRwb2ludHMgb25seTsgbm8gbG9jYWwgcGVyc2lzdGVuY2UsIHNlc3Npb25zIG9yIGNyZWRlbnRpYWxzLgpleHBvcnQgY29uc3QgTUFOQUdFUl9PUklHSU4gPSAiaHR0cHM6Ly9wYXhtZWQuY29tLmJyIjsKZXhwb3J0IGNvbnN0IE1BTkFHRVJfQ09OVEFDVF9QQU5FTCA9IGAke01BTkFHRVJfT1JJR0lOfS92aXRyaW5lLWNvbnRhdG9zYDsKZXhwb3J0IGNvbnN0IE1BTkFHRVJfSU5WSVRFX1BBTkVMID0gYCR7TUFOQUdFUl9PUklHSU59L2NvbnZpdGVzLXBheG1lZGA7CgpleHBvcnQgY29uc3QgY29udml0ZVNjaGVtYSA9IHoub2JqZWN0KHsKICBub21lOiB6LnN0cmluZygpLnRyaW0oKS5taW4oMykubWF4KDEyMCksCiAgZW1haWw6IHouc3RyaW5nKCkudHJpbSgpLmVtYWlsKCkubWF4KDI1NSksCiAgY3JtOiB6LnN0cmluZygpLnRyaW0oKS5yZWdleCgvXlxkezMsOH0kLyksCiAgdWY6IHouc3RyaW5nKCkudHJpbSgpLnJlZ2V4KC9eW0EtWmEtel17Mn0kLyksCiAgZXNwZWNpYWxpZGFkZTogei5zdHJpbmcoKS50cmltKCkubWluKDIpLm1heCgxMjApLAogIGNsaW5pY2E6IHouc3RyaW5nKCkudHJpbSgpLm1heCgxNjApLm9wdGlvbmFsKCkuZGVmYXVsdCgiIiksCiAgY2lkYWRlOiB6LnN0cmluZygpLnRyaW0oKS5taW4oMikubWF4KDEyMCksCiAgbWVuc2FnZW06IHouc3RyaW5nKCkudHJpbSgpLm1heCgxMDAwKS5vcHRpb25hbCgpLmRlZmF1bHQoIiIpLAp9KTsKCmNvbnN0IHByb3RvY29sb1NjaGVtYSA9IHouc3RyaW5nKCkucmVnZXgoL15QWE0tW0EtSEotTlAtWjItOV17NH0tW0EtSEotTlAtWjItOV17NH0kLyk7CmNvbnN0IHN0YXR1c1NjaGVtYSA9IHoub2JqZWN0KHsKICBmb3VuZDogei5saXRlcmFsKHRydWUpLAogIHN0YXR1czogei5lbnVtKFsicmVjZWJpZGEiLCAiZW1fYW5hbGlzZSIsICJhcHJvdmFkYSIsICJsaXN0YV9lc3BlcmEiLCAicmVjdXNhZGEiXSksCiAgY3JpYWRvRW06IHouc3RyaW5nKCksCiAgYXR1YWxpemFkb0VtOiB6LnN0cmluZygpLAp9KTsKCmFzeW5jIGZ1bmN0aW9uIHBvc3RNYW5hZ2VyKHBhdGg6IHN0cmluZywgZGF0YTogdW5rbm93biwgc2VuZDogdHlwZW9mIGZldGNoKTogUHJvbWlzZTx1bmtub3duPiB7CiAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBzZW5kKGAke01BTkFHRVJfT1JJR0lOfS9hcGkvJHtwYXRofWAsIHsKICAgIG1ldGhvZDogIlBPU1QiLAogICAgaGVhZGVyczogeyAiQ29udGVudC1UeXBlIjogImFwcGxpY2F0aW9uL2pzb24iIH0sCiAgICBib2R5OiBKU09OLnN0cmluZ2lmeShkYXRhKSwKICAgIGNyZWRlbnRpYWxzOiAib21pdCIsCiAgICByZWRpcmVjdDogImVycm9yIiwKICAgIHNpZ25hbDogQWJvcnRTaWduYWwudGltZW91dCgyMF8wMDApLAogIH0pOwogIGlmICghcmVzcG9uc2Uub2spIHRocm93IG5ldyBFcnJvcigiTWFuYWdlciBpbmRpc3BvbsOtdmVsIik7CiAgcmV0dXJuIHJlc3BvbnNlLmpzb24oKTsKfQoKZXhwb3J0IHR5cGUgQ29udGFjdFBheWxvYWQgPSB7CiAgbm9tZTogc3RyaW5nOyBlbWFpbDogc3RyaW5nOyB0ZWxlZm9uZTogc3RyaW5nIHwgbnVsbDsgY2xpbmljYTogc3RyaW5nOwogIGVzcGVjaWFsaWRhZGU6IHN0cmluZzsgdm9sdW1lX3Byb3RvY29sb3M6IHN0cmluZyB8IG51bGw7IG5lY2Vzc2lkYWRlOiBzdHJpbmc7Cn07CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZW52aWFyQ29udGF0byhkYXRhOiBDb250YWN0UGF5bG9hZCwgY29uc2VudGltZW50bzogYm9vbGVhbiwgc2VuZDogdHlwZW9mIGZldGNoID0gZmV0Y2gpIHsKICBpZiAoY29uc2VudGltZW50byAhPT0gdHJ1ZSkgdGhyb3cgbmV3IEVycm9yKCJDb25zZW50aW1lbnRvIG5lY2Vzc8OhcmlvIik7CiAgY29uc3QgcmVzdWx0ID0gYXdhaXQgcG9zdE1hbmFnZXIoInZpdHJpbmUtY29udGF0b3MiLCB7CiAgICAuLi5kYXRhLCBjb25zZW50aW1lbnRvOiB0cnVlLCBzb3VyY2U6ICJwYXhtZWQtaG9tZXBhZ2UiLAogIH0sIHNlbmQpOwogIHoub2JqZWN0KHsgb2s6IHoubGl0ZXJhbCh0cnVlKSB9KS5wYXJzZShyZXN1bHQpOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc29saWNpdGFyQ29udml0ZShkYXRhOiB6LmlucHV0PHR5cGVvZiBjb252aXRlU2NoZW1hPiwgY29uc2VudGltZW50bzogYm9vbGVhbiwgc2VuZDogdHlwZW9mIGZldGNoID0gZmV0Y2gpIHsKICBpZiAoY29uc2VudGltZW50byAhPT0gdHJ1ZSkgdGhyb3cgbmV3IEVycm9yKCJDb25zZW50aW1lbnRvIG5lY2Vzc8OhcmlvIik7CiAgY29uc3QgcGFyc2VkID0gY29udml0ZVNjaGVtYS5wYXJzZShkYXRhKTsKICBjb25zdCByZXN1bHQgPSBhd2FpdCBwb3N0TWFuYWdlcigidml0cmluZS1jb252aXRlcyIsIHsKICAgIC4uLnBhcnNlZCwgZW1haWw6IHBhcnNlZC5lbWFpbC50b0xvd2VyQ2FzZSgpLCB1ZjogcGFyc2VkLnVmLnRvVXBwZXJDYXNlKCksIGNvbnNlbnRpbWVudG86IHRydWUsCiAgfSwgc2VuZCk7CiAgcmV0dXJuIHoub2JqZWN0KHsgb2s6IHoubGl0ZXJhbCh0cnVlKSwgcHJvdG9jb2xvOiBwcm90b2NvbG9TY2hlbWEgfSkucGFyc2UocmVzdWx0KTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGNvbnN1bHRhckNvbnZpdGUoZGF0YTogeyBwcm90b2NvbG86IHN0cmluZzsgZW1haWw6IHN0cmluZyB9LCBzZW5kOiB0eXBlb2YgZmV0Y2ggPSBmZXRjaCkgewogIGNvbnN0IHF1ZXJ5ID0gei5vYmplY3QoewogICAgcHJvdG9jb2xvOiBwcm90b2NvbG9TY2hlbWEsCiAgICBlbWFpbDogei5zdHJpbmcoKS5lbWFpbCgpLm1heCgyNTUpLAogIH0pLnBhcnNlKHsgcHJvdG9jb2xvOiBkYXRhLnByb3RvY29sby50cmltKCkudG9VcHBlckNhc2UoKSwgZW1haWw6IGRhdGEuZW1haWwudHJpbSgpLnRvTG93ZXJDYXNlKCkgfSk7CiAgY29uc3QgcmVzdWx0ID0gYXdhaXQgcG9zdE1hbmFnZXIoInZpdHJpbmUtY29udml0ZXMvc3RhdHVzIiwgcXVlcnksIHNlbmQpOwogIHJldHVybiB6LnVuaW9uKFt6Lm9iamVjdCh7IGZvdW5kOiB6LmxpdGVyYWwoZmFsc2UpIH0pLCBzdGF0dXNTY2hlbWFdKS5wYXJzZShyZXN1bHQpOwp9
+import { z } from "zod";
+
+// Public Manager endpoints only; no local persistence, sessions or credentials.
+export const MANAGER_ORIGIN = "https://paxmed.com.br";
+export const MANAGER_CONTACT_PANEL = `${MANAGER_ORIGIN}/vitrine-contatos`;
+export const MANAGER_INVITE_PANEL = `${MANAGER_ORIGIN}/convites-paxmed`;
+
+export const conviteSchema = z.object({
+  nome: z.string().trim().min(3).max(120),
+  email: z.string().trim().email().max(255),
+  crm: z.string().trim().regex(/^\d{3,8}$/),
+  uf: z.string().trim().regex(/^[A-Za-z]{2}$/),
+  especialidade: z.string().trim().min(2).max(120),
+  clinica: z.string().trim().max(160).optional().default(""),
+  cidade: z.string().trim().min(2).max(120),
+  mensagem: z.string().trim().max(1000).optional().default(""),
+});
+
+const protocoloSchema = z.string().regex(/^PXM-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}$/);
+const statusSchema = z.object({
+  found: z.literal(true),
+  status: z.enum(["recebida", "em_analise", "aprovada", "lista_espera", "recusada"]),
+  criadoEm: z.string(),
+  atualizadoEm: z.string(),
+});
+
+async function postManager(path: string, data: unknown, send: typeof fetch): Promise<unknown> {
+  const response = await send(`${MANAGER_ORIGIN}/api/${path}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data),
+    credentials: "omit",
+    redirect: "error",
+    signal: AbortSignal.timeout(20_000),
+  });
+  if (!response.ok) throw new Error("Manager indisponível");
+  return response.json();
+}
+
+export type ContactPayload = {
+  nome: string; email: string; telefone: string | null; clinica: string;
+  especialidade: string; volume_protocolos: string | null; necessidade: string;
+};
+
+export async function enviarContato(data: ContactPayload, consentimento: boolean, send: typeof fetch = fetch) {
+  if (consentimento !== true) throw new Error("Consentimento necessário");
+  const result = await postManager("vitrine-contatos", {
+    ...data, consentimento: true, source: "paxmed-homepage",
+  }, send);
+  z.object({ ok: z.literal(true) }).parse(result);
+}
+
+export async function solicitarConvite(data: z.input<typeof conviteSchema>, consentimento: boolean, send: typeof fetch = fetch) {
+  if (consentimento !== true) throw new Error("Consentimento necessário");
+  const parsed = conviteSchema.parse(data);
+  const result = await postManager("vitrine-convites", {
+    ...parsed, email: parsed.email.toLowerCase(), uf: parsed.uf.toUpperCase(), consentimento: true,
+  }, send);
+  return z.object({ ok: z.literal(true), protocolo: protocoloSchema }).parse(result);
+}
+
+export async function consultarConvite(data: { protocolo: string; email: string }, send: typeof fetch = fetch) {
+  const query = z.object({
+    protocolo: protocoloSchema,
+    email: z.string().email().max(255),
+  }).parse({ protocolo: data.protocolo.trim().toUpperCase(), email: data.email.trim().toLowerCase() });
+  const result = await postManager("vitrine-convites/status", query, send);
+  return z.union([z.object({ found: z.literal(false) }), statusSchema]).parse(result);
+}

@@ -1,1 +1,27 @@
-aW1wb3J0IHsgdXNlSWQsIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBCdXR0b24gfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYnV0dG9uIjsKaW1wb3J0IHsgcGFjaWVudGVDb211bVRleHRvcywgdGV4dG8sIHR5cGUgSWRpb21hIH0gZnJvbSAiLi9wYWNpZW50ZS50ZXh0b3MiOwoKZXhwb3J0IGZ1bmN0aW9uIENhbXBvU2VuaGEoeyBpZGlvbWEsIHJvdHVsbywgdmFsb3IsIG9uQ2hhbmdlLCBhdXRvQ29tcGxldGUgPSAiY3VycmVudC1wYXNzd29yZCIsIGRlc2FiaWxpdGFkbyA9IGZhbHNlLCBvY3VsdGFyUm90dWxvID0gZmFsc2UgfTogewogIGlkaW9tYTogSWRpb21hOwogIHJvdHVsbzogc3RyaW5nOwogIHZhbG9yOiBzdHJpbmc7CiAgb25DaGFuZ2U6ICh2YWxvcjogc3RyaW5nKSA9PiB2b2lkOwogIGF1dG9Db21wbGV0ZT86IHN0cmluZzsKICBkZXNhYmlsaXRhZG8/OiBib29sZWFuOwogIG9jdWx0YXJSb3R1bG8/OiBib29sZWFuOwp9KSB7CiAgY29uc3QgaWQgPSB1c2VJZCgpOwogIGNvbnN0IFt2aXNpdmVsLCBzZXRWaXNpdmVsXSA9IHVzZVN0YXRlKGZhbHNlKTsKICByZXR1cm4gKAogICAgPGxhYmVsIGNsYXNzTmFtZT0iYmxvY2siIGh0bWxGb3I9e2lkfT4KICAgICAgPHNwYW4gY2xhc3NOYW1lPXtvY3VsdGFyUm90dWxvID8gInNyLW9ubHkiIDogInBheC1wYWMtbGFiZWwifT57cm90dWxvfTwvc3Bhbj4KICAgICAgPGRpdiBjbGFzc05hbWU9InBhcnhpcy1sb2dpbi1maWVsZCBwYXgtcGFjLWlucHV0LXdyYXAiPgogICAgICAgIDxpbnB1dCBpZD17aWR9IHR5cGU9e3Zpc2l2ZWwgPyAidGV4dCIgOiAicGFzc3dvcmQifSBhdXRvQ29tcGxldGU9e2F1dG9Db21wbGV0ZX0gdmFsdWU9e3ZhbG9yfSBvbkNoYW5nZT17KGV2ZW50KSA9PiBvbkNoYW5nZShldmVudC50YXJnZXQudmFsdWUpfSBwbGFjZWhvbGRlcj0i4oCi4oCi4oCi4oCi4oCi4oCi4oCi4oCi4oCi4oCi4oCi4oCiIiBjbGFzc05hbWU9InBheC1wYWMtcGFzc3dvcmQtaW5wdXQiIGRpc2FibGVkPXtkZXNhYmlsaXRhZG99IC8+CiAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJnaG9zdCIgdHlwZT0iYnV0dG9uIiBjbGFzc05hbWU9InBheC1wYWMtaW5wdXQtYWN0aW9uIiBvbkNsaWNrPXsoKSA9PiBzZXRWaXNpdmVsKChhdHVhbCkgPT4gIWF0dWFsKX0gYXJpYS1sYWJlbD17dmlzaXZlbCA/IHRleHRvKHBhY2llbnRlQ29tdW1UZXh0b3MuaGlkZVBhc3N3b3JkLCBpZGlvbWEpIDogdGV4dG8ocGFjaWVudGVDb211bVRleHRvcy5zaG93UGFzc3dvcmQsIGlkaW9tYSl9IGRpc2FibGVkPXtkZXNhYmlsaXRhZG99PgogICAgICAgICAge3Zpc2l2ZWwgPyB0ZXh0byhwYWNpZW50ZUNvbXVtVGV4dG9zLmhpZGUsIGlkaW9tYSkgOiB0ZXh0byhwYWNpZW50ZUNvbXVtVGV4dG9zLnNob3csIGlkaW9tYSl9CiAgICAgICAgPC9CdXR0b24+CiAgICAgIDwvZGl2PgogICAgPC9sYWJlbD4KICApOwp9Cg==
+import { useId, useState } from "react";
+import { Button } from "@/components/ui/button";
+import { pacienteComumTextos, texto, type Idioma } from "./paciente.textos";
+
+export function CampoSenha({ idioma, rotulo, valor, onChange, autoComplete = "current-password", desabilitado = false, ocultarRotulo = false }: {
+  idioma: Idioma;
+  rotulo: string;
+  valor: string;
+  onChange: (valor: string) => void;
+  autoComplete?: string;
+  desabilitado?: boolean;
+  ocultarRotulo?: boolean;
+}) {
+  const id = useId();
+  const [visivel, setVisivel] = useState(false);
+  return (
+    <label className="block" htmlFor={id}>
+      <span className={ocultarRotulo ? "sr-only" : "pax-pac-label"}>{rotulo}</span>
+      <div className="parxis-login-field pax-pac-input-wrap">
+        <input id={id} type={visivel ? "text" : "password"} autoComplete={autoComplete} value={valor} onChange={(event) => onChange(event.target.value)} placeholder="••••••••••••" className="pax-pac-password-input" disabled={desabilitado} />
+        <Button variant="ghost" type="button" className="pax-pac-input-action" onClick={() => setVisivel((atual) => !atual)} aria-label={visivel ? texto(pacienteComumTextos.hidePassword, idioma) : texto(pacienteComumTextos.showPassword, idioma)} disabled={desabilitado}>
+          {visivel ? texto(pacienteComumTextos.hide, idioma) : texto(pacienteComumTextos.show, idioma)}
+        </Button>
+      </div>
+    </label>
+  );
+}
